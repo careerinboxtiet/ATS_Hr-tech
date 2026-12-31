@@ -2,6 +2,7 @@ import { config } from '#src/config/index.js';
 import { AppError } from '#src/lib/app-error.js';
 import { csrfToken, safeEqual } from '#src/lib/crypto.js';
 
+const HOME = new URL(config.APP_URL).origin;
 const SAFE = new Set(['GET', 'HEAD', 'OPTIONS']);
 const refuse = () => new AppError('CSRF_FAILED', 'This page is out of date. Refresh it and try again.');
 
@@ -12,7 +13,7 @@ function originOf(req) {
 
 /** Covers every state-changing request, including the logged-out ones that have no CSRF token. */
 export function checkOrigin(req, res, next) {
-  if (SAFE.has(req.method) || originOf(req) === config.APP_URL) return next();
+  if (SAFE.has(req.method) || originOf(req) === HOME) return next();
   throw refuse();
 }
 

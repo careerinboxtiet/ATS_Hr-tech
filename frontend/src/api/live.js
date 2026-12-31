@@ -1,3 +1,4 @@
+import { API } from './client.js';
 import { useQueryClient } from '@tanstack/react-query';
 import { useEffect } from 'react';
 import { ME, useMe } from './auth.js';
@@ -39,7 +40,7 @@ export function useLive() {
       }, GATHER_MS);
     };
     function connect() {
-      source = new EventSource('/api/v1/events');
+      source = new EventSource(`${API}/events`);
       for (const [type, list] of Object.entries(CHANGES)) source.addEventListener(type, () => ask(list));
       source.addEventListener('session.revoked', () => cache.invalidateQueries({ queryKey: ME }));
       // Nobody told us what happened while the connection was away.

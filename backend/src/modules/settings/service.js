@@ -1,26 +1,34 @@
+import { config } from '#src/config/index.js';
 import { withTenant } from '#src/db/tenant.js';
 import { companyTransport } from '#src/email/transport.js';
 import { AppError, invalidFields } from '#src/lib/app-error.js';
 import { publicAddress } from '#src/lib/safe-host.js';
+import { slugOf } from '#src/lib/slug.js';
 import * as applications from '#src/modules/applications/service.js';
 import * as audit from '#src/modules/audit/service.js';
 import * as repository from './repository.js';
 
+const [, fromName, from] = config.SMTP_FROM.match(/^(.*)<(.*)>$/) ?? [null, '', config.SMTP_FROM];
+const envSmtp = { host: config.SMTP_HOST, port: config.SMTP_PORT, user: config.SMTP_USER, password: config.SMTP_PASS, from, ...(fromName.trim() && { fromName: fromName.trim() }), fromEnv: true };
+/** The mail server from .env belongs to one company only. Everyone else has their own in the database. */
+const findSmtp = async (trx) =>
+  (config.SMTP_HOST && await repository.isCompany(trx, slugOf(config.SEED_COMPANY_NAME)) ? envSmtp : repository.findWithSecret(trx, 'smtp'));
+
 export const defaultWeights = (trx) => repository.find(trx, 'default_weights');
 export const noticeVersion = async (trx) => (await repository.find(trx, 'notice_version')).value;
-export const hasSmtp = async (trx) => Boolean(await repository.find(trx, 'smtp'));
+export const hasSmtp = async (trx) => Boolean(await findSmtp(trx));
 /** Everything needed to send in the company's name, password included. Null when email is not set up. Never leaves the server. */
 export async function sender(trx, ctx) {
-  const smtp = await repository.findWithSecret(trx, 'smtp');
-  return smtp ? { ...smtp, fromName: (await repository.company(trx, ctx)).name } : null;
+  const smtp = await findSmtp(trx);
+  return smtp ? { fromName: (await repository.company(trx, ctx)).name, ...smtp } : null;
 }
 
 const read = async (trx, ctx) => {
-  const smtp = await repository.findWithSecret(trx, 'smtp');
+  const smtp = await findSmtp(trx);
   const company = await repository.company(trx, ctx);
   return {
     defaultWeights: await defaultWeights(trx), timezone: company.timezone, retentionMonths: company.retention_months,
-    smtp: smtp ? { host: smtp.host, port: smtp.port, user: smtp.user, from: smtp.from, passwordSet: Boolean(smtp.password) } : null,
+    smtp: smtp ? { host: smtp.host, port: smtp.port, user: smtp.user, from: smtp.from, passwordSet: Boolean(smtp.password), ...(smtp.fromEnv && { fromEnv: true }) } : null,
   };
 };
 export const get = (ctx) => withTenant(ctx, (trx) => read(trx, ctx));
@@ -30,6 +38,7 @@ const canReach = (host) => publicAddress(host).catch((err) => { throw err instan
 export async function update(ctx, { defaultWeights: weights, smtp, retentionMonths }) {
   if (smtp) await canReach(smtp.host);
   return withTenant(ctx, async (trx) => {
+    if (smtp !== undefined && (await findSmtp(trx))?.fromEnv) throw invalidFields({ 'smtp.host': 'These settings come from the .env file on the server. Change them there.' });
     const changed = [];
     if (weights) { await repository.save(trx, ctx, 'default_weights', weights); changed.push('defaultWeights'); }
     if (retentionMonths) { await repository.setRetention(trx, retentionMonths); changed.push('retentionMonths'); }

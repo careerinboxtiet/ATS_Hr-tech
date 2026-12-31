@@ -2,6 +2,8 @@
 
 For the person who sets up and looks after the server. Everything runs on one Linux server with Docker: `web` (nginx and the app), `api`, `worker` and `postgres`. All data is in one folder, `/srv/ats`.
 
+**On a server that already runs other apps** behind one nginx and with one shared PostgreSQL, use `deploy.ps1` in the root of the project instead. It is described at the end, under "Next to other apps".
+
 ## Before you start
 
 - A server in India with 4 CPUs, 8 GB of memory and an encrypted disk of 100 GB, Ubuntu 24.04 with automatic security updates. SSH with keys only. Ports 80 and 443 open to everyone, 22 to your own addresses, nothing else.
@@ -93,3 +95,18 @@ Every alert is sent once, and once more when all is well again. Logs hold no nam
 - **Database passwords**: change the role in PostgreSQL and the address in `/srv/ats/env` together, then deploy.
 
 Never put any of these files into git, a chat or a ticket.
+
+## Next to other apps
+
+`deploy.ps1` runs on the Windows computer of the person who deploys. It builds there, sends the finished app over SSH, and starts it in the folder `DEPLOY_PROJECT_NAME` on the server. The settings come from `backend/.env`; `.env.example` lists them. The keys and the database passwords of the live app are made on the server and never come from `.env`.
+
+| Command | When |
+|---|---|
+| `.\deploy.ps1 -Setup` | The first time. Needs an empty database. Also makes the logins, the keys and the `SEED_` accounts |
+| `.\deploy.ps1` | A new version. It must be on GitHub's main. The database is saved first, and the old version comes back if the new one does not answer |
+| `.\deploy.ps1 -EnvOnly` | Only settings changed, such as the mail server |
+| `.\deploy.ps1 -Accounts` | Someone lost the password of a `SEED_` account |
+
+- **Right after the first time**, copy `env/` from the server into the password manager. Without `FIELD_ENCRYPTION_KEYS` every resume is unreadable, for ever.
+- **Backups:** before each new version the database is saved to `backups/` on the same server, the last five are kept. That does not cover the resume files, and not the loss of the server. Copy both somewhere else before real candidates use it.
+- **Logs:** `docker logs --tail 100 ats_system-ats-api-1` (or `…-ats-worker-1`, `…-ats-web-1`).

@@ -7,6 +7,9 @@ const row = (trx, key) => trx('settings').where({ setting_key: key }).orderByRaw
 export const find = (trx, key) => row(trx, key).then((r) => r?.value);
 export const findWithSecret = async (trx, key) => { const r = await row(trx, key); return r && { ...r.value, password: decrypt(r.secret_value, SECRET) }; };
 
+/** Whether the company that is asking has this short name. */
+export const isCompany = async (trx, slug) => Boolean(await trx('companies').whereRaw('id = app.cid()').where({ slug }).first('id'));
+
 export const save = (trx, ctx, key, value, secret = null) =>
   trx.raw(`insert into settings (company_id, setting_key, value, secret_value) values (?, ?, ?, ?)
            on conflict (coalesce(company_id, '00000000-0000-0000-0000-000000000000'), setting_key) do update set value = excluded.value, secret_value = excluded.secret_value`,

@@ -16,6 +16,8 @@ accuracy-data/
 *.pem
 *.key
 /backups/
+# made by deploy.ps1 while it runs
+/.deploy/
 graphify-out/
 # product plans stay on this computer: the repository is public
 /Documentation/

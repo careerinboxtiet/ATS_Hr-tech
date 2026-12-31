@@ -49,6 +49,24 @@ describe('before email is set up', () => {
   });
 });
 
+describe('the mail server from .env', () => {
+  it('is used by the company it names, by nobody else, and its password stays on the server', async () => {
+    const own = await createCompany('Env');
+    await owner('companies').where({ id: own.id }).update({ slug: 'env-mail' });
+    const boss = await createStaff(own, 'superadmin');
+    const client = await loggedIn(boss);
+    const res = await client.get('/company/settings');
+    expect(res.body.smtp).toEqual({ host: '93.184.215.14', port: 587, user: 'env@mail.example', from: 'env@mail.example', passwordSet: true, fromEnv: true });
+    expect(res.text).not.toContain('env-secret');
+    expect((await client.get('/company/dashboard?view=company')).body.smtpMissing).toBe(false);
+    for (const smtp of [SMTP, null]) expect((await client.patch('/company/settings', { smtp })).body.error.fields['smtp.host']).toContain('.env');
+    const used = [];
+    expect(await settings.testSmtp({ userId: boss.id, companyId: own.id, role: 'superadmin' }, { to: 'x@example.com' }, async (smtp) => { used.push(smtp); return { sendMail: async () => {} }; })).toEqual({ ok: true });
+    expect(used[0]).toMatchObject({ user: 'env@mail.example', password: 'env-secret', fromName: 'Env Jobs' });
+    expect((await admin.get('/company/settings')).body.smtp).toBeNull();
+  });
+});
+
 describe('settings', () => {
   it('AC-SA-05-3 refuses servers on private networks, by address and by name', async () => {
     for (const host of ['10.0.0.5', '127.0.0.1', '169.254.169.254', '192.168.1.1', '100.64.0.1', '0.0.0.0', '::1', '::ffff:10.0.0.5', 'fd00::1', 'fe80::1', 'localhost']) {

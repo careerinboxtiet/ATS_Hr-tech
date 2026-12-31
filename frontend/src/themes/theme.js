@@ -15,7 +15,7 @@ export function applyTheme(theme) {
   if (!THEMES.includes(theme)) return;
   document.documentElement.dataset.theme = theme;
   try {
-    localStorage.setItem('theme', theme);
+    localStorage.setItem('ats-theme', theme);
   } catch {
     // Storage is blocked. The theme still applies until the page is closed.
   }

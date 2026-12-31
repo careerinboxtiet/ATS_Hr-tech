@@ -1,6 +1,6 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { toQuery } from '../lib/query.js';
-import { api, ApiError } from './client.js';
+import { API, api, ApiError } from './client.js';
 
 const ITEMS = '/company/bulk-upload-items';
 const uploadsOf = (campaignId) => `/company/campaigns/${campaignId}/bulk-uploads`;
@@ -13,7 +13,7 @@ export const useUpload = (id, page) => useQuery({
 export const useAttention = (campaignId, filters) => useQuery({
   queryKey: ['attention', campaignId, filters], queryFn: () => api('GET', `/company/campaigns/${campaignId}/needs-attention${toQuery(filters)}`), placeholderData: keepPreviousData });
 export const useBulkItem = (id) => useQuery({ queryKey: ['bulk-item', id], queryFn: () => api('GET', `${ITEMS}/${id}`), enabled: Boolean(id) });
-export const itemFileUrl = (id) => `/api/v1${ITEMS}/${id}/file`;
+export const itemFileUrl = (id) => `${API}${ITEMS}/${id}/file`;
 
 export const isZip = (file) => /\.zip$/i.test(file.name);
 export function useStartUpload(campaignId) {

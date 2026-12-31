@@ -1,6 +1,6 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { toQuery } from '../lib/query.js';
-import { api } from './client.js';
+import { API, api } from './client.js';
 import { useChange } from './use-change.js';
 
 const PATH = '/company/campaigns';
@@ -46,4 +46,4 @@ export const useSharing = (campaign) => useChange(async ({ ownerId, userIds }) =
   if (ownerId !== campaign.owner.id) await api('PUT', `${PATH}/${campaign.id}/owner`, { userId: ownerId });
   await api('PUT', `${PATH}/${campaign.id}/members`, { userIds });
 }, AFTER_SHARING);
-export const exportUrl = (id, { page: _, ...filters }) => `/api/v1${PATH}/${id}/export${toQuery(filters)}`;
+export const exportUrl = (id, { page: _, ...filters }) => `${API}${PATH}/${id}/export${toQuery(filters)}`;

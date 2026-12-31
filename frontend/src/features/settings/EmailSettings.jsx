@@ -16,11 +16,19 @@ export const EmailSettings = () => (
       {({ smtp }) => (
         <>
           {!smtp && <p className="notice">Email is not set up. Candidates are not receiving emails. They still see everything in their account.</p>}
-          <Server key={JSON.stringify(smtp)} smtp={smtp} />
-          {smtp && <><TestEmail /><RemoveEmail /></>}
+          {smtp?.fromEnv ? <FromEnv smtp={smtp} /> : <Server key={JSON.stringify(smtp)} smtp={smtp} />}
+          {smtp && <TestEmail />}
+          {smtp && !smtp.fromEnv && <RemoveEmail />}
         </>
       )}
     </Loaded>
+  </>
+);
+
+const FromEnv = ({ smtp }) => (
+  <>
+    <p className="info">Email is set up in the .env file on the server. Change it there, then restart the server.</p>
+    <dl className="facts">{[['Emails come from', smtp.from], ['Server', smtp.host], ['Port', smtp.port], ['User name', smtp.user || 'None'], ['Password', smtp.passwordSet ? 'Saved' : 'None']].map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
   </>
 );
 

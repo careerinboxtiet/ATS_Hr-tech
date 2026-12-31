@@ -105,7 +105,7 @@ function Review({ job, resume, asked, answers, back }) {
       <section className="section">
         <h2>What happens to your details</h2>
         <p>{job.companyName} gets a copy of your resume, the details above and your score for this job, and uses them to decide on this job. People decide, not the score. You can withdraw later, but you can't apply for this job twice.</p>
-        <p><a href="/privacy" target="_blank" rel="noreferrer">Read the whole privacy notice<span className="visually-hidden"> in a new tab</span></a></p>
+        <p><Link to="/privacy" target="_blank" rel="noreferrer">Read the whole privacy notice<span className="visually-hidden"> in a new tab</span></Link></p>
       </section>
       <Tick name="consent" label={`I agree that ${job.companyName} may use these details for this job`} />
     </Form>

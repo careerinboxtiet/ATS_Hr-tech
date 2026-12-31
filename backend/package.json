@@ -20,6 +20,7 @@
     "seed": "node --env-file-if-exists=.env seeds/index.js",
     "seed:demo": "node --env-file-if-exists=.env seeds/demo.js",
     "create-owner": "node --env-file-if-exists=.env scripts/create-owner.js",
+    "create-accounts": "node --env-file-if-exists=.env scripts/create-accounts.js",
     "keys:rotate": "node --env-file-if-exists=.env scripts/rotate-keys.js",
     "check": "node scripts/check-architecture.js && node scripts/check-banned-deps.js && node scripts/check-no-real-resumes.js",
     "accuracy": "node --env-file-if-exists=.env scripts/accuracy.js",

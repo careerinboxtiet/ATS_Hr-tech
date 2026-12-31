@@ -1,3 +1,6 @@
+/** Where the API is. The app can live under a path of a website, like /ats/, which is set when it is built. */
+export const API = `${import.meta.env.BASE_URL}api/v1`;
+
 let csrfToken = null;
 
 export class ApiError extends Error {
@@ -29,7 +32,7 @@ async function send(method, path, body) {
   let res;
   const isFile = body instanceof FormData;
   try {
-    res = await fetch(`/api/v1${path}`, {
+    res = await fetch(`${API}${path}`, {
       method,
       headers: { ...(body && !isFile && { 'Content-Type': 'application/json' }), ...(csrfToken && { 'X-CSRF-Token': csrfToken }) },
       body: isFile ? body : body && JSON.stringify(body),

@@ -1,0 +1,55 @@
+# On a server that runs more apps: its nginx passes /ats on to this one, and the database is in a container of another project.
+# Sent and started by deploy.ps1 (server.sh). The images are built on the computer that deploys.
+name: ats_system
+x-logging: &logging { driver: json-file, options: { max-size: 10m, max-file: "3" } }
+x-app: &app
+  image: ats-app:${TAG:?set TAG}
+  restart: unless-stopped
+  init: true
+  read_only: true
+  tmpfs: [/tmp]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  volumes: ["storage:/storage"]
+  # raw: a $ or a quote in a password is just that.
+  env_file: &env [{ path: env/app.env, format: raw }, { path: env/keys.env, format: raw }]
+  networks: [inside, database]
+  logging: *logging
+
+services:
+  # The names start with ats: other apps share the database's network.
+  ats-web:
+    image: ats-web:${TAG}
+    restart: unless-stopped
+    ports: ["127.0.0.1:${PORT:?set PORT}:80"]
+    networks: [inside]
+    depends_on: [ats-api]
+    mem_limit: 64m
+    logging: *logging
+  ats-api:
+    <<: *app
+    networks: { inside: { aliases: [api] }, database: {} }
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/v1/health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 30s
+      start_period: 30s
+  ats-worker:
+    <<: *app
+    command: ["node", "src/worker.js"]
+    # Only the worker knows the login that may erase.
+    env_file: [{ path: env/app.env, format: raw }, { path: env/keys.env, format: raw }, { path: env/purge.env, format: raw }]
+    mem_limit: 768m
+  # Not running: docker compose run --rm tools <command>. The only one that knows the owner's login.
+  tools:
+    <<: *app
+    restart: "no"
+    profiles: [tools]
+    env_file: [{ path: env/app.env, format: raw }, { path: env/keys.env, format: raw }, { path: env/owner.env, format: raw }, { path: env/accounts.env, format: raw, required: false }]
+    command: ["node", "node_modules/knex/bin/cli.js", "migrate:latest"]
+
+volumes:
+  storage:
+networks:
+  inside: {}
+  database: { external: true, name: "${DB_NETWORK:?set DB_NETWORK}" }

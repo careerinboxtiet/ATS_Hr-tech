@@ -1,6 +1,6 @@
 import { keepPreviousData, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { toQuery } from '../lib/query.js';
-import { api } from './client.js';
+import { API, api } from './client.js';
 import { useChange } from './use-change.js';
 
 const PATH = '/company/applications';
@@ -17,7 +17,7 @@ export const useApplication = (id) => useQuery({ queryKey: ['application', id], 
 export const usePositions = (id) => useQuery({ queryKey: ['positions', id], queryFn: () => api('GET', `${PATH}/${id}/resume/positions`), staleTime: Infinity });
 export const useHistory = (id) => useQuery({ queryKey: ['history', id], queryFn: () => api('GET', `${PATH}/${id}/history`) });
 /** `view` shows the file on the page, without it the browser saves the file. Both are recorded. */
-export const resumeUrl = (id, { view } = {}) => `/api/v1${PATH}/${id}/resume${view ? '?view=1' : ''}`;
+export const resumeUrl = (id, { view } = {}) => `${API}${PATH}/${id}/resume${view ? '?view=1' : ''}`;
 
 export const useEmailPreview = (id, message) =>
   useQuery({ queryKey: ['email-preview', id, message], queryFn: () => api('POST', `${PATH}/${id}/email/preview`, message), enabled: Boolean(message), placeholderData: keepPreviousData });

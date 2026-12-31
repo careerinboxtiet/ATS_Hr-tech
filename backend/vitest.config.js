@@ -10,7 +10,10 @@ const shared = {
   // Argon2 and a busy machine can make a passing test take seconds.
   testTimeout: 20_000,
   hookTimeout: 60_000,
-  env: { NODE_ENV: 'test', STORAGE_PATH: join(tmpdir(), 'ats-test-storage'), LOG_LEVEL: 'silent', SMTP_ALLOW_PRIVATE_HOSTS: 'false', DATABASE_URL: testDb(process.env.DATABASE_URL), DATABASE_MIGRATION_URL: testDb(process.env.DATABASE_MIGRATION_URL), DATABASE_PURGE_URL: testDb(process.env.DATABASE_PURGE_URL) },
+  env: { NODE_ENV: 'test', STORAGE_PATH: join(tmpdir(), 'ats-test-storage'), LOG_LEVEL: 'silent', SMTP_ALLOW_PRIVATE_HOSTS: 'false',
+    // Never the real ones from .env.
+    SEED_COMPANY_NAME: 'Env Mail', SMTP_HOST: '93.184.215.14', SMTP_PORT: '587', SMTP_USER: 'env@mail.example', SMTP_PASS: 'env-secret', SMTP_FROM: 'Env Jobs <env@mail.example>',
+    DATABASE_URL: testDb(process.env.DATABASE_URL), DATABASE_MIGRATION_URL: testDb(process.env.DATABASE_MIGRATION_URL), DATABASE_PURGE_URL: testDb(process.env.DATABASE_PURGE_URL) },
 };
 
 export default defineConfig({
