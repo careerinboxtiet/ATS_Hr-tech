@@ -56,7 +56,7 @@ test('A job is filled: find, apply, rank, evidence, stages, conflict, withdraw',
   await hr.goto(list);
   await hr.getByRole('link', { name: 'Rahul Verma' }).click();
   await hr.getByText('Hard skills').click();
-  await hr.getByRole('button', { name: /Node\.js/ }).click();
+  await hr.getByRole('button', { name: /^Node\.js/ }).click();
   await expect(hr.locator('mark.mark--found')).toHaveText('Node.js');
   await expect(hr.locator('mark.mark--found')).toBeInViewport();
 

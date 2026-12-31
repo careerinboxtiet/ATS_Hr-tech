@@ -112,7 +112,8 @@ test('pages for the Platform Owner fit every width, with touch targets of 44 px'
 
 test('staff and candidate pages fit every width, with touch targets of 44 px', async ({ browser }, info) => {
   test.setTimeout(300_000);
-  const hr = await as(browser, 'asha@acme.test');
+  // Not Asha: this opens so many pages that together with the other tests she would reach her limit of requests.
+  const hr = await as(browser, 'ravi@acme.test');
   const { list, apply: path } = await publish(hr, newTitle());
   const person = await as(browser, null);
   await newCandidate(person);
