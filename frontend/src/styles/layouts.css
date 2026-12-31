@@ -1,5 +1,8 @@
+.page, .washes { min-height: 100dvh; }
+/* The footer stays at the bottom of a short page. */
+.page:not(.focus) { display: grid; grid-template: auto 1fr auto / minmax(0, 1fr); }
+.page__foot .theme-select { margin-left: auto; }
 .washes {
-  min-height: 100dvh;
   background:
     radial-gradient(48% 56% at 8% 4%, var(--wash-peach), transparent),
     radial-gradient(44% 52% at 92% 0%, var(--wash-blue), transparent),
@@ -39,7 +42,7 @@
 
 /* D. Public and candidate pages */
 .page__top { border-bottom: 1px solid var(--glass-edge); background: var(--glass-panel); }
-.page__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; max-width: 1008px; margin: 0 auto; padding: 12px 24px; }
+.page__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; max-width: var(--page-width, 1008px); margin: 0 auto; padding: 12px 24px; }
 .menu { display: flex; flex-wrap: wrap; flex: 1; gap: 4px; }
 .menu a { display: flex; align-items: center; min-height: var(--control-small); padding: 4px 12px; border-radius: var(--radius-button); color: var(--text-muted); font-size: 14px; text-decoration: none; transition: color 180ms var(--ease), background-color 180ms var(--ease); }
 .menu a:hover { color: var(--text); }
@@ -47,7 +50,7 @@
 .page__account { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-width: 0; }
 .page__account:has(.account-name) .menu-button { min-width: 0; }
 .account-name { min-width: 0; max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.page__main { display: grid; gap: 24px; max-width: 1008px; margin: 0 auto; padding: 32px 24px 48px; }
+.page__main { display: grid; align-content: start; gap: 24px; width: 100%; max-width: var(--page-width, 1008px); margin: 0 auto; padding: 32px 24px 48px; }
 .page__main > p { color: var(--text-body); }
 
 @media (pointer: coarse) {
@@ -131,6 +134,7 @@
 }
 @media (prefers-reduced-transparency: reduce) { .rail { background: var(--surface-solid); } }
 
-.page__foot { display: flex; flex-wrap: wrap; gap: 8px 24px; max-width: 1008px; margin: 0 auto; padding: 0 24px 32px; font-size: 14px; }
+.page__foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; width: 100%; max-width: var(--page-width, 1008px); margin: 0 auto; padding: 0 24px 32px; font-size: 14px; }
+@media (max-width: 480px) { .page__foot { padding-inline: 16px; } }
 .prose { display: grid; gap: 12px; max-width: 640px; color: var(--text-body); }
 .prose h2 { margin-top: 12px; }

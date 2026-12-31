@@ -1,0 +1,112 @@
+/* The page for visitors. The highlighter from the wordmark is its one bright colour. */
+.page:has(.home) { --page-width: 1200px; }
+.home { display: grid; gap: 96px; padding-block: 16px 48px; }
+.home__section { display: grid; gap: 24px; min-width: 0; }
+.home .heading-row { align-items: baseline; }
+.home__intro { display: grid; gap: 12px; }
+.home h2 { font-size: 28px; line-height: 34px; letter-spacing: 0; text-wrap: balance; }
+.home h3 { font-size: 16px; line-height: 22px; }
+.home p { color: var(--text-body); }
+.home__intro p { max-width: 560px; }
+.home .hero__actions .button, .home__close .button, .hiring .button { min-height: 44px; padding-inline: 20px; }
+
+.hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; align-items: center; }
+.hero__text { display: grid; gap: 24px; }
+.hero h1 { font-size: clamp(36px, 4.4vw, 56px); line-height: 1.08; letter-spacing: -0.02em; }
+/* A stroke of the pen: it starts below the line above, so it never covers it. */
+.hero h1 mark { padding: 0 8px; border-radius: 0; background: linear-gradient(transparent 22%, var(--highlight) 22% 92%, transparent 92%); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hero__text > p { font-size: 18px; line-height: 28px; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* A resume on a desk pad, with its score beside it */
+.desk { display: grid; grid-template-columns: minmax(0, 1fr) 224px; gap: 24px; margin: 0; padding: 32px 24px 0 32px; border-radius: 20px; background: var(--highlight); overflow: hidden; container-type: inline-size; }
+.sheet { display: grid; align-content: start; gap: 16px; padding: 28px 28px 40px; border-radius: 6px 6px 0 0; background: var(--surface-solid); font-size: 13px; line-height: 20px; letter-spacing: 0; box-shadow: var(--shadow-panel); }
+.sheet__name { font-size: 20px; line-height: 24px; font-weight: 500; }
+.desk p { color: var(--text-body); }
+.desk .sheet__name, .desk .sheet__title, .desk .points p { color: var(--text); }
+.points__job { display: grid; gap: 8px; align-self: end; padding-top: 16px; border-top: 1px solid var(--highlight-edge); font-size: 14px; line-height: 20px; }
+.points__job ul { display: grid; gap: 4px; }
+.sheet__part { display: grid; gap: 4px; }
+.sheet__title { padding-bottom: 4px; border-bottom: 1px solid var(--line); font-weight: 500; }
+.sheet__job { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 12px; }
+.sheet__job:not(:nth-child(2)) { margin-top: 8px; }
+.sheet mark { margin-inline: -2px; padding: 1px 2px; border-radius: 3px; background: none; color: inherit; transition: background-color 180ms var(--ease), color 180ms var(--ease); }
+.sheet mark[data-on='true'] { background: var(--highlight); color: var(--text); }
+@container (min-width: 760px) { .sheet { font-size: 15px; line-height: 24px; } }
+.points { display: grid; grid-template-rows: auto auto auto 1fr; gap: 16px; padding-bottom: 32px; }
+.points .ring circle { stroke: var(--surface-solid); }
+.points .ring .ring__arc { stroke: var(--blue); }
+.points__list { display: grid; gap: 4px; margin-inline: -12px; }
+.points__list button { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 36px; padding: 4px 12px; border: 0; border-radius: var(--radius-button); background: none; color: var(--text); font-size: 14px; text-align: left; cursor: pointer; transition: background-color 180ms var(--ease); }
+.points__list button:hover { background: color-mix(in srgb, var(--surface-solid) 48%, transparent); }
+.points__list button[aria-pressed='true'] { background: var(--surface-solid); }
+.points__of { white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* Room for the longest reason, so choosing another part moves nothing. */
+.points > [role='status'] { min-height: 80px; font-size: 14px; line-height: 20px; }
+
+.how { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; counter-reset: step; }
+.how li { display: grid; align-content: start; gap: 8px; padding-top: 16px; border-top: 1px solid var(--line-field); counter-increment: step; }
+.how li::before { content: counter(step); color: var(--text-muted); font-variant-numeric: tabular-nums; }
+
+.counts { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 64px; align-items: end; }
+.shares { display: flex; gap: 4px; }
+.shares li { flex: var(--share) 1 0; display: grid; align-content: start; gap: 4px; min-width: 0; font-size: 14px; line-height: 19px; }
+.shares li::before { content: ''; height: 56px; margin-bottom: 8px; border-radius: 6px; background: var(--line-field); }
+.shares li:first-child::before { background: var(--blue); }
+.shares li:nth-child(n + 4)::before { opacity: 0.6; }
+.shares span { order: 1; }
+.shares strong { font-size: 20px; line-height: 24px; letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.unseen { display: grid; gap: 16px; }
+.unseen ul { display: grid; gap: 8px; }
+.unseen li { display: grid; grid-template-columns: 120px 1fr; align-items: center; gap: 12px; }
+/* Blacked out, the way a marker covers a line on paper */
+.unseen li::after { content: ''; width: 72%; height: 16px; border-radius: 3px; background: var(--text); }
+.unseen li:nth-child(2n)::after { width: 48%; }
+.unseen li:nth-child(3n)::after { width: 88%; }
+
+.hiring { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 48px; align-items: center; padding: 48px; border-radius: 20px; background: var(--surface-solid); color: var(--text); }
+.hiring__text { display: grid; justify-items: start; gap: 24px; }
+.hiring__text ul { display: grid; gap: 8px; color: var(--text-body); }
+.ranked { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; }
+.ranked caption { padding-bottom: 12px; color: var(--text-muted); text-align: left; }
+.ranked th, .ranked td { height: 52px; padding: 8px 12px 8px 0; border-top: 1px solid var(--line); font-weight: 400; text-align: left; }
+.ranked thead th { height: 40px; color: var(--text-muted); }
+.ranked tbody th { font-weight: 500; }
+.ranked .chip { white-space: nowrap; }
+.ranked tr > :last-child { width: 1%; padding-right: 0; }
+
+.home__close { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px; padding-top: 48px; border-top: 1px solid var(--line-field); }
+
+@media (max-width: 1080px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero__text { max-width: 640px; }
+  .hiring { grid-template-columns: minmax(0, 1fr); }
+  .shares { display: grid; gap: 8px; }
+  .shares li { grid-template-columns: 120px 32px minmax(0, 1fr); align-items: center; gap: 8px; }
+  .shares span { order: -1; }
+  .shares li::before { order: 1; width: calc(var(--share) / 40 * 100%); height: 16px; margin: 0; border-radius: 4px; }
+  .shares strong { font-size: 14px; line-height: 19px; text-align: right; }
+}
+@media (max-width: 820px) {
+  .home { gap: 64px; }
+  .how { grid-template-columns: 1fr 1fr; }
+  .counts { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .unseen { max-width: 360px; }
+}
+@media (max-width: 640px) {
+  .home h2 { font-size: 24px; line-height: 30px; }
+  .desk { grid-template-columns: minmax(0, 1fr); padding: 20px 16px 0; }
+  .points { order: -1; padding-bottom: 0; }
+  .points__job { display: none; }
+  .points__list { margin-inline: 0; }
+  .points__list button { min-height: 44px; }
+  .points > [role='status'] { min-height: 40px; }
+  .sheet { padding: 20px 16px 24px; }
+  .how { grid-template-columns: minmax(0, 1fr); }
+  .hiring { padding: 32px 20px; margin-inline: -4px; }
+  .ranked thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .ranked tr { display: grid; grid-template-columns: minmax(0, 1fr) 112px; align-items: center; gap: 4px 12px; padding: 12px 0; border-top: 1px solid var(--line); }
+  .ranked :is(th, td) { height: auto; padding: 0; border: 0; }
+  .ranked tr > :last-child { width: auto; justify-self: end; }
+}
+@media (pointer: coarse) { .points__list button { min-height: 44px; } }

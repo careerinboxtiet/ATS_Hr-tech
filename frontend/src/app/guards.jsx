@@ -1,5 +1,6 @@
 import { Navigate, Outlet, useLocation, useSearchParams } from 'react-router';
 import { useMe } from '../api/auth.js';
+import { HomePage } from '../features/home/HomePage.jsx';
 import { ErrorState, NoAccess, Skeleton } from '../components/states.jsx';
 import { ROLE_HOME } from '../lib/constants.js';
 import { safeNext } from '../lib/safe-next.js';
@@ -26,5 +27,5 @@ export function LoggedOutOnly() {
   return useGuard((me) => (me ? <Navigate replace to={safeNext(params.get('next')) ?? ROLE_HOME[me.role]} /> : <Outlet />));
 }
 
-/** "/" goes to the role's home, or to the open jobs for a visitor. */
-export const RootRedirect = () => useGuard((me) => <Navigate replace to={me ? ROLE_HOME[me.role] : '/jobs'} />);
+/** "/" is the home page for a visitor. Everyone else goes to the home of their role. */
+export const Root = () => useGuard((me) => (me ? <Navigate replace to={ROLE_HOME[me.role]} /> : <HomePage />));

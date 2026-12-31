@@ -87,7 +87,7 @@ async function checkWidths(browser, paths, storageState) {
 
 test('public pages fit every width, with touch targets of 44 px', async ({ browser }) => {
   test.setTimeout(120_000);
-  await checkWidths(browser, ['/login', '/signup', '/forgot-password', '/reset-password?token=x', '/accept-invite?token=x', '/jobs', '/privacy', '/credits', '/dev/components']);
+  await checkWidths(browser, ['/', '/login', '/signup', '/forgot-password', '/reset-password?token=x', '/accept-invite?token=x', '/jobs', '/privacy', '/credits', '/dev/components']);
 });
 
 test('pages for leaders fit every width, with touch targets of 44 px', async ({ browser }) => {

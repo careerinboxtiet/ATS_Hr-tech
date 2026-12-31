@@ -14,7 +14,7 @@ export function PageLayout({ children }) {
   const { data: me } = useMe();
   useLive();
   return (
-    <div className="washes">
+    <div className="page">
       <a className="skip button button--secondary" href="#content">Skip to the content</a>
       <header className="page__top">
         <div className="page__bar">
@@ -23,7 +23,6 @@ export function PageLayout({ children }) {
             {Object.entries(me?.role === 'candidate' ? CANDIDATE_MENU : { '/jobs': 'Jobs' }).map(([to, text]) => <NavLink key={to} to={to}>{text}</NavLink>)}
           </nav>
           <div className="page__account">
-            <ThemeSelect />
             {me ? <><Bell /><AccountMenu /></> : me === null && (
               <>
                 <Link className="button button--plain button--small" to="/login">Log in</Link>
@@ -34,7 +33,7 @@ export function PageLayout({ children }) {
         </div>
       </header>
       <main id="content" className="page__main" tabIndex={-1}><OfflineNote />{children ?? <Outlet />}</main>
-      <footer className="page__foot"><Link to="/privacy">Privacy notice</Link><Link to="/credits">Credits</Link></footer>
+      <footer className="page__foot"><Link to="/privacy">Privacy notice</Link><Link to="/credits">Credits</Link><ThemeSelect /></footer>
     </div>
   );
 }

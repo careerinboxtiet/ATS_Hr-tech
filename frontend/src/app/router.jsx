@@ -11,7 +11,7 @@ import { JobsPage } from '../features/jobs/JobsPage.jsx';
 import { CreditsPage } from '../features/legal/CreditsPage.jsx';
 import { PrivacyPage } from '../features/legal/PrivacyPage.jsx';
 import { STAFF_ROLES } from '../lib/constants.js';
-import { LoggedOutOnly, RequireRole, RootRedirect } from './guards.jsx';
+import { LoggedOutOnly, RequireRole, Root } from './guards.jsx';
 import { FocusLayout } from './layouts/FocusLayout.jsx';
 import { PageLayout } from './layouts/PageLayout.jsx';
 
@@ -99,7 +99,7 @@ export const router = createBrowserRouter([
       {
         element: <PageLayout />,
         children: [
-          { path: '/', element: <RootRedirect /> },
+          { path: '/', element: <Root /> },
           { path: '/jobs', element: <JobsPage /> },
           { path: '/jobs/:slug', element: <JobPage /> },
           { path: '/privacy', element: <PrivacyPage /> },

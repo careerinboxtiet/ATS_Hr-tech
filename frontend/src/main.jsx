@@ -10,6 +10,7 @@ import './themes/glass-dark.css';
 import './styles/base.css';
 import './styles/components.css';
 import './styles/layouts.css';
+import './styles/home.css';
 
 // When a session ends, any call notices it, and the route guards then show the login page.
 const onError = (err) => { if (err.code === 'NOT_LOGGED_IN') queryClient.setQueryData(ME, null); };
