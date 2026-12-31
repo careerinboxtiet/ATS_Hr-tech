@@ -1,0 +1,725 @@
+# One skill per line: Name = alias, alias
+#   ~ after a name or alias: a typo still matches (only for long, distinctive names)
+#   ? after a name or alias: counts only in the skills section or beside another technical skill
+# The name is always an alias of itself. [type] applies to the lines below it.
+
+[hard] Programming languages
+JavaScript = Java Script, JS?, ES6, ECMAScript~
+TypeScript = Type Script, TS?
+Python = Python3, Python 3
+Java = Core Java, Advanced Java, J2EE, Java EE, Java 8, Java 11, Java 17
+C? = C language, C programming, Embedded C
+C++ = CPP, C plus plus, Cplusplus
+C# = C sharp, CSharp
+Go? = Golang, Go lang
+Rust?
+Ruby
+PHP = PHP7, PHP8, Core PHP
+Swift? = Swift programming, Swift language
+Kotlin
+Scala
+R? = R programming, R language, RStudio
+Perl
+Dart?
+Objective-C = Objective C, ObjC
+MATLAB
+Visual Basic = VB.NET, VBA, Visual Basic for Applications, Excel VBA
+Shell Scripting = Shell Script, Shell scripts, Bash, Bash Scripting, Unix Shell Scripting
+PowerShell~
+Assembly Language = Assembly programming
+COBOL
+Groovy
+Lua
+Haskell
+Elixir?
+Erlang
+Clojure
+Julia?
+Solidity
+SQL = Structured Query Language, SQL queries
+PL/SQL = PLSQL
+T-SQL = TSQL, Transact SQL
+HTML = HTML5, HTML 5
+CSS = CSS3, CSS 3
+SASS? = SCSS
+XML
+JSON
+ABAP = SAP ABAP
+Apex? = Salesforce Apex, Apex programming
+
+[hard] Web and app frameworks
+React = React.js~, ReactJS~, React JS
+Redux = Redux Toolkit
+Next.js = NextJS, Next JS
+Angular = AngularJS~, Angular JS, Angular.js, Angular 2+
+Vue.js = VueJS, Vue JS, Vue
+Nuxt.js = NuxtJS, Nuxt
+Svelte
+jQuery~ = J Query
+Bootstrap? = Bootstrap 4, Bootstrap 5, Twitter Bootstrap
+Tailwind CSS = Tailwind, TailwindCSS
+Material UI = MUI, Material-UI
+Node.js = NodeJS~, Node JS, Node
+Express? = Express.js, ExpressJS, Express JS
+NestJS = Nest.js, Nest JS
+Django = Django REST Framework, DRF
+Flask
+FastAPI = Fast API
+Spring? = Spring Framework, Spring MVC
+Spring Boot = SpringBoot~
+Spring Security
+Hibernate~ = JPA, Spring Data JPA
+Struts
+Servlets = JSP, JSP Servlets
+.NET = .NET Framework, Dot Net, DotNet
+.NET Core = Dot Net Core, .NET 6, .NET 8
+ASP.NET = ASP.NET MVC, ASP.NET Core, ASP.NET Web API
+Entity Framework = EF Core, Entity Framework Core
+Laravel~
+CodeIgniter~ = Code Igniter
+Symfony
+CakePHP
+WordPress~ = Word Press
+Magento~
+Shopify Development = Shopify Liquid, Liquid templating
+WooCommerce~ = Woo Commerce
+Drupal
+Joomla
+Ruby on Rails = Rails, RoR
+React Native = ReactNative~
+Flutter~
+Ionic
+Xamarin~
+Android Development = Android, Android SDK, Android Studio
+iOS Development = iOS, SwiftUI, UIKit, Xcode
+Jetpack Compose
+Electron? = Electron.js, ElectronJS
+Three.js = ThreeJS
+D3.js = D3
+WebSockets = WebSocket, Socket.io, Web Sockets
+Progressive Web Apps = PWA
+Web Accessibility = WCAG, a11y
+Responsive Web Design = Responsive Design, Responsive UI
+Webpack~
+Vite
+Babel?
+GraphQL~ = Graph QL
+REST API = REST APIs, RESTful API, RESTful APIs, RESTful services, REST web services, RESTful web services, RESTful, Rest?
+SOAP? = SOAP API, SOAP web services
+gRPC
+API Integration = API Integrations, Third party API integration, Third-party integrations
+API Development = API design, Web API, Web API development
+Microservices~ = Micro services, Microservice architecture, Microservices architecture
+Event-Driven Architecture = Event driven systems
+Object-Oriented Programming = OOP, OOPS, Object oriented design, OOAD, Object oriented programming concepts
+Data Structures and Algorithms = DSA, Data structures, Data structures & algorithms, Algorithms and data structures
+Design Patterns = Software design patterns
+System Design = High level design, HLD, Low level design, LLD, Distributed systems
+Multithreading~ = Multi-threading, Concurrency, Java concurrency
+Payment Gateway Integration = Payment gateway, Razorpay, Stripe integration, PayU
+Socket Programming
+Functional Programming
+Thymeleaf
+Unity? = Unity3D, Unity 3D
+Unreal Engine
+Game Development
+Blockchain~ = Block chain
+Smart Contracts
+Ethereum
+Web Scraping = BeautifulSoup, Beautiful Soup, Scrapy
+Embedded Systems = Embedded software
+Arduino
+Raspberry Pi
+IoT = Internet of Things
+Firmware Development = Firmware
+PLC Programming = PLC, Ladder logic
+SCADA
+VLSI = VLSI design
+Verilog = SystemVerilog, VHDL
+RTOS = FreeRTOS
+
+[hard] Databases
+PostgreSQL~ = Postgres~, Postgre SQL, PSQL
+MySQL = My SQL
+Microsoft SQL Server = SQL Server, MS SQL, MSSQL, MS SQL Server, SSMS
+Oracle Database = Oracle DB, Oracle SQL, Oracle 11g, Oracle 12c, Oracle 19c, Oracle?
+MongoDB~ = Mongo DB, Mongo, Mongoose
+Redis
+SQLite
+MariaDB
+Cassandra~ = Apache Cassandra
+DynamoDB~ = Dynamo DB, Amazon DynamoDB
+Elasticsearch~ = Elastic Search, ELK, ELK Stack, OpenSearch
+Neo4j
+Firebase~ = Firestore, Cloud Firestore
+Supabase
+CouchDB
+IBM DB2 = DB2
+Database Design = Database modelling, Data modelling, Data modeling, ER modelling, Normalisation, Schema design
+Query Optimization = SQL tuning, Query tuning, Query optimisation, Performance tuning
+Stored Procedures = Stored procedure
+Database Administration = DBA, Database management, DBMS, RDBMS
+Memcached
+
+[hard] Cloud and infrastructure
+AWS = Amazon Web Services, Amazon AWS, EC2, AWS EC2, AWS S3, Amazon S3, AWS Cloud
+AWS Lambda = Lambda functions, Serverless framework
+Microsoft Azure = Azure, MS Azure, Azure Cloud
+Google Cloud Platform = GCP, Google Cloud
+Serverless = Serverless architecture, Cloud functions, Azure Functions
+Linux = Linux administration, Unix, Ubuntu, RHEL, Red Hat Linux, CentOS
+Windows Server = Windows Server Administration
+Active Directory
+Networking = Computer networking, Computer networks, LAN, WAN, LAN/WAN
+TCP/IP = TCP IP
+DNS = DHCP
+Routing and Switching = Routing & switching, OSPF, BGP
+Network Security = Firewall, Firewalls, Firewall management
+VPN
+Virtualization = Virtualisation, Hyper-V
+Cloud Computing = Cloud architecture, Cloud infrastructure
+System Administration = System admin, Sysadmin, Server administration
+Site Reliability Engineering = SRE
+Incident Management = Incident response
+ITIL = ITIL v4, ITIL framework, ITSM
+Disaster Recovery = Backup and recovery
+IT Support = Technical support, Desktop support, Hardware troubleshooting, IT helpdesk
+DevOps~ = Dev Ops
+DevSecOps
+CI/CD = CI CD, CICD, Continuous integration, Continuous delivery, Continuous deployment, CI/CD pipelines
+Infrastructure as Code = IaC
+Containerization = Containerisation, Containerized applications
+Monitoring and Observability = Observability, Application monitoring
+Load Balancing = Load balancer, HAProxy
+
+[tool] Developer tools
+Git = Git version control
+GitHub~ = Git Hub
+GitLab = Git Lab
+Bitbucket~ = Bit Bucket
+SVN = Apache Subversion
+GitHub Actions
+GitLab CI = GitLab CI/CD
+Jenkins~
+CircleCI = Circle CI
+Azure DevOps = Azure Pipelines, Azure Boards
+Docker~ = Docker Compose, Docker Swarm
+Kubernetes~ = K8s, Amazon EKS, AWS EKS
+OpenShift~
+Helm? = Helm charts
+Terraform~
+Ansible
+Puppet?
+Chef? = Chef automation
+CloudFormation~ = AWS CloudFormation
+Prometheus~
+Grafana
+Datadog
+New Relic
+Splunk
+Nagios
+Kibana
+Nginx
+Apache HTTP Server = Apache server, Apache web server
+Apache Tomcat = Tomcat
+IIS
+Apache Kafka = Kafka
+RabbitMQ~ = Rabbit MQ
+ActiveMQ
+Amazon SQS = AWS SQS, Amazon SNS, AWS SNS
+Celery?
+Postman = Postman API
+Swagger = OpenAPI
+Maven = Apache Maven
+Gradle
+npm = Yarn
+Visual Studio Code = VS Code, VSCode
+Visual Studio
+IntelliJ IDEA = IntelliJ
+Eclipse? = Eclipse IDE
+VMware = VMware vSphere, ESXi
+Jira = Atlassian Jira
+Confluence = Atlassian Confluence
+ServiceNow~ = Service Now
+SonarQube~
+Wireshark
+Nmap
+Metasploit
+Burp Suite
+Cisco? = Cisco routers, Cisco networking
+Zabbix
+OpenStack
+
+[hard] Data and AI
+Data Analysis = Data analytics, Data analysing
+Data Visualization = Data visualisation, Dashboards, Dashboard development, Dashboarding
+Data Science
+Machine Learning = ML?, ML models, Machine learning models
+Deep Learning = Neural networks, CNN, RNN, LSTM
+Natural Language Processing = NLP
+Computer Vision = OpenCV, Image processing
+Generative AI = Gen AI, GenAI, LLM, LLMs, Large language models
+Prompt Engineering
+LangChain
+Artificial Intelligence = AI?, AI/ML
+Data Engineering
+ETL = ETL pipelines, ELT, Data pipelines, Data pipeline
+Data Warehousing = Data warehouse, DWH
+Data Mining
+Data Cleaning = Data cleansing, Data wrangling, Data preprocessing
+Data Governance = Data quality
+Big Data
+Statistics = Statistical analysis, Statistical modelling, Probability and statistics
+Predictive Modeling = Predictive modelling, Predictive analytics, Regression analysis, Regression models
+Time Series Analysis = Time series forecasting
+A/B Testing = AB testing, A/B tests, Split testing
+Business Intelligence = BI?, BI reporting
+MLOps
+Reinforcement Learning
+Recommendation Systems = Recommender systems
+Quantitative Analysis = Quantitative research
+Pandas
+NumPy
+Scikit-learn = Scikit learn, Sklearn
+TensorFlow~ = Tensor Flow
+PyTorch~
+Keras
+Matplotlib = Seaborn, Plotly
+Apache Spark = PySpark, Spark?, Spark SQL
+Hadoop~ = HDFS, MapReduce, Apache Hadoop
+Apache Hive = Hive?, HiveQL
+Apache Airflow = Airflow
+Databricks~ = Azure Databricks
+Snowflake? = Snowflake data warehouse, Snowflake DB
+Amazon Redshift = Redshift, AWS Redshift
+BigQuery~ = Big Query, Google BigQuery
+Azure Data Factory = ADF
+dbt? = Data build tool
+SPSS = IBM SPSS
+SAS? = SAS programming, Base SAS
+Stata
+Alteryx~
+Informatica~ = Informatica PowerCenter
+Talend
+SSIS = SSRS, SSAS
+
+[tool] Reporting
+Power BI = PowerBI~, Microsoft Power BI, DAX, Power Query
+Tableau~
+Looker = Google Looker
+Looker Studio = Google Data Studio, Data Studio
+QlikView = Qlik, Qlik Sense
+Microsoft Excel = MS Excel, Excel?, Advanced Excel, VLOOKUP, Pivot tables, MS-Excel, Excel macros
+Google Sheets
+Jupyter = Jupyter Notebook
+Zoho Analytics
+MIS Reporting = MIS, MIS reports, Management information system
+
+[hard] Testing
+Manual Testing = Manual test
+Automation Testing = Test automation, Automated testing, QA automation
+Software Testing = SDLC and STLC, STLC, QA testing, Quality assurance testing
+API Testing = Rest Assured, REST Assured API
+Performance Testing = Load testing, Stress testing
+Regression Testing = Sanity testing, Smoke testing
+Unit Testing = Unit tests
+Functional Testing
+User Acceptance Testing = UAT
+Test Cases = Test case design, Test planning, Test plans, Test case writing
+Mobile Testing = Mobile app testing
+Security Testing = Vulnerability assessment, VAPT, Penetration testing, Pen testing
+Test-Driven Development = TDD
+Behaviour-Driven Development = BDD, Behavior driven development
+
+[tool] Testing tools
+Selenium~ = Selenium WebDriver, Selenium Web Driver
+Cypress? = Cypress.io
+Playwright~
+Appium
+JMeter = Apache JMeter
+TestNG
+JUnit = JUnit 5
+Mockito
+Jest
+Mocha? = Chai
+PyTest = Py Test
+Cucumber? = Cucumber BDD, Gherkin
+Bugzilla
+TestRail
+LoadRunner
+HP ALM = HP QC, Quality Center
+
+[hard] Security
+Cyber Security = Cybersecurity, Information security, InfoSec
+Ethical Hacking
+SIEM
+SOC Analysis = SOC, Security operations center
+ISO 27001
+OAuth = OAuth2, OAuth 2.0, JWT, SSO, Single sign-on
+Identity and Access Management = IAM
+Cryptography = Encryption
+Risk Assessment
+GDPR = Data privacy
+OWASP = OWASP Top 10
+Threat Modelling = Threat modeling, Threat analysis
+
+[hard] Design
+UI Design = User interface design, UI development
+UX Design = User experience design, UX
+UI/UX Design = UI/UX, UX/UI
+User Research = UX research, Usability testing
+Wireframing = Wireframes, Wireframe
+Prototyping = Rapid prototyping
+Graphic Design = Graphic designing, Graphic designer
+Design Systems
+Interaction Design
+Visual Design
+Motion Graphics = Animation, 2D animation
+3D Modelling = 3D modeling, 3D animation
+Video Editing
+Typography
+Branding = Brand identity, Brand design
+Photography
+Packaging Design
+Interior Design
+
+[tool] Design tools
+Figma
+Adobe XD
+Sketch? = Sketch app
+InVision
+Adobe Photoshop = Photoshop~
+Adobe Illustrator = Illustrator?
+Adobe InDesign = InDesign
+Adobe Premiere Pro = Premiere Pro
+Adobe After Effects = After Effects
+Adobe Creative Suite = Adobe Creative Cloud
+CorelDRAW~ = Corel Draw
+Canva
+Blender?
+Final Cut Pro
+Webflow
+AutoCAD~ = Auto CAD
+SolidWorks~ = Solid Works
+CATIA
+Revit
+SketchUp
+ANSYS
+Creo? = PTC Creo
+STAAD Pro = STAAD.Pro
+Autodesk Maya
+
+[hard] Product and project
+Project Management = Project planning, Managing projects
+Product Management = Product strategy, Product roadmap, Product roadmaps
+Program Management = Programme management
+Agile = Agile methodology, Agile methodologies, Agile Scrum
+Scrum = Scrum master, Sprint planning
+Kanban
+Waterfall = Waterfall model
+SDLC = Software development life cycle, Software development lifecycle
+Business Analysis = Business analytics
+Requirements Gathering = Requirement gathering, Requirement analysis, Requirements analysis, BRD, FRD, User stories
+Process Improvement = Business process improvement, Process optimisation, Process optimization
+Six Sigma = Lean Six Sigma, Six sigma green belt
+Lean Manufacturing = Lean management, 5S, Kaizen
+Risk Management
+Stakeholder Management = Stakeholder engagement
+Change Management
+Budgeting = Budget management, Budget planning, Budgeting and forecasting
+Resource Planning = Resource management, Capacity planning
+Quality Assurance = Quality control, QA/QC, QA
+Technical Writing = Technical documentation, API documentation
+Code Review = Code reviews, Peer review
+Market Research
+Competitor Analysis = Competitive analysis, Competitor research
+Go-to-Market Strategy = GTM strategy, Go to market
+
+[tool] Office and collaboration
+Microsoft Office = MS Office, MS-Office, Office 365, Microsoft 365, MS Office Suite
+Microsoft Word = MS Word
+Microsoft PowerPoint = MS PowerPoint, PowerPoint~
+Microsoft Outlook = MS Outlook
+Microsoft Access = MS Access
+Microsoft Project = MS Project
+Microsoft Visio = MS Visio, Visio
+SharePoint~ = Microsoft SharePoint, Share Point
+Microsoft Teams = MS Teams
+Power Automate = Microsoft Power Automate, Power Apps, PowerApps
+Google Workspace = G Suite, GSuite, Google Docs
+Slack?
+Trello
+Asana
+Notion?
+Monday.com
+ClickUp
+Miro
+Zoom?
+Zapier = Make.com
+UiPath = Robotic process automation, RPA
+Automation Anywhere = Blue Prism
+
+[hard] Sales
+Sales? = Selling, Sales experience, Sales process, Sales targets, Sales target, Sales executive, Sales manager, Sales officer, Sales representative, Sales associate
+B2B Sales = B2B, Business to business sales, B2B selling
+B2C Sales = B2C
+Corporate Sales = Enterprise sales, Institutional sales
+Inside Sales = Inside selling
+Field Sales = Outside sales, Direct sales, Door to door sales
+Channel Sales = Channel management, Dealer management, Distributor management, Dealer network
+Retail Sales = Retail, Retail management
+SaaS Sales = Software sales, IT sales
+Solution Selling = Consultative selling, Consultative sales
+Business Development = BD?, New business development
+Lead Generation = Generating leads, Lead gen, Lead generating
+Lead Qualification = Qualifying leads, Lead nurturing
+Cold Calling = Cold calls, Cold call
+Cold Emailing = Cold email, Cold emails, Email outreach
+Telesales = Telemarketing, Tele calling, Telecalling, Tele sales
+Prospecting = Sales prospecting
+Account Management = Client account management
+Key Account Management = Key accounts, KAM, Strategic accounts, Key account handling
+Client Acquisition = Customer acquisition, New client acquisition
+Client Relationship Management = Client relationship, Client relations, Client servicing, Client handling, Customer relationship management
+Sales Forecasting = Sales forecast, Demand forecasting
+Pipeline Management = Sales pipeline, Sales pipeline management, Funnel management
+Sales Closing = Closing deals, Deal closure, Deal closing
+Upselling = Up-selling, Cross-selling, Cross selling, Upselling and cross-selling
+Territory Management = Territory sales, Area sales management
+Sales Strategy = Sales planning
+Sales Operations = Sales ops
+Sales Training
+Sales Presentations = Product demos, Product demonstration, Product demonstrations, Sales demos, Product demo
+Proposal Writing = Proposal preparation, RFP, RFPs, RFP response
+Tendering = Tender management, Government tenders, GeM portal
+Pre-Sales = Presales
+After-Sales Service = After sales support, Post sales support
+Pricing Strategy = Pricing
+Contract Management = Contract negotiation, Contract negotiations
+Merchandising = Visual merchandising
+Distribution Management = Distribution network, FMCG distribution
+Real Estate Sales = Property sales
+Insurance Sales = Insurance advising
+Pharma Sales = Medical sales, Pharmaceutical sales
+Revenue Growth = Revenue generation
+Sales Reporting = Sales reports, Sales analysis
+Loan Sales = Loan processing, Home loans
+CASA = CASA sales
+
+[tool] Sales tools
+Salesforce~ = Salesforce CRM, Sales force, SFDC, Salesforce.com
+HubSpot~ = HubSpot CRM, Hub Spot
+Zoho CRM = Zoho?
+Freshsales = Freshworks CRM
+Pipedrive
+LeadSquared~ = Lead Squared
+Microsoft Dynamics = Dynamics 365, MS Dynamics, Dynamics CRM
+LinkedIn Sales Navigator = Sales Navigator
+Apollo.io
+ZoomInfo
+Outreach.io
+CRM = CRM software, CRM tools
+SAP CRM
+Zendesk~
+Freshdesk~
+Intercom?
+IndiaMART
+JustDial = Just Dial
+
+[hard] Marketing
+Digital Marketing = Online marketing, Internet marketing
+SEO = Search engine optimization, Search engine optimisation, On-page SEO, Off-page SEO
+SEM = Search engine marketing
+PPC = Pay per click, Paid ads, Paid advertising, Paid marketing
+Social Media Marketing = SMM, Social media management, Social media
+Content Marketing = Content strategy
+Content Writing = Copywriting, Copy writing, Blog writing, Creative writing
+Email Marketing = Email campaigns
+Performance Marketing
+Influencer Marketing
+Affiliate Marketing
+Brand Management = Brand building, Brand marketing
+Marketing Strategy = Marketing planning
+Campaign Management = Marketing campaigns, Campaign planning
+Event Management = Event planning, Events management
+Public Relations = Media relations
+Conversion Rate Optimization = CRO, Conversion optimization
+Marketing Automation
+Product Marketing
+Keyword Research
+Link Building
+E-commerce = Ecommerce, E commerce, Ecommerce management
+Marketplace Management = Amazon Seller Central, Flipkart Seller Hub, Amazon marketplace
+Growth Marketing = Growth hacking
+
+[tool] Marketing tools
+Google Analytics = GA4, Google Analytics 4
+Google Ads = Google AdWords, AdWords
+Meta Ads = Facebook Ads, Facebook Ads Manager, Meta Business Suite, Instagram Ads
+Google Tag Manager = GTM
+Google Search Console = Search Console
+SEMrush~ = SEM Rush
+Ahrefs
+Mailchimp~ = Mail Chimp
+Hootsuite = Buffer app
+Marketo
+WebEngage = MoEngage, CleverTap
+Amazon Ads = Amazon advertising
+
+[hard] Finance and accounts
+Accounting = Accountancy, Financial accounting, Bookkeeping, Book keeping
+Accounts Payable = AP?, Accounts payable processing
+Accounts Receivable = AR?
+Bank Reconciliation = BRS, Reconciliation, Reconciliations, Bank reconciliation statement
+GST = GST filing, GST returns, GST return filing, GST compliance, Goods and Services Tax, GSTR-1, GSTR 3B
+TDS = TDS filing, TDS returns, TDS return filing, Tax deducted at source
+Income Tax = ITR filing, Income tax return, Income tax returns, Direct tax, Direct taxation
+Indirect Tax = Indirect taxation
+Taxation = Tax planning, Tax compliance
+Auditing = Internal audit, Statutory audit, Internal auditing, Audit?, Tax audit
+Financial Analysis = Financial analytics
+Financial Modeling = Financial modelling
+Financial Reporting = Financial statements, Preparation of financial statements, Balance sheet, Balance sheet finalisation, Finalisation of accounts
+Financial Planning = FP&A, Financial planning and analysis
+Cost Accounting = Costing, Product costing
+Investment Analysis = Equity research, Portfolio management, Wealth management
+Investment Banking
+Credit Analysis = Credit appraisal, Credit risk, Underwriting
+Treasury Management = Cash flow management, Cash management, Fund management
+IFRS = Ind AS, Indian Accounting Standards
+US GAAP = GAAP
+Payroll = Payroll processing, Payroll management
+Invoicing = Billing?, Billing executive, Billing and invoicing, Invoice processing
+Journal Entries = General ledger, Ledger posting
+MIS and Budget Reporting = Variance analysis
+Valuation = Business valuation
+Stock Market = Equity trading, Derivatives, Mutual funds
+KYC = AML, KYC/AML, Anti money laundering
+Banking = Retail banking, Banking operations
+Company Law = Corporate law, ROC filing, ROC compliance, Secretarial compliance
+
+[tool] Finance tools
+Tally = Tally software
+Tally Prime = TallyPrime~
+Tally ERP 9 = Tally ERP, Tally.ERP 9, Tally ERP9
+QuickBooks~ = Quick Books
+Zoho Books
+Xero
+Busy Accounting = Busy software, Busy accounting software
+Marg ERP = Marg software
+SAP? = SAP ERP, SAP S/4HANA, S/4HANA, SAP HANA
+SAP FICO = SAP FI, SAP FI/CO, SAP CO
+SAP MM
+SAP SD
+SAP HCM = SAP HR, SuccessFactors
+SAP BusinessObjects = SAP BO, SAP BW
+Oracle ERP = Oracle Financials, Oracle EBS, Oracle Fusion, Oracle Apps
+ERP = ERP systems, ERP software, ERP implementation
+Bloomberg Terminal = Bloomberg?
+ClearTax
+
+[hard] People and operations
+Recruitment = Recruiting, Talent acquisition, Hiring?, End to end recruitment, IT recruitment
+Sourcing? = Candidate sourcing, Talent sourcing
+Employee Engagement
+Performance Management = Performance appraisal, Performance appraisals
+HR Operations = Human resource management, HR generalist, HRMS, HRIS
+Onboarding = Employee onboarding, Induction
+Employee Relations = Grievance handling, Industrial relations
+Labour Law = Labour laws, Labor law, Statutory compliance, PF and ESIC, PF, ESIC
+Training and Development = Learning and development, L&D, Corporate training, Employee training
+Compensation and Benefits = Compensation & benefits, C&B
+Operations Management = Business operations
+Supply Chain Management = Supply chain, SCM
+Logistics = Logistics management, Freight forwarding, Shipping
+Inventory Management = Inventory control, Stock management, Inventory
+Warehouse Management = Warehousing, WMS
+Procurement = Purchasing, Purchase management, Strategic sourcing
+Vendor Management = Vendor negotiation, Vendor development, Supplier management
+Import and Export = Import export, Export documentation, EXIM, Customs clearance
+Production Planning = PPC planning, Production management, Production planning and control
+Facility Management = Office administration, Admin work
+Customer Service = Customer support, Customer care, Customer handling
+Customer Success = Customer success management, Customer retention
+Technical Sales = Sales engineering
+Call Center Operations = BPO, Voice process, Non voice process, Call centre
+Data Entry = Data entry operations, Typing
+Quality Management = TQM, ISO 9001, Quality management system, QMS
+Health and Safety = HSE, EHS, Industrial safety, Fire safety
+Preventive Maintenance = Machine maintenance, Equipment maintenance, Plant maintenance
+Electrical Engineering = Electrical design, Electrical maintenance
+Mechanical Design = Machine design, Product design engineering, GD&T
+CNC Machining = CNC, CNC programming
+HVAC = HVAC systems
+Civil Engineering = Site supervision, Site engineering, Quantity surveying, Structural design
+Teaching = Classroom teaching, Lesson planning, Curriculum development
+Legal Drafting = Contract drafting, Legal research
+Translation = Transcription
+Clinical Research = Pharmacovigilance, Good clinical practice
+Patient Care = Nursing
+Hotel Management = Front office operations, Food and beverage service, Housekeeping
+
+[soft] Soft skills
+Communication = Communication skills, Verbal communication, Written communication, Communicating, Good communicator, Excellent communication skills, Client communication
+Leadership = Leadership skills, Leading teams, Led a team, Led team, Led a team of, Team leadership, Leading a team, Team lead, Led the team, Headed a team, Headed the team
+Teamwork = Team work, Team player, Collaboration, Collaborated, Collaborative, Cross-functional collaboration, Cross functional teams, Worked with cross-functional teams, Collaborating
+Problem Solving = Problem-solving, Problem solver, Troubleshooting, Solving problems
+Negotiation = Negotiation skills, Negotiated, Negotiating
+Time Management = Meeting deadlines, Prioritisation, Prioritization, Met deadlines
+Presentation Skills = Public speaking, Presenting to clients, Delivered presentations
+Analytical Skills = Analytical thinking, Analytical, Critical thinking, Logical thinking
+Decision Making = Decision-making
+Adaptability = Adaptable, Flexibility, Quick learner, Fast learner
+Creativity = Creative thinking
+Attention to Detail = Detail oriented, Detail-oriented
+Mentoring = Mentored, Coaching, Coached, Mentorship, Mentored juniors, Mentored junior
+Interpersonal Skills = Interpersonal, People skills, Interpersonal communication
+Team Management = Managed a team, Managed a team of, Managing a team, People management, Managing teams, Team handling, Handled a team, Handled a team of, Team building
+Conflict Resolution = Conflict management
+Customer Focus = Customer centric, Customer orientation, Customer-focused
+Self-Motivation = Self motivated, Self-starter, Self starter, Proactive
+Multitasking = Multi-tasking, Multi tasking
+Work Ethic = Hardworking, Hard working, Dedication
+Emotional Intelligence = Empathy
+Relationship Building = Rapport building, Building relationships
+Active Listening = Listening skills
+Organisational Skills = Organizational skills, Organisation skills, Organized
+Strategic Thinking = Strategic planning
+Persuasion = Persuasive, Convincing skills, Influencing
+Ownership = Accountability, Takes ownership
+Working Under Pressure = Work under pressure, Ability to work under pressure
+
+[certificate] Certificates and qualifications
+Chartered Accountant = Chartered accountancy, CA Final, CA Inter, CA Intermediate, ICAI
+Company Secretary = ICSI, CS Executive, CS Professional
+Cost and Management Accountant = CMA Final, CMA Inter, ICMAI, ICWA, Certified management accountant
+CFA = Chartered financial analyst, CFA Level 1, CFA Level I, CFA Level 2
+ACCA = Association of Chartered Certified Accountants
+CPA = Certified public accountant
+FRM = Financial risk manager
+PMP = Project management professional
+PRINCE2
+Certified ScrumMaster = CSM, Certified scrum master, PSM I
+AWS Certified Solutions Architect = AWS Solutions Architect Associate, AWS Certified Solutions Architect Associate, AWS Solutions Architect
+AWS Certified Developer = AWS Certified Developer Associate
+AWS Certified Cloud Practitioner = AWS Cloud Practitioner
+Azure Fundamentals = AZ-900, Microsoft Azure Fundamentals
+Azure Administrator = AZ-104, Microsoft Azure Administrator
+Google Cloud Certified = Google Associate Cloud Engineer, Google Professional Cloud Architect
+CCNA = Cisco Certified Network Associate
+CCNP = Cisco Certified Network Professional
+CompTIA Security+ = CompTIA Security Plus
+CEH = Certified ethical hacker
+CISSP
+CISA
+RHCSA = Red Hat Certified System Administrator, RHCE
+Certified Kubernetes Administrator = CKA, CKAD
+Oracle Certified Java Programmer = OCJP, SCJP, OCPJP, Oracle Certified Professional Java
+Salesforce Certified Administrator = Salesforce Administrator certification, Salesforce Admin certification
+Google Analytics Certification = Google Analytics certified, Google Analytics individual qualification
+Google Ads Certification = Google Ads certified
+HubSpot Certification = HubSpot Academy, HubSpot inbound certification
+ISTQB = ISTQB Foundation
+NISM = NISM certification, NISM Series VIII
+IRDA Certification = IRDA, IRDAI
+SHRM = SHRM-CP

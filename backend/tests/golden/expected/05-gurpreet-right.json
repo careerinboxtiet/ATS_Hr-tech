@@ -1,0 +1,983 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "Gurpreet Singh\nEmbedded Engineer\ngurpreet.singh@example.com | +91-172-4567890 | Mohali, Punjab | github.com/gurpreet-embedded\nSUMMARY\nEmbedded engineer working on farm pumps and meters.\nWORK EXPERIENCE\nEmbedded Engineer\tMay 2022 – Present\nDoaba Pumps Pvt Ltd, Mohali\n• Wrote firmware in C and C++ for 9,000 pump controllers\n• Cut power use by 22% with a new sleep mode\n• Tested boards with Python scripts\nHardware Engineer\tJul 2020 – Apr 2022\nSutlej Meters, Ludhiana\n• Go to person for 14 field failures in the first year\n• Drew circuit boards for 3 water meters\nEDUCATION\nB.Tech in Electronics and Communication\t2020\nPunjab Valley University\nSKILLS\nSkills: C, MATLAB, IoT, RTOS, R",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 125,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 133,
+    "end": 185,
+    "headingStart": 126,
+    "headingEnd": 133
+   },
+   {
+    "key": "experience",
+    "start": 201,
+    "end": 562,
+    "headingStart": 186,
+    "headingEnd": 201
+   },
+   {
+    "key": "education",
+    "start": 572,
+    "end": 642,
+    "headingStart": 563,
+    "headingEnd": 572
+   },
+   {
+    "key": "skills",
+    "start": 649,
+    "end": 681,
+    "headingStart": 643,
+    "headingEnd": 649
+   }
+  ],
+  "headings": {
+   "known": 4,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "gurpreet.singh@example.com",
+    "start": 33,
+    "end": 59,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+911724567890",
+    "start": 62,
+    "end": 77,
+    "confidence": "high"
+   },
+   {
+    "key": "github",
+    "value": "github.com/gurpreet-embedded",
+    "start": 97,
+    "end": 125,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Gurpreet Singh",
+    "start": 0,
+    "end": 14,
+    "confidence": "high"
+   },
+   {
+    "key": "headline",
+    "value": "Embedded Engineer",
+    "start": 15,
+    "end": 32,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "Embedded Engineer",
+   "family": "embedded_engineer"
+  },
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "Embedded Engineer",
+    "titleId": "Embedded Engineer",
+    "titleFamily": "embedded_engineer",
+    "employer": "Doaba Pumps Pvt Ltd",
+    "startMonth": 24268,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 202,
+    "titleSpan": [
+     202,
+     219
+    ],
+    "employerSpan": [
+     239,
+     258
+    ],
+    "dateSpan": [
+     220,
+     238
+    ],
+    "end": 404,
+    "ordinal": 0,
+    "months": 56
+   },
+   {
+    "kind": "job",
+    "title": "Hardware Engineer",
+    "titleId": "Hardware Engineer",
+    "titleFamily": "embedded_engineer",
+    "employer": "Sutlej Meters",
+    "startMonth": 24246,
+    "endMonth": 24267,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 405,
+    "titleSpan": [
+     405,
+     422
+    ],
+    "employerSpan": [
+     443,
+     456
+    ],
+    "dateSpan": [
+     423,
+     442
+    ],
+    "end": 562,
+    "ordinal": 1,
+    "months": 22
+   }
+  ],
+  "educations": [
+   {
+    "degree": "B.Tech",
+    "degreeLevel": 4,
+    "fieldOfStudy": "Electronics and Communication",
+    "institute": "Punjab Valley University",
+    "instituteSpan": [
+     618,
+     642
+    ],
+    "degreeSpan": [
+     573,
+     579
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2020,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 573,
+    "end": 642,
+    "ordinal": 0
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "Firmware Development",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 275,
+    "end": 283
+   },
+   {
+    "skillId": "C",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 287,
+    "end": 288
+   },
+   {
+    "skillId": "C++",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 293,
+    "end": 296
+   },
+   {
+    "skillId": "Python",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 390,
+    "end": 396
+   },
+   {
+    "skillId": "C",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 658,
+    "end": 659
+   },
+   {
+    "skillId": "MATLAB",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 661,
+    "end": 667
+   },
+   {
+    "skillId": "IoT",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 669,
+    "end": 672
+   },
+   {
+    "skillId": "RTOS",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 674,
+    "end": 678
+   },
+   {
+    "skillId": "R",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 680,
+    "end": 681
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 267,
+    "end": 323,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 324,
+    "end": 368,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 369,
+    "end": 404,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 467,
+    "end": 521,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 522,
+    "end": 562,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": 1,
+  "wordCount": 99,
+  "isFresher": false,
+  "months": {
+   "fullTime": 78,
+   "internship": 0,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 81,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 267,
+        "end": 323
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 324,
+        "end": 368
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 369,
+        "end": 404
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 467,
+        "end": 521
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 522,
+        "end": 562
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 1,
+     "of": 5
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 12.86,
+    "evidence": [
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 267,
+        "end": 323
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 324,
+        "end": 368
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 369,
+        "end": 404
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 467,
+        "end": 521
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 522,
+        "end": 562
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 3,
+     "of": 5
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 3.43,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 2,
+      "words": 99
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 0.8571,
+      "points": 3.4286,
+      "locations": [],
+      "got": 3,
+      "of": 5
+     }
+    ],
+    "ratio": {
+     "got": 3.4286,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 10,
+    "location": {
+     "start": 267,
+     "end": 323
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 10,
+    "location": {
+     "start": 369,
+     "end": 404
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 10,
+    "location": {
+     "start": 467,
+     "end": 521
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 10,
+    "location": {
+     "start": 522,
+     "end": 562
+    }
+   }
+  ]
+ },
+ "job": "sales-executive",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 18,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [
+   {
+    "skillId": "B2B Sales",
+    "name": "B2B Sales"
+   },
+   {
+    "skillId": "Field Sales",
+    "name": "Field Sales"
+   },
+   {
+    "skillId": "Lead Generation",
+    "name": "Lead Generation"
+   },
+   {
+    "skillId": "Sales",
+    "name": "Sales"
+   }
+  ],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 0,
+    "max": 44.44,
+    "ratio": {
+     "got": 0,
+     "of": 10
+    },
+    "evidence": [
+     {
+      "skillId": "B2B Sales",
+      "name": "B2B Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Field Sales",
+      "name": "Field Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Lead Generation",
+      "name": "Lead Generation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Sales",
+      "name": "Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Microsoft Excel",
+      "name": "Microsoft Excel",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Zoho CRM",
+      "name": "Zoho CRM",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 0,
+    "max": 16.67,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Embedded Engineer",
+      "credit": 0,
+      "reason": "title_none",
+      "locations": [
+       {
+        "start": 202,
+        "end": 219
+       }
+      ],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Embedded Engineer",
+      "reason": "experience_entry",
+      "months": 56,
+      "locations": [
+       {
+        "start": 202,
+        "end": 404
+       }
+      ]
+     },
+     {
+      "name": "Hardware Engineer",
+      "reason": "experience_entry",
+      "months": 22,
+      "locations": [
+       {
+        "start": 405,
+        "end": 562
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": false,
+    "weight": 10,
+    "points": 0,
+    "max": 0,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [],
+    "notUsedReason": "not_required"
+   },
+   {
+    "key": "soft_skills",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 11.11,
+    "ratio": {
+     "got": 0,
+     "of": 2
+    },
+    "evidence": [
+     {
+      "skillId": "Communication",
+      "name": "Communication",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Negotiation",
+      "name": "Negotiation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 1.39,
+    "max": 11.11,
+    "ratio": {
+     "got": 1,
+     "of": 8
+    },
+    "evidence": [
+     {
+      "name": "furniture",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "close",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "dealers",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "office",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "offices",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "orders",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "present",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 231,
+        "end": 238
+       }
+      ]
+     },
+     {
+      "name": "range",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "missing_required",
+    "skill": "B2B Sales",
+    "gain": 9,
+    "text": "The job asks for B2B Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Field Sales",
+    "gain": 9,
+    "text": "The job asks for Field Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Lead Generation",
+    "gain": 9,
+    "text": "The job asks for Lead Generation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Sales",
+    "gain": 9,
+    "text": "The job asks for Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Communication",
+    "gain": 6,
+    "text": "The job asks for Communication. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Negotiation",
+    "gain": 6,
+    "text": "The job asks for Negotiation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Microsoft Excel",
+    "gain": 5,
+    "text": "The job would like Microsoft Excel. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Zoho CRM",
+    "gain": 5,
+    "text": "The job would like Zoho CRM. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "close",
+    "gain": 1,
+    "text": "The job mentions 'close'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "dealers",
+    "gain": 1,
+    "text": "The job mentions 'dealers'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "furniture",
+    "gain": 1,
+    "text": "The job mentions 'furniture'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "office",
+    "gain": 1,
+    "text": "The job mentions 'office'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "offices",
+    "gain": 1,
+    "text": "The job mentions 'offices'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "orders",
+    "gain": 1,
+    "text": "The job mentions 'orders'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "range",
+    "gain": 1,
+    "text": "The job mentions 'range'. If it fits your work, mention it."
+   }
+  ]
+ }
+}

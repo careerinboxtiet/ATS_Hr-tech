@@ -1,0 +1,1762 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "Lakshmi Iyer\nProject Manager\nlakshmi.iyer@example.com | +91 80 4123 7788 | Bengaluru, Karnataka | linkedin.com/in/lakshmi-iyer-pm\nSUMMARY\nProject manager with fifteen years in software delivery for banks and insurance companies.\nWORK EXPERIENCE\nSenior Project Manager, Tejas Banking Software Ltd, Bengaluru (Jun 2018 – Present)\n• Delivered a core banking upgrade for 4 banks with a team of 45\n• Managed a yearly budget of ₹14 crore and finished 6% below plan\n• Introduced Scrum in 5 teams and cut late releases from 9 to 1 a year\n• Reports risks to the client board every month\n• Prepared the monthly review number 1 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 2 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 3 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 4 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 5 for the regional office and shared the notes with all branch heads on\ntime\nProject Lead, Ulsoor Systems, Bengaluru (Feb 2013 – May 2018)\n• Led 12 engineers on a claims system used by 3,000 agents\n• Reduced open defects by 60% in the first year\n• Planned work in Jira and MS Project\n• Prepared the monthly review number 1 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 2 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 3 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 4 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 5 for the regional office and shared the notes with all branch heads on\ntime\nSoftware Engineer, Cubbon Technologies, Bengaluru (Jul 2010 – Jan 2013)\n• Developed policy screens in C# and ASP.NET\n• Fixed 300 production issues in SQL Server\n• Prepared the monthly review number 1 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 2 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 3 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 4 for the regional office and shared the notes with all branch heads on\ntime\n• Prepared the monthly review number 5 for the regional office and shared the notes with all branch heads on\ntime\nEDUCATION\n\nM.Tech in Computer Science\t2010\nNandi Institute of Technology\nB.E. in Electronics and Communication\t2008\nNandi Institute of Technology\nCERTIFICATIONS\nPMP, 2016\nCertified ScrumMaster, 2017\nSKILLS\nSkills: Project Management, Stakeholder Management, Risk Management, Agile, Leadership",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 129,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 137,
+    "end": 228,
+    "headingStart": 130,
+    "headingEnd": 137
+   },
+   {
+    "key": "experience",
+    "start": 244,
+    "end": 2655,
+    "headingStart": 229,
+    "headingEnd": 244
+   },
+   {
+    "key": "education",
+    "start": 2665,
+    "end": 2801,
+    "headingStart": 2656,
+    "headingEnd": 2665
+   },
+   {
+    "key": "certifications",
+    "start": 2816,
+    "end": 2854,
+    "headingStart": 2802,
+    "headingEnd": 2816
+   },
+   {
+    "key": "skills",
+    "start": 2861,
+    "end": 2948,
+    "headingStart": 2855,
+    "headingEnd": 2861
+   }
+  ],
+  "headings": {
+   "known": 5,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "lakshmi.iyer@example.com",
+    "start": 29,
+    "end": 53,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+918041237788",
+    "start": 56,
+    "end": 72,
+    "confidence": "high"
+   },
+   {
+    "key": "linkedin",
+    "value": "linkedin.com/in/lakshmi-iyer-pm",
+    "start": 98,
+    "end": 129,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Lakshmi Iyer",
+    "start": 0,
+    "end": 12,
+    "confidence": "high"
+   },
+   {
+    "key": "headline",
+    "value": "Project Manager",
+    "start": 13,
+    "end": 28,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "Project Manager",
+   "family": "project_manager"
+  },
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "Senior Project Manager",
+    "titleId": "Project Manager",
+    "titleFamily": "project_manager",
+    "employer": "Tejas Banking Software Ltd",
+    "startMonth": 24221,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 245,
+    "titleSpan": [
+     245,
+     267
+    ],
+    "employerSpan": [
+     269,
+     295
+    ],
+    "dateSpan": [
+     308,
+     326
+    ],
+    "end": 1147,
+    "ordinal": 0,
+    "months": 103
+   },
+   {
+    "kind": "job",
+    "title": "Project Lead",
+    "titleId": null,
+    "titleFamily": null,
+    "employer": "Ulsoor Systems",
+    "startMonth": 24157,
+    "endMonth": 24220,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 1148,
+    "titleSpan": [
+     1148,
+     1160
+    ],
+    "employerSpan": [
+     1162,
+     1176
+    ],
+    "dateSpan": [
+     1189,
+     1208
+    ],
+    "end": 1924,
+    "ordinal": 1,
+    "months": 64
+   },
+   {
+    "kind": "job",
+    "title": "Software Engineer",
+    "titleId": "Software Engineer",
+    "titleFamily": "software_engineer",
+    "employer": "Cubbon Technologies",
+    "startMonth": 24126,
+    "endMonth": 24156,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 1925,
+    "titleSpan": [
+     1925,
+     1942
+    ],
+    "employerSpan": [
+     1944,
+     1963
+    ],
+    "dateSpan": [
+     1976,
+     1995
+    ],
+    "end": 2655,
+    "ordinal": 2,
+    "months": 31
+   }
+  ],
+  "educations": [
+   {
+    "degree": "M.Tech",
+    "degreeLevel": 5,
+    "fieldOfStudy": "Computer Science",
+    "institute": "Nandi Institute of Technology",
+    "instituteSpan": [
+     2699,
+     2728
+    ],
+    "degreeSpan": [
+     2667,
+     2673
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2010,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 2667,
+    "end": 2728,
+    "ordinal": 0
+   },
+   {
+    "degree": "B.E.",
+    "degreeLevel": 4,
+    "fieldOfStudy": "Electronics and Communication",
+    "institute": "Nandi Institute of Technology",
+    "instituteSpan": [
+     2772,
+     2801
+    ],
+    "degreeSpan": [
+     2729,
+     2732
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2008,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 2729,
+    "end": 2801,
+    "ordinal": 1
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "Banking",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 347,
+    "end": 354
+   },
+   {
+    "skillId": "Scrum",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 472,
+    "end": 477
+   },
+   {
+    "skillId": "Jira",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 1335,
+    "end": 1339
+   },
+   {
+    "skillId": "Microsoft Project",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 1344,
+    "end": 1354
+   },
+   {
+    "skillId": "C#",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 2027,
+    "end": 2029
+   },
+   {
+    "skillId": "ASP.NET",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 2034,
+    "end": 2041
+   },
+   {
+    "skillId": "Microsoft SQL Server",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 2075,
+    "end": 2085
+   },
+   {
+    "skillId": "PMP",
+    "foundIn": "certificate",
+    "matchType": "exact",
+    "start": 2817,
+    "end": 2820
+   },
+   {
+    "skillId": "Certified ScrumMaster",
+    "foundIn": "certificate",
+    "matchType": "exact",
+    "start": 2827,
+    "end": 2848
+   },
+   {
+    "skillId": "Project Management",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 2870,
+    "end": 2888
+   },
+   {
+    "skillId": "Stakeholder Management",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 2890,
+    "end": 2912
+   },
+   {
+    "skillId": "Risk Management",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 2914,
+    "end": 2929
+   },
+   {
+    "skillId": "Agile",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 2931,
+    "end": 2936
+   },
+   {
+    "skillId": "Leadership",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 2938,
+    "end": 2948
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 328,
+    "end": 392,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 393,
+    "end": 458,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 459,
+    "end": 529,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 530,
+    "end": 577,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 578,
+    "end": 691,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 692,
+    "end": 805,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 806,
+    "end": 919,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 920,
+    "end": 1033,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1034,
+    "end": 1147,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1210,
+    "end": 1268,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1269,
+    "end": 1316,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1317,
+    "end": 1354,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1355,
+    "end": 1468,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1469,
+    "end": 1582,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1583,
+    "end": 1696,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1697,
+    "end": 1810,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1811,
+    "end": 1924,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 1997,
+    "end": 2041,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 2042,
+    "end": 2085,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 2086,
+    "end": 2199,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 2200,
+    "end": 2313,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 2314,
+    "end": 2427,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 2428,
+    "end": 2541,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 2542,
+    "end": 2655,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": 2,
+  "wordCount": 482,
+  "isFresher": false,
+  "months": {
+   "fullTime": 198,
+   "internship": 0,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 88,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 8.33,
+    "evidence": [
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 328,
+        "end": 392
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 393,
+        "end": 458
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 459,
+        "end": 529
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 530,
+        "end": 577
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 578,
+        "end": 691
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 692,
+        "end": 805
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 806,
+        "end": 919
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 920,
+        "end": 1033
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 1034,
+        "end": 1147
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1210,
+        "end": 1268
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1269,
+        "end": 1316
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 1317,
+        "end": 1354
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 1355,
+        "end": 1468
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 1469,
+        "end": 1582
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 1583,
+        "end": 1696
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 1697,
+        "end": 1810
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 1811,
+        "end": 1924
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 1997,
+        "end": 2041
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 2042,
+        "end": 2085
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 2086,
+        "end": 2199
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 2200,
+        "end": 2313
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 2314,
+        "end": 2427
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 2428,
+        "end": 2541
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 2542,
+        "end": 2655
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 4,
+     "of": 24
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 15,
+    "evidence": [
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 328,
+        "end": 392
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 393,
+        "end": 458
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 459,
+        "end": 529
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 530,
+        "end": 577
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 578,
+        "end": 691
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 692,
+        "end": 805
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 806,
+        "end": 919
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 920,
+        "end": 1033
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1034,
+        "end": 1147
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1210,
+        "end": 1268
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1269,
+        "end": 1316
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1317,
+        "end": 1354
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1355,
+        "end": 1468
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1469,
+        "end": 1582
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1583,
+        "end": 1696
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1697,
+        "end": 1810
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1811,
+        "end": 1924
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 1997,
+        "end": 2041
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 2042,
+        "end": 2085
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 2086,
+        "end": 2199
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 2200,
+        "end": 2313
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 2314,
+        "end": 2427
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 2428,
+        "end": 2541
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 2542,
+        "end": 2655
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 23,
+     "of": 24
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 1,
+      "points": 6,
+      "locations": [],
+      "pages": 2,
+      "limit": 3,
+      "words": 482
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 1,
+      "points": 4,
+      "locations": [],
+      "got": 21,
+      "of": 24
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 459,
+     "end": 529
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 530,
+     "end": 577
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 578,
+     "end": 691
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 692,
+     "end": 805
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 806,
+     "end": 919
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 920,
+     "end": 1033
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 1034,
+     "end": 1147
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 1317,
+     "end": 1354
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 1355,
+     "end": 1468
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 1469,
+     "end": 1582
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 1583,
+     "end": 1696
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 1697,
+     "end": 1810
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 1811,
+     "end": 1924
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 1997,
+     "end": 2041
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 2042,
+     "end": 2085
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 2086,
+     "end": 2199
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 2200,
+     "end": 2313
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 2314,
+     "end": 2427
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 2428,
+     "end": 2541
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 2,
+    "location": {
+     "start": 2542,
+     "end": 2655
+    }
+   }
+  ]
+ },
+ "job": "sales-executive",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 19,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [
+   {
+    "skillId": "B2B Sales",
+    "name": "B2B Sales"
+   },
+   {
+    "skillId": "Field Sales",
+    "name": "Field Sales"
+   },
+   {
+    "skillId": "Lead Generation",
+    "name": "Lead Generation"
+   },
+   {
+    "skillId": "Sales",
+    "name": "Sales"
+   }
+  ],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 0,
+    "max": 44.44,
+    "ratio": {
+     "got": 0,
+     "of": 10
+    },
+    "evidence": [
+     {
+      "skillId": "B2B Sales",
+      "name": "B2B Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Field Sales",
+      "name": "Field Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Lead Generation",
+      "name": "Lead Generation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Sales",
+      "name": "Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Microsoft Excel",
+      "name": "Microsoft Excel",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Zoho CRM",
+      "name": "Zoho CRM",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 0,
+    "max": 16.67,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Senior Project Manager",
+      "credit": 0,
+      "reason": "title_none",
+      "locations": [
+       {
+        "start": 245,
+        "end": 267
+       }
+      ],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Senior Project Manager",
+      "reason": "experience_entry",
+      "months": 103,
+      "locations": [
+       {
+        "start": 245,
+        "end": 1147
+       }
+      ]
+     },
+     {
+      "name": "Project Lead",
+      "reason": "experience_entry",
+      "months": 64,
+      "locations": [
+       {
+        "start": 1148,
+        "end": 1924
+       }
+      ]
+     },
+     {
+      "name": "Software Engineer",
+      "reason": "experience_entry",
+      "months": 31,
+      "locations": [
+       {
+        "start": 1925,
+        "end": 2655
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": false,
+    "weight": 10,
+    "points": 0,
+    "max": 0,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [],
+    "notUsedReason": "not_required"
+   },
+   {
+    "key": "soft_skills",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 11.11,
+    "ratio": {
+     "got": 0,
+     "of": 2
+    },
+    "evidence": [
+     {
+      "skillId": "Communication",
+      "name": "Communication",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Negotiation",
+      "name": "Negotiation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 2.78,
+    "max": 11.11,
+    "ratio": {
+     "got": 2,
+     "of": 8
+    },
+    "evidence": [
+     {
+      "name": "furniture",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "close",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "dealers",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "office",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 634,
+        "end": 640
+       }
+      ]
+     },
+     {
+      "name": "offices",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "orders",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "present",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 319,
+        "end": 326
+       }
+      ]
+     },
+     {
+      "name": "range",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "missing_required",
+    "skill": "B2B Sales",
+    "gain": 9,
+    "text": "The job asks for B2B Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Field Sales",
+    "gain": 9,
+    "text": "The job asks for Field Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Lead Generation",
+    "gain": 9,
+    "text": "The job asks for Lead Generation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Sales",
+    "gain": 9,
+    "text": "The job asks for Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Communication",
+    "gain": 6,
+    "text": "The job asks for Communication. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Negotiation",
+    "gain": 6,
+    "text": "The job asks for Negotiation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Microsoft Excel",
+    "gain": 5,
+    "text": "The job would like Microsoft Excel. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Zoho CRM",
+    "gain": 5,
+    "text": "The job would like Zoho CRM. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "close",
+    "gain": 2,
+    "text": "The job mentions 'close'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "dealers",
+    "gain": 2,
+    "text": "The job mentions 'dealers'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "furniture",
+    "gain": 2,
+    "text": "The job mentions 'furniture'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "offices",
+    "gain": 2,
+    "text": "The job mentions 'offices'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "orders",
+    "gain": 2,
+    "text": "The job mentions 'orders'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "range",
+    "gain": 2,
+    "text": "The job mentions 'range'. If it fits your work, mention it."
+   }
+  ]
+ }
+}

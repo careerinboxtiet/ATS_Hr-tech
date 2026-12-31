@@ -1,0 +1,921 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "Sneha Patil\nJava Developer Trainee\nsneha.patil@example.com | +91-90210-33445 | Nagpur, Maharashtra | github.com/snehapatil-codes |\nlinkedin.com/in/sneha-patil-codes\nSUMMARY\nComputer science graduate looking for a first job as a developer.\nINTERNSHIPS\nCompany\tRole\tPeriod\nOrange City Infotech\tSoftware Developer Intern\tJan 2026 – Apr 2026\n• Fixed 25 bugs in a billing app written in Java\n• Added search to the invoice page with MySQL\nPROJECTS\nHostel Mess Tracker\n• Built a web app with Spring Boot and HTML to plan meals for 180 students\nAttendance with QR Codes\n• Made an Android app in Kotlin for a class of 60\nEDUCATION\nDegree\tInstitute\tYear\tMarks\nB.E. in Computer Science\tVidarbha College of Engineering\t2026\t8.6/10\n12th\tSaraswati Vidyalaya\t2022\t82%\nSKILLS\nTechnical Skills: Java, C++, SQL, CSS, Git",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 164,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 172,
+    "end": 238,
+    "headingStart": 165,
+    "headingEnd": 172
+   },
+   {
+    "key": "internship",
+    "start": 250,
+    "end": 432,
+    "headingStart": 239,
+    "headingEnd": 250
+   },
+   {
+    "key": "projects",
+    "start": 441,
+    "end": 611,
+    "headingStart": 433,
+    "headingEnd": 441
+   },
+   {
+    "key": "education",
+    "start": 621,
+    "end": 752,
+    "headingStart": 612,
+    "headingEnd": 621
+   },
+   {
+    "key": "skills",
+    "start": 759,
+    "end": 802,
+    "headingStart": 753,
+    "headingEnd": 759
+   }
+  ],
+  "headings": {
+   "known": 5,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "sneha.patil@example.com",
+    "start": 35,
+    "end": 58,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+919021033445",
+    "start": 61,
+    "end": 76,
+    "confidence": "high"
+   },
+   {
+    "key": "linkedin",
+    "value": "linkedin.com/in/sneha-patil-codes",
+    "start": 131,
+    "end": 164,
+    "confidence": "high"
+   },
+   {
+    "key": "github",
+    "value": "github.com/snehapatil-codes",
+    "start": 101,
+    "end": 128,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Sneha Patil",
+    "start": 0,
+    "end": 11,
+    "confidence": "high"
+   },
+   {
+    "key": "headline",
+    "value": "Java Developer",
+    "start": 12,
+    "end": 26,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "Java Developer",
+   "family": "backend_developer"
+  },
+  "experiences": [
+   {
+    "kind": "internship",
+    "title": "Software Developer Intern",
+    "titleId": "Software Developer",
+    "titleFamily": "software_engineer",
+    "employer": "Orange City Infotech",
+    "startMonth": 24312,
+    "endMonth": 24315,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 271,
+    "titleSpan": [
+     292,
+     317
+    ],
+    "employerSpan": [
+     271,
+     291
+    ],
+    "dateSpan": [
+     318,
+     337
+    ],
+    "end": 432,
+    "ordinal": 0,
+    "months": 4
+   },
+   {
+    "kind": "project",
+    "title": "Hostel Mess Tracker",
+    "titleId": null,
+    "titleFamily": null,
+    "employer": null,
+    "startMonth": null,
+    "endMonth": null,
+    "isCurrent": false,
+    "datePrecision": null,
+    "dateFormat": null,
+    "confidence": "medium",
+    "start": 442,
+    "titleSpan": [
+     442,
+     461
+    ],
+    "employerSpan": null,
+    "dateSpan": null,
+    "end": 536,
+    "ordinal": 1,
+    "months": 0
+   },
+   {
+    "kind": "project",
+    "title": "Attendance with QR Codes",
+    "titleId": null,
+    "titleFamily": null,
+    "employer": null,
+    "startMonth": null,
+    "endMonth": null,
+    "isCurrent": false,
+    "datePrecision": null,
+    "dateFormat": null,
+    "confidence": "medium",
+    "start": 537,
+    "titleSpan": [
+     537,
+     561
+    ],
+    "employerSpan": null,
+    "dateSpan": null,
+    "end": 611,
+    "ordinal": 2,
+    "months": 0
+   }
+  ],
+  "educations": [
+   {
+    "degree": "B.E.",
+    "degreeLevel": 4,
+    "fieldOfStudy": "Computer Science",
+    "institute": "Vidarbha College of Engineering",
+    "instituteSpan": [
+     675,
+     706
+    ],
+    "degreeSpan": [
+     650,
+     653
+    ],
+    "marksValue": 8.6,
+    "marksType": "cgpa",
+    "endYear": 2026,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 650,
+    "end": 718,
+    "ordinal": 0
+   },
+   {
+    "degree": "12th",
+    "degreeLevel": 2,
+    "fieldOfStudy": null,
+    "institute": "Saraswati Vidyalaya",
+    "instituteSpan": [
+     724,
+     743
+    ],
+    "degreeSpan": [
+     719,
+     723
+    ],
+    "marksValue": 82,
+    "marksType": "percent",
+    "endYear": 2022,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 719,
+    "end": 752,
+    "ordinal": 1
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "Java",
+    "foundIn": "internship",
+    "matchType": "exact",
+    "start": 382,
+    "end": 386
+   },
+   {
+    "skillId": "MySQL",
+    "foundIn": "internship",
+    "matchType": "exact",
+    "start": 427,
+    "end": 432
+   },
+   {
+    "skillId": "Spring Boot",
+    "foundIn": "project",
+    "matchType": "exact",
+    "start": 485,
+    "end": 496
+   },
+   {
+    "skillId": "HTML",
+    "foundIn": "project",
+    "matchType": "exact",
+    "start": 501,
+    "end": 505
+   },
+   {
+    "skillId": "Android Development",
+    "foundIn": "project",
+    "matchType": "exact",
+    "start": 572,
+    "end": 579
+   },
+   {
+    "skillId": "Kotlin",
+    "foundIn": "project",
+    "matchType": "exact",
+    "start": 587,
+    "end": 593
+   },
+   {
+    "skillId": "Java",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 778,
+    "end": 782
+   },
+   {
+    "skillId": "C++",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 784,
+    "end": 787
+   },
+   {
+    "skillId": "SQL",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 789,
+    "end": 792
+   },
+   {
+    "skillId": "CSS",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 794,
+    "end": 797
+   },
+   {
+    "skillId": "Git",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 799,
+    "end": 802
+   }
+  ],
+  "bullets": [
+   {
+    "section": "internship",
+    "start": 338,
+    "end": 386,
+    "isBullet": true
+   },
+   {
+    "section": "internship",
+    "start": 387,
+    "end": 432,
+    "isBullet": true
+   },
+   {
+    "section": "projects",
+    "start": 462,
+    "end": 536,
+    "isBullet": true
+   },
+   {
+    "section": "projects",
+    "start": 562,
+    "end": 611,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": 1,
+  "wordCount": 117,
+  "isFresher": true,
+  "months": {
+   "fullTime": 0,
+   "internship": 4,
+   "projects": 2
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 82,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "projects"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 12.5,
+    "evidence": [
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 338,
+        "end": 386
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 387,
+        "end": 432
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 462,
+        "end": 536
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 562,
+        "end": 611
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 1,
+     "of": 4
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 10.71,
+    "evidence": [
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 338,
+        "end": 386
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 387,
+        "end": 432
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 462,
+        "end": 536
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 562,
+        "end": 611
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 2,
+     "of": 4
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 4,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 1,
+      "words": 117
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 1,
+      "points": 4,
+      "locations": [],
+      "got": 4,
+      "of": 4
+     }
+    ],
+    "ratio": {
+     "got": 4,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 8,
+    "location": {
+     "start": 338,
+     "end": 386
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 8,
+    "location": {
+     "start": 387,
+     "end": 432
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 8,
+    "location": {
+     "start": 562,
+     "end": 611
+    }
+   }
+  ]
+ },
+ "job": "fresher-java-trainee",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 76,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 36,
+    "max": 40,
+    "ratio": {
+     "got": 7.2,
+     "of": 8
+    },
+    "evidence": [
+     {
+      "skillId": "HTML",
+      "name": "HTML",
+      "importance": "required",
+      "credit": 1,
+      "reason": "proven_project",
+      "locations": [
+       {
+        "start": 501,
+        "end": 505
+       }
+      ],
+      "points": 2
+     },
+     {
+      "skillId": "Java",
+      "name": "Java",
+      "importance": "required",
+      "credit": 1,
+      "reason": "proven_internship",
+      "locations": [
+       {
+        "start": 382,
+        "end": 386
+       },
+       {
+        "start": 778,
+        "end": 782
+       }
+      ],
+      "points": 2
+     },
+     {
+      "skillId": "SQL",
+      "name": "SQL",
+      "importance": "required",
+      "credit": 0.8,
+      "reason": "implied",
+      "impliedBy": "MySQL",
+      "locations": [
+       {
+        "start": 427,
+        "end": 432
+       }
+      ],
+      "points": 1.6
+     },
+     {
+      "skillId": "Git",
+      "name": "Git",
+      "importance": "preferred",
+      "credit": 0.6,
+      "reason": "listed_only",
+      "locations": [
+       {
+        "start": 799,
+        "end": 802
+       }
+      ],
+      "points": 0.6
+     },
+     {
+      "skillId": "Spring Boot",
+      "name": "Spring Boot",
+      "importance": "preferred",
+      "credit": 1,
+      "reason": "proven_project",
+      "locations": [
+       {
+        "start": 485,
+        "end": 496
+       }
+      ],
+      "points": 1
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 15,
+    "max": 15,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Java Developer",
+      "credit": 1,
+      "reason": "title_exact",
+      "locations": [
+       {
+        "start": 12,
+        "end": 26
+       }
+      ],
+      "points": 1
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 15,
+    "max": 15,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Software Developer Intern",
+      "reason": "experience_internship",
+      "months": 4,
+      "locations": [
+       {
+        "start": 271,
+        "end": 432
+       }
+      ]
+     },
+     {
+      "name": "Hostel Mess Tracker",
+      "reason": "experience_projects",
+      "months": 0,
+      "locations": [
+       {
+        "start": 442,
+        "end": 536
+       }
+      ]
+     },
+     {
+      "name": "Attendance with QR Codes",
+      "reason": "experience_projects",
+      "months": 0,
+      "locations": [
+       {
+        "start": 537,
+        "end": 611
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": true,
+    "weight": 10,
+    "points": 10,
+    "max": 10,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "B.E.",
+      "reason": "education_match",
+      "credit": 1,
+      "locations": [
+       {
+        "start": 650,
+        "end": 718
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "soft_skills",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 10,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "skillId": "Teamwork",
+      "name": "Teamwork",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 10,
+    "ratio": {
+     "got": 0,
+     "of": 2
+    },
+    "evidence": [
+     {
+      "name": "freshers",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "welcome",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "missing_required",
+    "skill": "Teamwork",
+    "gain": 10,
+    "text": "The job asks for Teamwork. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "freshers",
+    "gain": 5,
+    "text": "The job mentions 'freshers'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "welcome",
+    "gain": 5,
+    "text": "The job mentions 'welcome'. If it fits your work, mention it."
+   },
+   {
+    "key": "listed_only",
+    "skill": "Git",
+    "gain": 2,
+    "location": {
+     "start": 799,
+     "end": 802
+    },
+    "text": "Git is only in your skills list. If you used it in a job or project, say where."
+   }
+  ]
+ }
+}

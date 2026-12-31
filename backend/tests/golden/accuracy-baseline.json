@@ -1,0 +1,18 @@
+{
+  "Email": 100,
+  "Phone": 100,
+  "Section detection": 100,
+  "Name": 100,
+  "Experience within 1 month": 100,
+  "Degree": 100,
+  "Skill precision": 100,
+  "Skill recall": 99.9,
+  "Unreadable: scans flagged": 100,
+  "Unreadable: text files kept": 100,
+  "Locked or damaged found": 100,
+  "Flags": 100,
+  "Links": 100,
+  "Title": 100,
+  "Employer": 100,
+  "Project count": 100
+}

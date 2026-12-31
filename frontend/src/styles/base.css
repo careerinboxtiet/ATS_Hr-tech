@@ -1,0 +1,62 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+:root {
+  --radius-tile: 16px;
+  --radius-toast: 12px;
+  --radius-input: 11px;
+  --radius-button: 10px;
+  --control: 38px;
+  --control-small: 32px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+@media (pointer: coarse) {
+  :root { --control: 44px; --control-small: 44px; }
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--text);
+  /* Satoshi is used only where it is installed, until its licence for self-hosting is confirmed (Design §4). */
+  font: 400 15px/21px Satoshi, system-ui, 'Segoe UI', Roboto, sans-serif;
+  letter-spacing: 0.02em;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, p, dl, dd, ul, ol { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+[hidden] { display: none !important; }
+h1 { font-size: 24px; line-height: 30px; font-weight: 500; text-wrap: balance; overflow-wrap: anywhere; }
+h1:focus { outline: none; }
+h2 { font-size: 18px; line-height: 22px; font-weight: 500; }
+h3 { font-size: 15px; line-height: 21px; font-weight: 500; }
+
+a { color: var(--blue-text); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+button, input, select, textarea { font: inherit; letter-spacing: inherit; color: inherit; }
+
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+strong { font-weight: 500; }
+
+/* The product's own mark: we point at the exact words that matter, the way it does in a resume. */
+mark {
+  background: var(--highlight);
+  color: var(--text);
+  padding: 0 4px;
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; }
+}

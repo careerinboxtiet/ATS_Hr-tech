@@ -1,0 +1,994 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "CONTACT\nzoya.khan@example.com\n+91 99300 88990\nMumbai, Maharashtra\nhttps://zoyakhan.design\nlinkedin.com/in/zoya-khan-design\nSKILLS\nSkills: Design Systems,\nTypography, Adobe XD,\nCreativity\nZoya Khan\nUI/UX Designer\nSUMMARY\nDesigner of simple phone apps for first-time internet users.\nWORK EXPERIENCE\nUI/UX Designer\tSep 2023 – Present\nBandra Pixel Studio | Mumbai\n• Designed a loan app used by 1.2 lakh farmers\n• Ran user research with 48 people in 6 villages\n• Made wireframes and prototypes in Figma\nGraphic Designer\tJan 2022 – Aug 2023\nColaba Print House | Mumbai\n• Designed 90 posters and 12 books\n• Worked in Photoshop and Illustrator\nEDUCATION\nB.Des in Design\t2021\nSahyadri School of Design",
+  "sections": [
+   {
+    "key": "header",
+    "start": 7,
+    "end": 122,
+    "headingStart": 0,
+    "headingEnd": 7
+   },
+   {
+    "key": "skills",
+    "start": 129,
+    "end": 211,
+    "headingStart": 123,
+    "headingEnd": 129
+   },
+   {
+    "key": "summary",
+    "start": 219,
+    "end": 280,
+    "headingStart": 212,
+    "headingEnd": 219
+   },
+   {
+    "key": "experience",
+    "start": 296,
+    "end": 635,
+    "headingStart": 281,
+    "headingEnd": 296
+   },
+   {
+    "key": "education",
+    "start": 645,
+    "end": 692,
+    "headingStart": 636,
+    "headingEnd": 645
+   }
+  ],
+  "headings": {
+   "known": 4,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "zoya.khan@example.com",
+    "start": 8,
+    "end": 29,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+919930088990",
+    "start": 30,
+    "end": 45,
+    "confidence": "high"
+   },
+   {
+    "key": "linkedin",
+    "value": "linkedin.com/in/zoya-khan-design",
+    "start": 90,
+    "end": 122,
+    "confidence": "high"
+   },
+   {
+    "key": "portfolio",
+    "value": "https://zoyakhan.design",
+    "start": 66,
+    "end": 89,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Zoya Khan",
+    "start": 187,
+    "end": 196,
+    "confidence": "high"
+   }
+  ],
+  "headlineTitle": null,
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "UI/UX Designer",
+    "titleId": "UI/UX Designer",
+    "titleFamily": "designer",
+    "employer": "Bandra Pixel Studio",
+    "startMonth": 24284,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 297,
+    "titleSpan": [
+     297,
+     311
+    ],
+    "employerSpan": [
+     331,
+     350
+    ],
+    "dateSpan": [
+     312,
+     330
+    ],
+    "end": 497,
+    "ordinal": 0,
+    "months": 40
+   },
+   {
+    "kind": "job",
+    "title": "Graphic Designer",
+    "titleId": "Graphic Designer",
+    "titleFamily": "designer",
+    "employer": "Colaba Print House",
+    "startMonth": 24264,
+    "endMonth": 24283,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 498,
+    "titleSpan": [
+     498,
+     514
+    ],
+    "employerSpan": [
+     535,
+     553
+    ],
+    "dateSpan": [
+     515,
+     534
+    ],
+    "end": 635,
+    "ordinal": 1,
+    "months": 20
+   }
+  ],
+  "educations": [
+   {
+    "degree": "B.Des",
+    "degreeLevel": 4,
+    "fieldOfStudy": "Design",
+    "institute": "Sahyadri School of Design",
+    "instituteSpan": [
+     667,
+     692
+    ],
+    "degreeSpan": [
+     646,
+     651
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2021,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 646,
+    "end": 692,
+    "ordinal": 0
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "Design Systems",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 138,
+    "end": 152
+   },
+   {
+    "skillId": "Typography",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 154,
+    "end": 164
+   },
+   {
+    "skillId": "Adobe XD",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 166,
+    "end": 174
+   },
+   {
+    "skillId": "Creativity",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 176,
+    "end": 186
+   },
+   {
+    "skillId": "UI/UX Design",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 197,
+    "end": 202
+   },
+   {
+    "skillId": "UI/UX Design",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 297,
+    "end": 302
+   },
+   {
+    "skillId": "User Research",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 413,
+    "end": 426
+   },
+   {
+    "skillId": "Wireframing",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 463,
+    "end": 473
+   },
+   {
+    "skillId": "Figma",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 492,
+    "end": 497
+   },
+   {
+    "skillId": "Graphic Design",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 498,
+    "end": 514
+   },
+   {
+    "skillId": "Adobe Photoshop",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 610,
+    "end": 619
+   },
+   {
+    "skillId": "Adobe Illustrator",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 624,
+    "end": 635
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 360,
+    "end": 406,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 407,
+    "end": 455,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 456,
+    "end": 497,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 563,
+    "end": 597,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 598,
+    "end": 635,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [
+   "two_columns"
+  ],
+  "pageCount": 1,
+  "wordCount": 96,
+  "isFresher": false,
+  "months": {
+   "fullTime": 60,
+   "internship": 0,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 86,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 360,
+        "end": 406
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 407,
+        "end": 455
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 456,
+        "end": 497
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 563,
+        "end": 597
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 598,
+        "end": 635
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 2,
+     "of": 5
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 8.57,
+    "evidence": [
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 360,
+        "end": 406
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 407,
+        "end": 455
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 456,
+        "end": 497
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 563,
+        "end": 597
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 598,
+        "end": 635
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 2,
+     "of": 5
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 2.29,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 2,
+      "words": 96
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 0.5714,
+      "points": 2.2857,
+      "locations": [],
+      "got": 2,
+      "of": 5
+     }
+    ],
+    "ratio": {
+     "got": 2.2857,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 456,
+     "end": 497
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 563,
+     "end": 597
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 598,
+     "end": 635
+    }
+   }
+  ]
+ },
+ "job": "sales-executive",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 18,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [
+   {
+    "skillId": "B2B Sales",
+    "name": "B2B Sales"
+   },
+   {
+    "skillId": "Field Sales",
+    "name": "Field Sales"
+   },
+   {
+    "skillId": "Lead Generation",
+    "name": "Lead Generation"
+   },
+   {
+    "skillId": "Sales",
+    "name": "Sales"
+   }
+  ],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 0,
+    "max": 44.44,
+    "ratio": {
+     "got": 0,
+     "of": 10
+    },
+    "evidence": [
+     {
+      "skillId": "B2B Sales",
+      "name": "B2B Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Field Sales",
+      "name": "Field Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Lead Generation",
+      "name": "Lead Generation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Sales",
+      "name": "Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Microsoft Excel",
+      "name": "Microsoft Excel",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Zoho CRM",
+      "name": "Zoho CRM",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 0,
+    "max": 16.67,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "UI/UX Designer",
+      "credit": 0,
+      "reason": "title_none",
+      "locations": [
+       {
+        "start": 297,
+        "end": 311
+       }
+      ],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "UI/UX Designer",
+      "reason": "experience_entry",
+      "months": 40,
+      "locations": [
+       {
+        "start": 297,
+        "end": 497
+       }
+      ]
+     },
+     {
+      "name": "Graphic Designer",
+      "reason": "experience_entry",
+      "months": 20,
+      "locations": [
+       {
+        "start": 498,
+        "end": 635
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": false,
+    "weight": 10,
+    "points": 0,
+    "max": 0,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [],
+    "notUsedReason": "not_required"
+   },
+   {
+    "key": "soft_skills",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 11.11,
+    "ratio": {
+     "got": 0,
+     "of": 2
+    },
+    "evidence": [
+     {
+      "skillId": "Communication",
+      "name": "Communication",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Negotiation",
+      "name": "Negotiation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 1.39,
+    "max": 11.11,
+    "ratio": {
+     "got": 1,
+     "of": 8
+    },
+    "evidence": [
+     {
+      "name": "furniture",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "close",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "dealers",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "office",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "offices",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "orders",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "present",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 323,
+        "end": 330
+       }
+      ]
+     },
+     {
+      "name": "range",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "missing_required",
+    "skill": "B2B Sales",
+    "gain": 9,
+    "text": "The job asks for B2B Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Field Sales",
+    "gain": 9,
+    "text": "The job asks for Field Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Lead Generation",
+    "gain": 9,
+    "text": "The job asks for Lead Generation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Sales",
+    "gain": 9,
+    "text": "The job asks for Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Communication",
+    "gain": 6,
+    "text": "The job asks for Communication. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Negotiation",
+    "gain": 6,
+    "text": "The job asks for Negotiation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Microsoft Excel",
+    "gain": 5,
+    "text": "The job would like Microsoft Excel. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Zoho CRM",
+    "gain": 5,
+    "text": "The job would like Zoho CRM. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "close",
+    "gain": 1,
+    "text": "The job mentions 'close'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "dealers",
+    "gain": 1,
+    "text": "The job mentions 'dealers'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "furniture",
+    "gain": 1,
+    "text": "The job mentions 'furniture'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "office",
+    "gain": 1,
+    "text": "The job mentions 'office'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "offices",
+    "gain": 1,
+    "text": "The job mentions 'offices'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "orders",
+    "gain": 1,
+    "text": "The job mentions 'orders'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "range",
+    "gain": 1,
+    "text": "The job mentions 'range'. If it fits your work, mention it."
+   }
+  ]
+ }
+}

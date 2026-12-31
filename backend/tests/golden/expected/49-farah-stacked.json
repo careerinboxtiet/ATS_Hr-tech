@@ -1,0 +1,1020 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "Farah Siddiqui\nData Analyst\nfarah.siddiqui@example.com | +91 (987) 111-2233 | Noida, Uttar Pradesh | linkedin.com/in/farah-siddiqui-data |\nhttps://farahsiddiqui.dev\nSUMMARY\nData analyst who turns shop and web data into weekly decisions for category teams.\nWORK HISTORY\nYamuna Retail Labs\nData Analyst\nAug 2023 – Present | Noida\n• Built 14 Power BI dashboards that 90 managers open each week\n• Automated a stock report in Python with Pandas and saved 12 hours a week\n• Ran A/B tests on 5 landing pages and raised sign-ups by 9%\nHindon Logistics\nMIS Executive\nJul 2021 – Jul 2023 | Ghaziabad\n• Prepared daily MIS reports for 8 warehouses\n• Cleaned customer data in SQL and Excel\nACADEMIC BACKGROUND\nGanga Valley University\nBCA, 2021, 7.9 CGPA\nWHAT I KNOW WELL\nTools: Tableau, SQL, R, Google Sheets\nMethods: Statistics, Data Visualization",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 164,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 172,
+    "end": 255,
+    "headingStart": 165,
+    "headingEnd": 172
+   },
+   {
+    "key": "experience",
+    "start": 268,
+    "end": 676,
+    "headingStart": 256,
+    "headingEnd": 268
+   },
+   {
+    "key": "education",
+    "start": 696,
+    "end": 740,
+    "headingStart": 677,
+    "headingEnd": 696
+   },
+   {
+    "key": "other",
+    "start": 757,
+    "end": 757,
+    "headingStart": 741,
+    "headingEnd": 757
+   },
+   {
+    "key": "skills",
+    "start": 763,
+    "end": 835,
+    "headingStart": 758,
+    "headingEnd": 763
+   }
+  ],
+  "headings": {
+   "known": 3,
+   "other": 1
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "farah.siddiqui@example.com",
+    "start": 28,
+    "end": 54,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+919871112233",
+    "start": 57,
+    "end": 75,
+    "confidence": "high"
+   },
+   {
+    "key": "linkedin",
+    "value": "linkedin.com/in/farah-siddiqui-data",
+    "start": 101,
+    "end": 136,
+    "confidence": "high"
+   },
+   {
+    "key": "portfolio",
+    "value": "https://farahsiddiqui.dev",
+    "start": 139,
+    "end": 164,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Farah Siddiqui",
+    "start": 0,
+    "end": 14,
+    "confidence": "high"
+   },
+   {
+    "key": "headline",
+    "value": "Data Analyst",
+    "start": 15,
+    "end": 27,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "Data Analyst",
+   "family": "data_analyst"
+  },
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "Data Analyst",
+    "titleId": "Data Analyst",
+    "titleFamily": "data_analyst",
+    "employer": "Yamuna Retail Labs",
+    "startMonth": 24283,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 269,
+    "titleSpan": [
+     288,
+     300
+    ],
+    "employerSpan": [
+     269,
+     287
+    ],
+    "dateSpan": [
+     301,
+     319
+    ],
+    "end": 526,
+    "ordinal": 0,
+    "months": 41
+   },
+   {
+    "kind": "job",
+    "title": "MIS Executive",
+    "titleId": "MIS Executive",
+    "titleFamily": "data_analyst",
+    "employer": "Hindon Logistics",
+    "startMonth": 24258,
+    "endMonth": 24282,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 527,
+    "titleSpan": [
+     544,
+     557
+    ],
+    "employerSpan": [
+     527,
+     543
+    ],
+    "dateSpan": [
+     558,
+     577
+    ],
+    "end": 676,
+    "ordinal": 1,
+    "months": 25
+   }
+  ],
+  "educations": [
+   {
+    "degree": "BCA",
+    "degreeLevel": 4,
+    "fieldOfStudy": null,
+    "institute": "Ganga Valley University",
+    "instituteSpan": [
+     697,
+     720
+    ],
+    "degreeSpan": [
+     721,
+     724
+    ],
+    "marksValue": 7.9,
+    "marksType": "cgpa",
+    "endYear": 2021,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 697,
+    "end": 740,
+    "ordinal": 0
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "Power BI",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 339,
+    "end": 347
+   },
+   {
+    "skillId": "Data Visualization",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 348,
+    "end": 358
+   },
+   {
+    "skillId": "Python",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 421,
+    "end": 427
+   },
+   {
+    "skillId": "Pandas",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 433,
+    "end": 439
+   },
+   {
+    "skillId": "A/B Testing",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 472,
+    "end": 481
+   },
+   {
+    "skillId": "MIS Reporting",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 544,
+    "end": 547
+   },
+   {
+    "skillId": "MIS Reporting",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 607,
+    "end": 618
+   },
+   {
+    "skillId": "SQL",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 663,
+    "end": 666
+   },
+   {
+    "skillId": "Microsoft Excel",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 671,
+    "end": 676
+   },
+   {
+    "skillId": "Tableau",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 765,
+    "end": 772
+   },
+   {
+    "skillId": "SQL",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 774,
+    "end": 777
+   },
+   {
+    "skillId": "R",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 779,
+    "end": 780
+   },
+   {
+    "skillId": "Google Sheets",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 782,
+    "end": 795
+   },
+   {
+    "skillId": "Statistics",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 805,
+    "end": 815
+   },
+   {
+    "skillId": "Data Visualization",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 817,
+    "end": 835
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 328,
+    "end": 390,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 391,
+    "end": 465,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 466,
+    "end": 526,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 590,
+    "end": 635,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 636,
+    "end": 676,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": 1,
+  "wordCount": 122,
+  "isFresher": false,
+  "months": {
+   "fullTime": 66,
+   "internship": 0,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 91,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 24.25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 0.75,
+      "points": 2.25,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 24.25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 328,
+        "end": 390
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 391,
+        "end": 465
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 466,
+        "end": 526
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 590,
+        "end": 635
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 636,
+        "end": 676
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 3,
+     "of": 5
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 12.86,
+    "evidence": [
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 328,
+        "end": 390
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 391,
+        "end": 465
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 466,
+        "end": 526
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 590,
+        "end": 635
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 636,
+        "end": 676
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 3,
+     "of": 5
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 3.43,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 2,
+      "words": 122
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 0.8571,
+      "points": 3.4286,
+      "locations": [],
+      "got": 3,
+      "of": 5
+     }
+    ],
+    "ratio": {
+     "got": 3.4286,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 328,
+     "end": 390
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 636,
+     "end": 676
+    }
+   }
+  ]
+ },
+ "job": "sales-executive",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 23,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [
+   {
+    "skillId": "B2B Sales",
+    "name": "B2B Sales"
+   },
+   {
+    "skillId": "Field Sales",
+    "name": "Field Sales"
+   },
+   {
+    "skillId": "Lead Generation",
+    "name": "Lead Generation"
+   },
+   {
+    "skillId": "Sales",
+    "name": "Sales"
+   }
+  ],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 4.44,
+    "max": 44.44,
+    "ratio": {
+     "got": 1,
+     "of": 10
+    },
+    "evidence": [
+     {
+      "skillId": "B2B Sales",
+      "name": "B2B Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Field Sales",
+      "name": "Field Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Lead Generation",
+      "name": "Lead Generation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Sales",
+      "name": "Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Microsoft Excel",
+      "name": "Microsoft Excel",
+      "importance": "preferred",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 671,
+        "end": 676
+       }
+      ],
+      "points": 1
+     },
+     {
+      "skillId": "Zoho CRM",
+      "name": "Zoho CRM",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 0,
+    "max": 16.67,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Data Analyst",
+      "credit": 0,
+      "reason": "title_none",
+      "locations": [
+       {
+        "start": 288,
+        "end": 300
+       }
+      ],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Data Analyst",
+      "reason": "experience_entry",
+      "months": 41,
+      "locations": [
+       {
+        "start": 269,
+        "end": 526
+       }
+      ]
+     },
+     {
+      "name": "MIS Executive",
+      "reason": "experience_entry",
+      "months": 25,
+      "locations": [
+       {
+        "start": 527,
+        "end": 676
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": false,
+    "weight": 10,
+    "points": 0,
+    "max": 0,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [],
+    "notUsedReason": "not_required"
+   },
+   {
+    "key": "soft_skills",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 11.11,
+    "ratio": {
+     "got": 0,
+     "of": 2
+    },
+    "evidence": [
+     {
+      "skillId": "Communication",
+      "name": "Communication",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Negotiation",
+      "name": "Negotiation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 1.39,
+    "max": 11.11,
+    "ratio": {
+     "got": 1,
+     "of": 8
+    },
+    "evidence": [
+     {
+      "name": "furniture",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "close",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "dealers",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "office",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "offices",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "orders",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "present",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 312,
+        "end": 319
+       }
+      ]
+     },
+     {
+      "name": "range",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "missing_required",
+    "skill": "B2B Sales",
+    "gain": 8,
+    "text": "The job asks for B2B Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Field Sales",
+    "gain": 8,
+    "text": "The job asks for Field Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Lead Generation",
+    "gain": 8,
+    "text": "The job asks for Lead Generation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Sales",
+    "gain": 8,
+    "text": "The job asks for Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Communication",
+    "gain": 5,
+    "text": "The job asks for Communication. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Negotiation",
+    "gain": 5,
+    "text": "The job asks for Negotiation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Zoho CRM",
+    "gain": 4,
+    "text": "The job would like Zoho CRM. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "close",
+    "gain": 1,
+    "text": "The job mentions 'close'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "dealers",
+    "gain": 1,
+    "text": "The job mentions 'dealers'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "furniture",
+    "gain": 1,
+    "text": "The job mentions 'furniture'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "office",
+    "gain": 1,
+    "text": "The job mentions 'office'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "offices",
+    "gain": 1,
+    "text": "The job mentions 'offices'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "orders",
+    "gain": 1,
+    "text": "The job mentions 'orders'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "range",
+    "gain": 1,
+    "text": "The job mentions 'range'. If it fits your work, mention it."
+   }
+  ]
+ }
+}

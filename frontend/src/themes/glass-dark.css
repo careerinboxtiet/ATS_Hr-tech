@@ -1,0 +1,43 @@
+[data-theme='glass-dark'] {
+  color-scheme: dark;
+
+  --page: #141417;
+  --surface-solid: #1f1f24;
+  --surface-hover: #2c2c33;
+  --glass-tile: rgba(44, 44, 50, 0.72);
+  --glass-panel: rgba(28, 28, 33, 0.66);
+  --glass-edge: rgba(255, 255, 255, 0.1);
+  --text: #f3f2ee;
+  --text-body: #dcdad4;
+  --text-muted: #b5b3ac;
+  --line: rgba(255, 255, 255, 0.1);
+  --line-field: #96958f;
+  --primary: #f3f2ee;
+  --primary-hover: #dcdad4;
+  --on-primary: #161618;
+  --badge: #33333a;
+  --focus: #8fb2ff;
+  --highlight: #5a4710;
+  --highlight-edge: #e0a63c;
+  --backdrop: rgba(0, 0, 0, 0.6);
+  --shadow-panel: 0 0 0 rgba(0, 0, 0, 0);
+
+  --blue: #6f9bf5;
+  --blue-text: #9dbcff;
+  --blue-tint: #1f2d4d;
+  --green: #4bbf78;
+  --green-text: #7fd6a0;
+  --green-tint: #17382a;
+  --amber: #e0a63c;
+  --amber-text: #f2c268;
+  --amber-tint: #42310f;
+  --red: #ef7268;
+  --red-text: #ff9f95;
+  --red-tint: #48211f;
+
+  --wash-peach: rgba(74, 38, 58, 0.45);
+  --wash-blue: rgba(28, 44, 82, 0.45);
+  --wash-lavender: rgba(52, 40, 86, 0.4);
+  --wash-cream: rgba(66, 47, 28, 0.4);
+  --wash-green: rgba(24, 56, 40, 0.4);
+}

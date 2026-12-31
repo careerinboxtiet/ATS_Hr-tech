@@ -1,0 +1,188 @@
+# "A > B": someone who knows A also knows B. One link only: the engine never follows a chain.
+Express > Node.js
+NestJS > Node.js
+Next.js > React
+Redux > React
+React Native > React
+React > JavaScript
+Angular > JavaScript
+Vue.js > JavaScript
+Nuxt.js > Vue.js
+Svelte > JavaScript
+jQuery > JavaScript
+Node.js > JavaScript
+TypeScript > JavaScript
+Three.js > JavaScript
+D3.js > JavaScript
+Django > Python
+Flask > Python
+FastAPI > Python
+Pandas > Python
+NumPy > Python
+Scikit-learn > Python
+TensorFlow > Python
+PyTorch > Python
+PyTest > Python
+Web Scraping > Python
+Scikit-learn > Machine Learning
+TensorFlow > Machine Learning
+PyTorch > Machine Learning
+Deep Learning > Machine Learning
+Natural Language Processing > Machine Learning
+Computer Vision > Machine Learning
+Keras > Deep Learning
+LangChain > Generative AI
+Spring Boot > Spring
+Spring Boot > Java
+Spring > Java
+Hibernate > Java
+Struts > Java
+Servlets > Java
+Spring Security > Spring
+JUnit > Java
+JUnit > Unit Testing
+Jest > Unit Testing
+PyTest > Unit Testing
+.NET Core > .NET
+ASP.NET > .NET
+Entity Framework > .NET
+ASP.NET > C#
+Entity Framework > C#
+Laravel > PHP
+CodeIgniter > PHP
+Symfony > PHP
+CakePHP > PHP
+WordPress > PHP
+Magento > PHP
+Ruby on Rails > Ruby
+Flutter > Dart
+Jetpack Compose > Kotlin
+Jetpack Compose > Android Development
+Bootstrap > CSS
+Tailwind CSS > CSS
+SASS > CSS
+PostgreSQL > SQL
+MySQL > SQL
+Microsoft SQL Server > SQL
+Oracle Database > SQL
+SQLite > SQL
+MariaDB > SQL
+MariaDB > MySQL
+PL/SQL > SQL
+T-SQL > SQL
+T-SQL > Microsoft SQL Server
+PL/SQL > Oracle Database
+AWS Lambda > AWS
+AWS Lambda > Serverless
+CloudFormation > AWS
+CloudFormation > Infrastructure as Code
+Amazon SQS > AWS
+Amazon Redshift > AWS
+DynamoDB > AWS
+Terraform > Infrastructure as Code
+Azure DevOps > Microsoft Azure
+Azure Data Factory > Microsoft Azure
+BigQuery > Google Cloud Platform
+Firebase > Google Cloud Platform
+GitHub > Git
+GitLab > Git
+Bitbucket > Git
+GitHub Actions > CI/CD
+GitLab CI > CI/CD
+Jenkins > CI/CD
+CircleCI > CI/CD
+Docker > Containerization
+Kubernetes > Containerization
+Kubernetes > Docker
+OpenShift > Kubernetes
+Helm > Kubernetes
+CI/CD > DevOps
+Prometheus > Monitoring and Observability
+Grafana > Monitoring and Observability
+Datadog > Monitoring and Observability
+Apache Spark > Big Data
+Hadoop > Big Data
+Apache Hive > Hadoop
+Apache Airflow > ETL
+Informatica > ETL
+Talend > ETL
+SSIS > ETL
+Amazon Redshift > Data Warehousing
+Snowflake > Data Warehousing
+Power BI > Data Visualization
+Tableau > Data Visualization
+Looker > Data Visualization
+Power BI > Business Intelligence
+Tableau > Business Intelligence
+Selenium > Automation Testing
+Cypress > Automation Testing
+Playwright > Automation Testing
+Appium > Automation Testing
+JMeter > Performance Testing
+LoadRunner > Performance Testing
+Automation Testing > Software Testing
+Manual Testing > Software Testing
+Scrum > Agile
+Kanban > Agile
+UI/UX Design > UI Design
+UI/UX Design > UX Design
+Wireframing > UX Design
+Tally Prime > Tally
+Tally ERP 9 > Tally
+SAP FICO > SAP
+SAP MM > SAP
+SAP SD > SAP
+SAP HCM > SAP
+SAP CRM > CRM
+Salesforce > CRM
+HubSpot > CRM
+Zoho CRM > CRM
+Freshsales > CRM
+Pipedrive > CRM
+LeadSquared > CRM
+Microsoft Dynamics > CRM
+B2B Sales > Sales
+B2C Sales > Sales
+Corporate Sales > Sales
+Inside Sales > Sales
+Field Sales > Sales
+Channel Sales > Sales
+Retail Sales > Sales
+SaaS Sales > Sales
+SaaS Sales > B2B Sales
+Corporate Sales > B2B Sales
+Telesales > Cold Calling
+Key Account Management > Account Management
+Google Ads > PPC
+Meta Ads > PPC
+PPC > Digital Marketing
+SEO > Digital Marketing
+SEM > Digital Marketing
+Social Media Marketing > Digital Marketing
+Performance Marketing > Digital Marketing
+GST > Taxation
+TDS > Taxation
+Income Tax > Taxation
+Chartered Accountant > Accounting
+Chartered Accountant > Taxation
+Chartered Accountant > Auditing
+Cost and Management Accountant > Cost Accounting
+AWS Certified Solutions Architect > AWS
+AWS Certified Developer > AWS
+AWS Certified Cloud Practitioner > AWS
+Azure Fundamentals > Microsoft Azure
+Azure Administrator > Microsoft Azure
+Google Cloud Certified > Google Cloud Platform
+CCNA > Networking
+CCNP > Networking
+CEH > Ethical Hacking
+PMP > Project Management
+PRINCE2 > Project Management
+Certified ScrumMaster > Scrum
+Certified Kubernetes Administrator > Kubernetes
+Oracle Certified Java Programmer > Java
+Salesforce Certified Administrator > Salesforce
+Google Ads Certification > Google Ads
+Google Analytics Certification > Google Analytics
+HubSpot Certification > HubSpot
+ISTQB > Software Testing

@@ -1,0 +1,977 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "Ananya Das\nDigital Marketing Executive\nananya.das@example.com | +91 98300 11223 | Kolkata, West Bengal | linkedin.com/in/ananya-das-marketing |\nhttps://ananyadas.in\nProfile\nMarketer who writes, tests and measures campaigns for education brands.\nCareer History\nDigital Marketing Executive\tFeb 2023 – Present\nHooghly Learning Media, Kolkata\n• Ran Google Ads worth ₹6 lakh a month and lowered the cost per lead by 31%\n• Raised organic visits from 20,000 to 75,000 a month through SEO\n• Sent email campaigns to 40,000 students with Mailchimp\nMarketing Intern\tSep 2022 – Jan 2023\nHowrah Craft House, Howrah\n• Wrote 30 blog posts about handmade goods\n• Made Canva posts for 3 festivals\nEducational Qualification\nBA in English\t2022\nHooghly Arts College | 68%\nTools & Technologies\nSkills: Social Media Marketing, Google Analytics, Copywriting, Canva",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 164,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 172,
+    "end": 244,
+    "headingStart": 165,
+    "headingEnd": 172
+   },
+   {
+    "key": "experience",
+    "start": 259,
+    "end": 679,
+    "headingStart": 245,
+    "headingEnd": 259
+   },
+   {
+    "key": "education",
+    "start": 705,
+    "end": 751,
+    "headingStart": 680,
+    "headingEnd": 705
+   },
+   {
+    "key": "skills",
+    "start": 772,
+    "end": 841,
+    "headingStart": 752,
+    "headingEnd": 772
+   }
+  ],
+  "headings": {
+   "known": 4,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "ananya.das@example.com",
+    "start": 39,
+    "end": 61,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+919830011223",
+    "start": 64,
+    "end": 79,
+    "confidence": "high"
+   },
+   {
+    "key": "linkedin",
+    "value": "linkedin.com/in/ananya-das-marketing",
+    "start": 105,
+    "end": 141,
+    "confidence": "high"
+   },
+   {
+    "key": "portfolio",
+    "value": "https://ananyadas.in",
+    "start": 144,
+    "end": 164,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Ananya Das",
+    "start": 0,
+    "end": 10,
+    "confidence": "high"
+   },
+   {
+    "key": "headline",
+    "value": "Digital Marketing Executive",
+    "start": 11,
+    "end": 38,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "Digital Marketing Executive",
+   "family": "marketing"
+  },
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "Digital Marketing Executive",
+    "titleId": "Digital Marketing Executive",
+    "titleFamily": "marketing",
+    "employer": "Hooghly Learning Media",
+    "startMonth": 24277,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 260,
+    "titleSpan": [
+     260,
+     287
+    ],
+    "employerSpan": [
+     307,
+     329
+    ],
+    "dateSpan": [
+     288,
+     306
+    ],
+    "end": 537,
+    "ordinal": 0,
+    "months": 47
+   },
+   {
+    "kind": "internship",
+    "title": "Marketing Intern",
+    "titleId": null,
+    "titleFamily": null,
+    "employer": "Howrah Craft House",
+    "startMonth": 24272,
+    "endMonth": 24276,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "medium",
+    "start": 538,
+    "titleSpan": [
+     538,
+     554
+    ],
+    "employerSpan": [
+     575,
+     593
+    ],
+    "dateSpan": [
+     555,
+     574
+    ],
+    "end": 679,
+    "ordinal": 1,
+    "months": 5
+   }
+  ],
+  "educations": [
+   {
+    "degree": "BA",
+    "degreeLevel": 4,
+    "fieldOfStudy": "English",
+    "institute": "Hooghly Arts College",
+    "instituteSpan": [
+     725,
+     745
+    ],
+    "degreeSpan": [
+     706,
+     708
+    ],
+    "marksValue": 68,
+    "marksType": "percent",
+    "endYear": 2022,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 706,
+    "end": 751,
+    "ordinal": 0
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "Digital Marketing",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 260,
+    "end": 277
+   },
+   {
+    "skillId": "Google Ads",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 345,
+    "end": 355
+   },
+   {
+    "skillId": "SEO",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 477,
+    "end": 480
+   },
+   {
+    "skillId": "Email Marketing",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 488,
+    "end": 503
+   },
+   {
+    "skillId": "Mailchimp",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 528,
+    "end": 537
+   },
+   {
+    "skillId": "Canva",
+    "foundIn": "internship",
+    "matchType": "exact",
+    "start": 652,
+    "end": 657
+   },
+   {
+    "skillId": "Social Media Marketing",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 781,
+    "end": 803
+   },
+   {
+    "skillId": "Google Analytics",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 805,
+    "end": 821
+   },
+   {
+    "skillId": "Content Writing",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 823,
+    "end": 834
+   },
+   {
+    "skillId": "Canva",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 836,
+    "end": 841
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 339,
+    "end": 414,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 415,
+    "end": 480,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 481,
+    "end": 537,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 602,
+    "end": 644,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 645,
+    "end": 679,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": 1,
+  "wordCount": 115,
+  "isFresher": false,
+  "months": {
+   "fullTime": 47,
+   "internship": 5,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 87,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 339,
+        "end": 414
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 415,
+        "end": 480
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 481,
+        "end": 537
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 602,
+        "end": 644
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 645,
+        "end": 679
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 2,
+     "of": 5
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 8.57,
+    "evidence": [
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 339,
+        "end": 414
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 415,
+        "end": 480
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 481,
+        "end": 537
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 602,
+        "end": 644
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 645,
+        "end": 679
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 2,
+     "of": 5
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 3.43,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 2,
+      "words": 115
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 0.8571,
+      "points": 3.4286,
+      "locations": [],
+      "got": 3,
+      "of": 5
+     }
+    ],
+    "ratio": {
+     "got": 3.4286,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 415,
+     "end": 480
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 602,
+     "end": 644
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 645,
+     "end": 679
+    }
+   }
+  ]
+ },
+ "job": "sales-executive",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 18,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [
+   {
+    "skillId": "B2B Sales",
+    "name": "B2B Sales"
+   },
+   {
+    "skillId": "Field Sales",
+    "name": "Field Sales"
+   },
+   {
+    "skillId": "Lead Generation",
+    "name": "Lead Generation"
+   },
+   {
+    "skillId": "Sales",
+    "name": "Sales"
+   }
+  ],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 0,
+    "max": 44.44,
+    "ratio": {
+     "got": 0,
+     "of": 10
+    },
+    "evidence": [
+     {
+      "skillId": "B2B Sales",
+      "name": "B2B Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Field Sales",
+      "name": "Field Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Lead Generation",
+      "name": "Lead Generation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Sales",
+      "name": "Sales",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Microsoft Excel",
+      "name": "Microsoft Excel",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Zoho CRM",
+      "name": "Zoho CRM",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 0,
+    "max": 16.67,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Digital Marketing Executive",
+      "credit": 0,
+      "reason": "title_none",
+      "locations": [
+       {
+        "start": 260,
+        "end": 287
+       }
+      ],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Digital Marketing Executive",
+      "reason": "experience_entry",
+      "months": 47,
+      "locations": [
+       {
+        "start": 260,
+        "end": 537
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": false,
+    "weight": 10,
+    "points": 0,
+    "max": 0,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [],
+    "notUsedReason": "not_required"
+   },
+   {
+    "key": "soft_skills",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 11.11,
+    "ratio": {
+     "got": 0,
+     "of": 2
+    },
+    "evidence": [
+     {
+      "skillId": "Communication",
+      "name": "Communication",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Negotiation",
+      "name": "Negotiation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 1.39,
+    "max": 11.11,
+    "ratio": {
+     "got": 1,
+     "of": 8
+    },
+    "evidence": [
+     {
+      "name": "furniture",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "close",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "dealers",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "office",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "offices",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "orders",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "present",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 299,
+        "end": 306
+       }
+      ]
+     },
+     {
+      "name": "range",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "missing_required",
+    "skill": "B2B Sales",
+    "gain": 9,
+    "text": "The job asks for B2B Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Field Sales",
+    "gain": 9,
+    "text": "The job asks for Field Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Lead Generation",
+    "gain": 9,
+    "text": "The job asks for Lead Generation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Sales",
+    "gain": 9,
+    "text": "The job asks for Sales. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Communication",
+    "gain": 6,
+    "text": "The job asks for Communication. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Negotiation",
+    "gain": 6,
+    "text": "The job asks for Negotiation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Microsoft Excel",
+    "gain": 5,
+    "text": "The job would like Microsoft Excel. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Zoho CRM",
+    "gain": 5,
+    "text": "The job would like Zoho CRM. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "close",
+    "gain": 1,
+    "text": "The job mentions 'close'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "dealers",
+    "gain": 1,
+    "text": "The job mentions 'dealers'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "furniture",
+    "gain": 1,
+    "text": "The job mentions 'furniture'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "office",
+    "gain": 1,
+    "text": "The job mentions 'office'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "offices",
+    "gain": 1,
+    "text": "The job mentions 'offices'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "orders",
+    "gain": 1,
+    "text": "The job mentions 'orders'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "range",
+    "gain": 1,
+    "text": "The job mentions 'range'. If it fits your work, mention it."
+   }
+  ]
+ }
+}

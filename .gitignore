@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.*
+!.env.example
+/backend/storage/
+*.log
+frontend/dist/
+playwright-report/
+test-results/
+coverage/
+# made by npm run accuracy
+/backend/reports/
+.vitest/
+# real resumes and labels live outside the repo; this guards mistakes
+accuracy-data/
+*.pem
+*.key
+/backups/
+graphify-out/
+# product plans stay on this computer: the repository is public
+/Documentation/

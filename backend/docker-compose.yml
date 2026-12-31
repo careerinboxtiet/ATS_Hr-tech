@@ -1,0 +1,23 @@
+# Local only. Ports come from .env so they can move when something else uses the defaults.
+name: ats-score-finder
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: ats
+    ports: ["127.0.0.1:${POSTGRES_PORT:-5432}:5432"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./deploy/db-roles.sql:/docker-entrypoint-initdb.d/01-roles.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d ats_test"]
+      interval: 2s
+      retries: 30
+  mailpit:
+    image: axllent/mailpit
+    # 2525 as well: a port companies may use, so their own settings can be tried here.
+    ports: ["127.0.0.1:8025:8025", "127.0.0.1:1025:1025", "127.0.0.1:2525:1025"]
+volumes:
+  pgdata:

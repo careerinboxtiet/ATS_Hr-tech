@@ -1,0 +1,5124 @@
+[
+ {
+  "id": "01-rahul-right",
+  "file": "01-rahul-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "dates_right",
+   "present_words"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Rahul Verma",
+   "email": "rahul.verma@example.com",
+   "phone": "+919876543210",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Backend Developer",
+     "employer": "Sahyadri Payments Pvt Ltd",
+     "start": "2024-07",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Engineer",
+     "employer": "Nilgiri Softworks LLP",
+     "start": "2022-01",
+     "end": "2024-06",
+     "kind": "job"
+    }
+   ],
+   "projects": 1,
+   "educations": [
+    {
+     "degree": "B.Tech",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Docker",
+    "Express",
+    "Git",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "Node.js",
+    "PostgreSQL",
+    "Postman",
+    "REST API",
+    "React",
+    "SQL",
+    "Spring Boot",
+    "Unit Testing"
+   ]
+  }
+ },
+ {
+  "id": "02-meena-right",
+  "file": "02-meena-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "dates_right",
+   "sales_role",
+   "phone_formats"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Meena Krishnan",
+   "email": "meena.krishnan@example.com",
+   "phone": "+919845012345",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Senior Sales Executive",
+     "employer": "Kaveri Office Solutions",
+     "start": "2023-04",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Sales Executive",
+     "employer": "Tungabhadra Traders",
+     "start": "2020-06",
+     "end": "2023-03",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "B2B Sales",
+    "Cold Calling",
+    "Communication",
+    "Field Sales",
+    "Key Account Management",
+    "Lead Generation",
+    "Microsoft Excel",
+    "Microsoft PowerPoint",
+    "Negotiation",
+    "Sales",
+    "Sales Reporting",
+    "Zoho CRM"
+   ]
+  }
+ },
+ {
+  "id": "03-farah-right",
+  "file": "03-farah-right.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "dates_right",
+   "phone_formats",
+   "needs_context",
+   "links_behind_words"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Farah Siddiqui",
+   "email": "farah.siddiqui@example.com",
+   "phone": "+919871112233",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Data Analyst",
+     "employer": "Yamuna Retail Labs",
+     "start": "2023-08",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "MIS Executive",
+     "employer": "Hindon Logistics",
+     "start": "2021-07",
+     "end": "2023-07",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "BCA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "A/B Testing",
+    "Data Visualization",
+    "Google Sheets",
+    "MIS Reporting",
+    "Microsoft Excel",
+    "Pandas",
+    "Power BI",
+    "Python",
+    "R",
+    "SQL",
+    "Statistics",
+    "Tableau"
+   ]
+  }
+ },
+ {
+  "id": "04-arjun-right",
+  "file": "04-arjun-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "dates_right",
+   "overlapping_jobs",
+   "phone_formats"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Arjun Nair",
+   "email": "arjun.nair@example.com",
+   "phone": "+914842345678",
+   "links": {
+    "linkedin": false,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Full Stack Developer",
+     "employer": "Backwater Digital Studio",
+     "start": "2023-03",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Web Developer",
+     "employer": "Periyar Web Works",
+     "start": "2021-09",
+     "end": "2023-05",
+     "kind": "job"
+    },
+    {
+     "title": "Junior Web Developer",
+     "employer": "Malabar Media",
+     "start": "2020-08",
+     "end": "2021-08",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "Diploma",
+     "degreeLevel": 3
+    }
+   ],
+   "skills": [
+    "AWS",
+    "CI/CD",
+    "GitHub Actions",
+    "GraphQL",
+    "HTML",
+    "Laravel",
+    "MongoDB",
+    "Next.js",
+    "Node.js",
+    "PHP",
+    "React",
+    "Tailwind CSS",
+    "TypeScript",
+    "WordPress",
+    "jQuery"
+   ]
+  }
+ },
+ {
+  "id": "05-gurpreet-right",
+  "file": "05-gurpreet-right.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "dates_right",
+   "needs_context"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Gurpreet Singh",
+   "email": "gurpreet.singh@example.com",
+   "phone": "+911724567890",
+   "links": {
+    "linkedin": false,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Embedded Engineer",
+     "employer": "Doaba Pumps Pvt Ltd",
+     "start": "2022-05",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Hardware Engineer",
+     "employer": "Sutlej Meters",
+     "start": "2020-07",
+     "end": "2022-04",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Tech",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "C",
+    "C++",
+    "Firmware Development",
+    "IoT",
+    "MATLAB",
+    "Python",
+    "R",
+    "RTOS"
+   ]
+  }
+ },
+ {
+  "id": "06-tenzin-right",
+  "file": "06-tenzin-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "dates_right",
+   "sales_role",
+   "present_words"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Tenzin Norbu",
+   "email": "tenzin.norbu@example.com",
+   "phone": "+919560077889",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Business Development Executive",
+     "employer": "Lodhi Learning Software",
+     "start": "2024-02",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Inside Sales Executive",
+     "employer": "Okhla Clinic Systems",
+     "start": "2022-10",
+     "end": "2024-01",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "BBA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Apollo.io",
+    "Business Development",
+    "CRM",
+    "Cold Calling",
+    "HubSpot",
+    "Inside Sales",
+    "LinkedIn Sales Navigator",
+    "Presentation Skills",
+    "Prospecting",
+    "SaaS Sales",
+    "Sales Presentations"
+   ]
+  }
+ },
+ {
+  "id": "07-pooja-right",
+  "file": "07-pooja-right.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "dates_right",
+   "accounts_role",
+   "present_words"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Pooja Agarwal",
+   "email": "pooja.agarwal@example.com",
+   "phone": "+919350066778",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Accounts Executive",
+     "employer": "Amer Gems Pvt Ltd",
+     "start": "2022-08",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Billing Executive",
+     "employer": "Hawa Garments",
+     "start": "2021-02",
+     "end": "2022-07",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "M.Com",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Accounts Receivable",
+    "GST",
+    "Income Tax",
+    "Invoicing",
+    "Microsoft Office",
+    "QuickBooks",
+    "Tally"
+   ]
+  }
+ },
+ {
+  "id": "08-rahul-sidebar",
+  "file": "08-rahul-sidebar.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "two_columns"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Rahul Verma",
+   "email": "rahul.verma@example.com",
+   "phone": "+919876543210",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Backend Developer",
+     "employer": "Sahyadri Payments Pvt Ltd",
+     "start": "2024-07",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Engineer",
+     "employer": "Nilgiri Softworks LLP",
+     "start": "2022-01",
+     "end": "2024-06",
+     "kind": "job"
+    }
+   ],
+   "projects": 1,
+   "educations": [
+    {
+     "degree": "B.Tech",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Docker",
+    "Express",
+    "Git",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "Node.js",
+    "PostgreSQL",
+    "Postman",
+    "REST API",
+    "React",
+    "SQL",
+    "Spring Boot",
+    "Unit Testing"
+   ]
+  }
+ },
+ {
+  "id": "09-farah-sidebar",
+  "file": "09-farah-sidebar.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "two_columns",
+   "needs_context"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Farah Siddiqui",
+   "email": "farah.siddiqui@example.com",
+   "phone": "+919871112233",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Data Analyst",
+     "employer": "Yamuna Retail Labs",
+     "start": "2023-08",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "MIS Executive",
+     "employer": "Hindon Logistics",
+     "start": "2021-07",
+     "end": "2023-07",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "BCA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "A/B Testing",
+    "Data Visualization",
+    "Google Sheets",
+    "MIS Reporting",
+    "Microsoft Excel",
+    "Pandas",
+    "Power BI",
+    "Python",
+    "R",
+    "SQL",
+    "Statistics",
+    "Tableau"
+   ]
+  }
+ },
+ {
+  "id": "10-imran-sidebar",
+  "file": "10-imran-sidebar.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "two_columns",
+   "needs_context",
+   "links_behind_words"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Imran Sheikh",
+   "email": "imran.sheikh@example.com",
+   "phone": "+919812340987",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "certifications",
+     "heading": "CERTIFICATIONS"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "DevOps Engineer",
+     "employer": "Narmada Cloud Services",
+     "start": "2023-01",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "System Administrator",
+     "employer": "Malwa Infotech",
+     "start": "2019-10",
+     "end": "2022-12",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "AWS Certified Solutions Architect",
+    "Ansible",
+    "DevOps",
+    "Docker",
+    "Go",
+    "Grafana",
+    "Jenkins",
+    "Kubernetes",
+    "Linux",
+    "Microsoft Azure",
+    "Prometheus",
+    "Python",
+    "Shell Scripting",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "id": "11-divya-sidebar",
+  "file": "11-divya-sidebar.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "two_columns",
+   "years_only"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Divya Reddy",
+   "email": "divya.reddy@example.com",
+   "phone": "+919123456780",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "HR Executive",
+     "employer": "Krishna Agro Industries",
+     "start": "2022",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "HR Assistant",
+     "employer": "Amaravati Textiles",
+     "start": "2019",
+     "end": "2022",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MBA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "BBA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Conflict Resolution",
+    "Employee Engagement",
+    "Labour Law",
+    "Microsoft Excel",
+    "Onboarding",
+    "Payroll",
+    "Performance Management",
+    "Recruitment"
+   ]
+  }
+ },
+ {
+  "id": "12-kavita-sidebarRight",
+  "file": "12-kavita-sidebarRight.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "two_columns"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Kavita Joshi",
+   "email": "kavita.joshi@example.com",
+   "phone": "+917799088112",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "QA Engineer",
+     "employer": "Sabarmati Health Tech",
+     "start": "2023-06",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Tester",
+     "employer": "Gir Software Services",
+     "start": "2021-01",
+     "end": "2023-05",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MCA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Appium",
+    "Automation Testing",
+    "Bugzilla",
+    "Java",
+    "Jira",
+    "Manual Testing",
+    "Postman",
+    "Quality Assurance",
+    "Regression Testing",
+    "SQL",
+    "Selenium"
+   ]
+  }
+ },
+ {
+  "id": "13-nikhil-sidebarRight",
+  "file": "13-nikhil-sidebarRight.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "two_columns",
+   "java_javascript"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Nikhil Bhat",
+   "email": "nikhil.bhat@example.com",
+   "phone": "+919611044556",
+   "links": {
+    "linkedin": false,
+    "github": true,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Frontend Developer",
+     "employer": "Netravati Apps Private Limited",
+     "start": "2022-11",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "UI Developer",
+     "employer": "Panambur Designs",
+     "start": "2021-04",
+     "end": "2022-10",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Angular",
+    "CSS",
+    "Figma",
+    "HTML",
+    "JavaScript",
+    "Jest",
+    "React",
+    "Redux",
+    "SASS",
+    "TypeScript",
+    "Vue.js",
+    "Webpack"
+   ]
+  }
+ },
+ {
+  "id": "14-meena-sidebarRight",
+  "file": "14-meena-sidebarRight.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "two_columns",
+   "sales_role"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Meena Krishnan",
+   "email": "meena.krishnan@example.com",
+   "phone": "+919845012345",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Senior Sales Executive",
+     "employer": "Kaveri Office Solutions",
+     "start": "2023-04",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Sales Executive",
+     "employer": "Tungabhadra Traders",
+     "start": "2020-06",
+     "end": "2023-03",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "B2B Sales",
+    "Cold Calling",
+    "Communication",
+    "Field Sales",
+    "Key Account Management",
+    "Lead Generation",
+    "Microsoft Excel",
+    "Microsoft PowerPoint",
+    "Negotiation",
+    "Sales",
+    "Sales Reporting",
+    "Zoho CRM"
+   ]
+  }
+ },
+ {
+  "id": "15-zoya-canva",
+  "file": "15-zoya-canva.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "two_columns",
+   "canva_style"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Zoya Khan",
+   "email": "zoya.khan@example.com",
+   "phone": "+919930088990",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "UI/UX Designer",
+     "employer": "Bandra Pixel Studio",
+     "start": "2023-09",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Graphic Designer",
+     "employer": "Colaba Print House",
+     "start": "2022-01",
+     "end": "2023-08",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Des",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Adobe Illustrator",
+    "Adobe Photoshop",
+    "Adobe XD",
+    "Creativity",
+    "Design Systems",
+    "Figma",
+    "Graphic Design",
+    "Typography",
+    "UI/UX Design",
+    "User Research",
+    "Wireframing"
+   ]
+  }
+ },
+ {
+  "id": "16-ananya-canva",
+  "file": "16-ananya-canva.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "two_columns",
+   "canva_style",
+   "internship_in_experience"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Ananya Das",
+   "email": "ananya.das@example.com",
+   "phone": "+919830011223",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Digital Marketing Executive",
+     "employer": "Hooghly Learning Media",
+     "start": "2023-02",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Marketing Intern",
+     "employer": "Howrah Craft House",
+     "start": "2022-09",
+     "end": "2023-01",
+     "kind": "internship"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "BA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Canva",
+    "Content Writing",
+    "Digital Marketing",
+    "Email Marketing",
+    "Google Ads",
+    "Google Analytics",
+    "Mailchimp",
+    "SEO",
+    "Social Media Marketing"
+   ]
+  }
+ },
+ {
+  "id": "17-arjun-canva",
+  "file": "17-arjun-canva.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "two_columns",
+   "canva_style",
+   "overlapping_jobs"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Arjun Nair",
+   "email": "arjun.nair@example.com",
+   "phone": "+914842345678",
+   "links": {
+    "linkedin": false,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Full Stack Developer",
+     "employer": "Backwater Digital Studio",
+     "start": "2023-03",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Web Developer",
+     "employer": "Periyar Web Works",
+     "start": "2021-09",
+     "end": "2023-05",
+     "kind": "job"
+    },
+    {
+     "title": "Junior Web Developer",
+     "employer": "Malabar Media",
+     "start": "2020-08",
+     "end": "2021-08",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "Diploma",
+     "degreeLevel": 3
+    }
+   ],
+   "skills": [
+    "AWS",
+    "CI/CD",
+    "GitHub Actions",
+    "GraphQL",
+    "HTML",
+    "Laravel",
+    "MongoDB",
+    "Next.js",
+    "Node.js",
+    "PHP",
+    "React",
+    "Tailwind CSS",
+    "TypeScript",
+    "WordPress",
+    "jQuery"
+   ]
+  }
+ },
+ {
+  "id": "18-sneha-canva",
+  "file": "18-sneha-canva.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "two_columns",
+   "canva_style",
+   "fresher"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Sneha Patil",
+   "email": "sneha.patil@example.com",
+   "phone": "+919021033445",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "internship",
+     "heading": "INTERNSHIPS"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Software Developer Intern",
+     "employer": "Orange City Infotech",
+     "start": "2026-01",
+     "end": "2026-04",
+     "kind": "internship"
+    }
+   ],
+   "projects": 2,
+   "educations": [
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    },
+    {
+     "degree": "12th",
+     "degreeLevel": 2
+    }
+   ],
+   "skills": [
+    "Android Development",
+    "C++",
+    "CSS",
+    "Git",
+    "HTML",
+    "Java",
+    "Kotlin",
+    "MySQL",
+    "SQL",
+    "Spring Boot"
+   ]
+  }
+ },
+ {
+  "id": "19-sneha-table",
+  "file": "19-sneha-table.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "tables",
+   "fresher"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Sneha Patil",
+   "email": "sneha.patil@example.com",
+   "phone": "+919021033445",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "internship",
+     "heading": "INTERNSHIPS"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Software Developer Intern",
+     "employer": "Orange City Infotech",
+     "start": "2026-01",
+     "end": "2026-04",
+     "kind": "internship"
+    }
+   ],
+   "projects": 2,
+   "educations": [
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    },
+    {
+     "degree": "12th",
+     "degreeLevel": 2
+    }
+   ],
+   "skills": [
+    "Android Development",
+    "C++",
+    "CSS",
+    "Git",
+    "HTML",
+    "Java",
+    "Kotlin",
+    "MySQL",
+    "SQL",
+    "Spring Boot"
+   ]
+  }
+ },
+ {
+  "id": "20-kavita-table",
+  "file": "20-kavita-table.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "tables"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Kavita Joshi",
+   "email": "kavita.joshi@example.com",
+   "phone": "+917799088112",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "QA Engineer",
+     "employer": "Sabarmati Health Tech",
+     "start": "2023-06",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Tester",
+     "employer": "Gir Software Services",
+     "start": "2021-01",
+     "end": "2023-05",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MCA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Appium",
+    "Automation Testing",
+    "Bugzilla",
+    "Java",
+    "Jira",
+    "Manual Testing",
+    "Postman",
+    "Quality Assurance",
+    "Regression Testing",
+    "SQL",
+    "Selenium"
+   ]
+  }
+ },
+ {
+  "id": "21-venkatesh-table",
+  "file": "21-venkatesh-table.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "tables",
+   "accounts_role",
+   "single_name"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Venkatesh",
+   "email": "venkatesh.accounts@example.com",
+   "phone": "+919988776655",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "certifications",
+     "heading": "CERTIFICATIONS"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Senior Accountant",
+     "employer": "Golconda Foods Private Limited",
+     "start": "2019-02",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Accountant",
+     "employer": "Charminar Steel Traders",
+     "start": "2015-05",
+     "end": "2019-01",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Accounts Payable",
+    "Auditing",
+    "Bank Reconciliation",
+    "Chartered Accountant",
+    "Financial Reporting",
+    "GST",
+    "Income Tax",
+    "Microsoft Excel",
+    "Payroll",
+    "TDS",
+    "Tally ERP 9",
+    "Tally Prime"
+   ]
+  }
+ },
+ {
+  "id": "22-pooja-table",
+  "file": "22-pooja-table.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "tables",
+   "accounts_role"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Pooja Agarwal",
+   "email": "pooja.agarwal@example.com",
+   "phone": "+919350066778",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Accounts Executive",
+     "employer": "Amer Gems Pvt Ltd",
+     "start": "2022-08",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Billing Executive",
+     "employer": "Hawa Garments",
+     "start": "2021-02",
+     "end": "2022-07",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "M.Com",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Accounts Receivable",
+    "GST",
+    "Income Tax",
+    "Invoicing",
+    "Microsoft Office",
+    "QuickBooks",
+    "Tally"
+   ]
+  }
+ },
+ {
+  "id": "23-rahul-inline",
+  "file": "23-rahul-inline.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "java_javascript"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Rahul Verma",
+   "email": "rahul.verma@example.com",
+   "phone": "+919876543210",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Backend Developer",
+     "employer": "Sahyadri Payments Pvt Ltd",
+     "start": "2024-07",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Engineer",
+     "employer": "Nilgiri Softworks LLP",
+     "start": "2022-01",
+     "end": "2024-06",
+     "kind": "job"
+    }
+   ],
+   "projects": 1,
+   "educations": [
+    {
+     "degree": "B.Tech",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Docker",
+    "Express",
+    "Git",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "Node.js",
+    "PostgreSQL",
+    "Postman",
+    "REST API",
+    "React",
+    "SQL",
+    "Spring Boot",
+    "Unit Testing"
+   ]
+  }
+ },
+ {
+  "id": "24-venkatesh-inline",
+  "file": "24-venkatesh-inline.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "single_name",
+   "accounts_role",
+   "long_career"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Venkatesh",
+   "email": "venkatesh.accounts@example.com",
+   "phone": "+919988776655",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "certifications",
+     "heading": "CERTIFICATIONS"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Senior Accountant",
+     "employer": "Golconda Foods Private Limited",
+     "start": "2019-02",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Accountant",
+     "employer": "Charminar Steel Traders",
+     "start": "2015-05",
+     "end": "2019-01",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Accounts Payable",
+    "Auditing",
+    "Bank Reconciliation",
+    "Chartered Accountant",
+    "Financial Reporting",
+    "GST",
+    "Income Tax",
+    "Microsoft Excel",
+    "Payroll",
+    "TDS",
+    "Tally ERP 9",
+    "Tally Prime"
+   ]
+  }
+ },
+ {
+  "id": "25-ramesh-inline",
+  "file": "25-ramesh-inline.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "initials_name",
+   "sales_role",
+   "long_career"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "K. Ramesh",
+   "email": "k.ramesh@example.com",
+   "phone": "+919444055667",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Area Sales Manager",
+     "employer": "Marina Consumer Products Ltd",
+     "start": "2020-04",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Territory Sales Manager",
+     "employer": "Vaigai Beverages",
+     "start": "2016-01",
+     "end": "2020-03",
+     "kind": "job"
+    },
+    {
+     "title": "Sales Officer",
+     "employer": "Kurinji Soaps Pvt Ltd",
+     "start": "2012-06",
+     "end": "2015-12",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MBA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Channel Sales",
+    "Negotiation",
+    "Pricing Strategy",
+    "SAP",
+    "Sales",
+    "Sales Forecasting",
+    "Team Management",
+    "Territory Management"
+   ]
+  }
+ },
+ {
+  "id": "26-divya-inline",
+  "file": "26-divya-inline.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "years_only"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Divya Reddy",
+   "email": "divya.reddy@example.com",
+   "phone": "+919123456780",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "HR Executive",
+     "employer": "Krishna Agro Industries",
+     "start": "2022",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "HR Assistant",
+     "employer": "Amaravati Textiles",
+     "start": "2019",
+     "end": "2022",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MBA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "BBA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Conflict Resolution",
+    "Employee Engagement",
+    "Labour Law",
+    "Microsoft Excel",
+    "Onboarding",
+    "Payroll",
+    "Performance Management",
+    "Recruitment"
+   ]
+  }
+ },
+ {
+  "id": "27-suresh-inline",
+  "file": "27-suresh-inline.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "very_short"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Suresh Kumar Yadav",
+   "email": "suresh.yadav@example.com",
+   "phone": "+917011022334",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Customer Support Executive",
+     "employer": "Aravalli Call Services",
+     "start": "2025-03",
+     "end": "present",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "12th",
+     "degreeLevel": 2
+    }
+   ],
+   "skills": [
+    "Communication",
+    "Customer Service",
+    "Data Entry",
+    "Freshdesk"
+   ]
+  }
+ },
+ {
+  "id": "28-nikhil-inline",
+  "file": "28-nikhil-inline.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "java_javascript"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Nikhil Bhat",
+   "email": "nikhil.bhat@example.com",
+   "phone": "+919611044556",
+   "links": {
+    "linkedin": false,
+    "github": true,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Frontend Developer",
+     "employer": "Netravati Apps Private Limited",
+     "start": "2022-11",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "UI Developer",
+     "employer": "Panambur Designs",
+     "start": "2021-04",
+     "end": "2022-10",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Angular",
+    "Figma",
+    "HTML",
+    "Java",
+    "JavaScript",
+    "React",
+    "Redux",
+    "SASS",
+    "TypeScript",
+    "Vue.js",
+    "Webpack"
+   ]
+  }
+ },
+ {
+  "id": "29-lakshmi-inline",
+  "file": "29-lakshmi-inline.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "long_career"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Lakshmi Iyer",
+   "email": "lakshmi.iyer@example.com",
+   "phone": "+918041237788",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "certifications",
+     "heading": "CERTIFICATIONS"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Senior Project Manager",
+     "employer": "Tejas Banking Software Ltd",
+     "start": "2018-06",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Project Lead",
+     "employer": "Ulsoor Systems",
+     "start": "2013-02",
+     "end": "2018-05",
+     "kind": "job"
+    },
+    {
+     "title": "Software Engineer",
+     "employer": "Cubbon Technologies",
+     "start": "2010-07",
+     "end": "2013-01",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "M.Tech",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "ASP.NET",
+    "Agile",
+    "Banking",
+    "C#",
+    "Certified ScrumMaster",
+    "Jira",
+    "Leadership",
+    "Microsoft Project",
+    "Microsoft SQL Server",
+    "PMP",
+    "Project Management",
+    "Risk Management",
+    "Scrum",
+    "Stakeholder Management"
+   ]
+  }
+ },
+ {
+  "id": "30-imran-stacked",
+  "file": "30-imran-stacked.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "present_words"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Imran Sheikh",
+   "email": "imran.sheikh@example.com",
+   "phone": "+919812340987",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "certifications",
+     "heading": "CERTIFICATIONS"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "DevOps Engineer",
+     "employer": "Narmada Cloud Services",
+     "start": "2023-01",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "System Administrator",
+     "employer": "Malwa Infotech",
+     "start": "2019-10",
+     "end": "2022-12",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "AWS Certified Solutions Architect",
+    "Ansible",
+    "DevOps",
+    "Docker",
+    "Go",
+    "Grafana",
+    "Jenkins",
+    "Kubernetes",
+    "Linux",
+    "Microsoft Azure",
+    "Prometheus",
+    "Python",
+    "Shell Scripting",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "id": "31-zoya-stacked",
+  "file": "31-zoya-stacked.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "links_behind_words"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Zoya Khan",
+   "email": "zoya.khan@example.com",
+   "phone": "+919930088990",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "UI/UX Designer",
+     "employer": "Bandra Pixel Studio",
+     "start": "2023-09",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Graphic Designer",
+     "employer": "Colaba Print House",
+     "start": "2022-01",
+     "end": "2023-08",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Des",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Adobe Illustrator",
+    "Adobe Photoshop",
+    "Adobe XD",
+    "Creativity",
+    "Design Systems",
+    "Figma",
+    "Graphic Design",
+    "Typography",
+    "UI/UX Design",
+    "User Research",
+    "Wireframing"
+   ]
+  }
+ },
+ {
+  "id": "32-tenzin-stacked",
+  "file": "32-tenzin-stacked.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "sales_role"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Tenzin Norbu",
+   "email": "tenzin.norbu@example.com",
+   "phone": "+919560077889",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Business Development Executive",
+     "employer": "Lodhi Learning Software",
+     "start": "2024-02",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Inside Sales Executive",
+     "employer": "Okhla Clinic Systems",
+     "start": "2022-10",
+     "end": "2024-01",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "BBA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Apollo.io",
+    "Business Development",
+    "CRM",
+    "Cold Calling",
+    "HubSpot",
+    "Inside Sales",
+    "LinkedIn Sales Navigator",
+    "Presentation Skills",
+    "Prospecting",
+    "SaaS Sales",
+    "Sales Presentations"
+   ]
+  }
+ },
+ {
+  "id": "33-sneha-right",
+  "file": "33-sneha-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "fresher",
+   "internship_in_experience"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Sneha Patil",
+   "email": "sneha.patil@example.com",
+   "phone": "+919021033445",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Software Developer Intern",
+     "employer": "Orange City Infotech",
+     "start": "2026-01",
+     "end": "2026-04",
+     "kind": "internship"
+    }
+   ],
+   "projects": 2,
+   "educations": [
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    },
+    {
+     "degree": "12th",
+     "degreeLevel": 2
+    }
+   ],
+   "skills": [
+    "Android Development",
+    "C++",
+    "CSS",
+    "Git",
+    "HTML",
+    "Java",
+    "Kotlin",
+    "MySQL",
+    "SQL",
+    "Spring Boot"
+   ]
+  }
+ },
+ {
+  "id": "34-kavita-right",
+  "file": "34-kavita-right.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "internship_in_experience",
+   "dates_right"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Kavita Joshi",
+   "email": "kavita.joshi@example.com",
+   "phone": "+917799088112",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "QA Engineer",
+     "employer": "Sabarmati Health Tech",
+     "start": "2023-06",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Tester",
+     "employer": "Gir Software Services",
+     "start": "2021-01",
+     "end": "2023-05",
+     "kind": "job"
+    },
+    {
+     "title": "Testing Intern",
+     "employer": "Gir Software Services",
+     "start": "2020-07",
+     "end": "2020-12",
+     "kind": "internship"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MCA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Appium",
+    "Automation Testing",
+    "Bugzilla",
+    "Java",
+    "Jira",
+    "Manual Testing",
+    "Postman",
+    "Quality Assurance",
+    "Regression Testing",
+    "SQL",
+    "Selenium",
+    "Test Cases"
+   ]
+  }
+ },
+ {
+  "id": "35-ramesh-right",
+  "file": "35-ramesh-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "overlapping_jobs",
+   "initials_name"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "K. Ramesh",
+   "email": "k.ramesh@example.com",
+   "phone": "+919444055667",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Area Sales Manager",
+     "employer": "Marina Consumer Products Ltd",
+     "start": "2020-04",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Territory Sales Manager",
+     "employer": "Vaigai Beverages",
+     "start": "2016-01",
+     "end": "2020-08",
+     "kind": "job"
+    },
+    {
+     "title": "Sales Officer",
+     "employer": "Kurinji Soaps Pvt Ltd",
+     "start": "2012-06",
+     "end": "2015-12",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MBA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Channel Sales",
+    "Negotiation",
+    "Pricing Strategy",
+    "SAP",
+    "Sales",
+    "Sales Forecasting",
+    "Team Management",
+    "Territory Management"
+   ]
+  }
+ },
+ {
+  "id": "36-divya-right",
+  "file": "36-divya-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "years_only"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Divya Reddy",
+   "email": "divya.reddy@example.com",
+   "phone": "+919123456780",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "HR Executive",
+     "employer": "Krishna Agro Industries",
+     "start": "2022",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "HR Assistant",
+     "employer": "Amaravati Textiles",
+     "start": "2019",
+     "end": "2022",
+     "kind": "job"
+    },
+    {
+     "title": "Office Assistant",
+     "employer": "Guntur Mills",
+     "start": "2017",
+     "end": "2017",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MBA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "BBA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Conflict Resolution",
+    "Employee Engagement",
+    "Labour Law",
+    "Microsoft Excel",
+    "Onboarding",
+    "Payroll",
+    "Performance Management",
+    "Recruitment"
+   ]
+  }
+ },
+ {
+  "id": "37-farah-inline",
+  "file": "37-farah-inline.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "typos"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Farah Siddiqui",
+   "email": "farah.siddiqui@example.com",
+   "phone": "+919871112233",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Data Analyst",
+     "employer": "Yamuna Retail Labs",
+     "start": "2023-08",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "MIS Executive",
+     "employer": "Hindon Logistics",
+     "start": "2021-07",
+     "end": "2023-07",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "BCA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "A/B Testing",
+    "Data Visualization",
+    "Google Sheets",
+    "Kubernetes",
+    "MIS Reporting",
+    "Microsoft Excel",
+    "Pandas",
+    "PostgreSQL",
+    "Power BI",
+    "Python",
+    "R",
+    "SQL",
+    "Statistics",
+    "Tableau"
+   ]
+  }
+ },
+ {
+  "id": "38-imran-right",
+  "file": "38-imran-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "typos"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Imran Sheikh",
+   "email": "imran.sheikh@example.com",
+   "phone": "+919812340987",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "certifications",
+     "heading": "CERTIFICATIONS"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "DevOps Engineer",
+     "employer": "Narmada Cloud Services",
+     "start": "2023-01",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "System Administrator",
+     "employer": "Malwa Infotech",
+     "start": "2019-10",
+     "end": "2022-12",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "AWS Certified Solutions Architect",
+    "Ansible",
+    "DevOps",
+    "Docker",
+    "Go",
+    "Grafana",
+    "Jenkins",
+    "Kubernetes",
+    "Linux",
+    "Microsoft Azure",
+    "Prometheus",
+    "Python",
+    "Shell Scripting",
+    "Terraform"
+   ]
+  }
+ },
+ {
+  "id": "39-arjun-stacked",
+  "file": "39-arjun-stacked.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "typos",
+   "negation"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Arjun Nair",
+   "email": "arjun.nair@example.com",
+   "phone": "+914842345678",
+   "links": {
+    "linkedin": false,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Full Stack Developer",
+     "employer": "Backwater Digital Studio",
+     "start": "2023-03",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Web Developer",
+     "employer": "Periyar Web Works",
+     "start": "2021-09",
+     "end": "2023-05",
+     "kind": "job"
+    },
+    {
+     "title": "Junior Web Developer",
+     "employer": "Malabar Media",
+     "start": "2020-08",
+     "end": "2021-08",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "Diploma",
+     "degreeLevel": 3
+    }
+   ],
+   "skills": [
+    "AWS",
+    "CI/CD",
+    "GitHub Actions",
+    "GraphQL",
+    "HTML",
+    "JavaScript",
+    "Laravel",
+    "MongoDB",
+    "Next.js",
+    "Node.js",
+    "PHP",
+    "React",
+    "Tailwind CSS",
+    "TypeScript",
+    "WordPress",
+    "jQuery"
+   ]
+  }
+ },
+ {
+  "id": "40-nikhil-right",
+  "file": "40-nikhil-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "negation"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Nikhil Bhat",
+   "email": "nikhil.bhat@example.com",
+   "phone": "+919611044556",
+   "links": {
+    "linkedin": false,
+    "github": true,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Frontend Developer",
+     "employer": "Netravati Apps Private Limited",
+     "start": "2022-11",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "UI Developer",
+     "employer": "Panambur Designs",
+     "start": "2021-04",
+     "end": "2022-10",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Angular",
+    "CSS",
+    "Figma",
+    "HTML",
+    "JavaScript",
+    "Jest",
+    "React",
+    "Redux",
+    "SASS",
+    "TypeScript",
+    "Vue.js",
+    "Webpack"
+   ]
+  }
+ },
+ {
+  "id": "41-suresh-right",
+  "file": "41-suresh-right.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "negation",
+   "very_short"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Suresh Kumar Yadav",
+   "email": "suresh.yadav@example.com",
+   "phone": "+917011022334",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Customer Support Executive",
+     "employer": "Aravalli Call Services",
+     "start": "2025-03",
+     "end": "present",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "12th",
+     "degreeLevel": 2
+    }
+   ],
+   "skills": [
+    "Communication",
+    "Customer Service",
+    "Data Entry",
+    "Freshdesk"
+   ]
+  }
+ },
+ {
+  "id": "42-gurpreet-sidebar",
+  "file": "42-gurpreet-sidebar.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "needs_context",
+   "two_columns"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "Gurpreet Singh",
+   "email": "gurpreet.singh@example.com",
+   "phone": "+911724567890",
+   "links": {
+    "linkedin": false,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Embedded Engineer",
+     "employer": "Doaba Pumps Pvt Ltd",
+     "start": "2022-05",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Hardware Engineer",
+     "employer": "Sutlej Meters",
+     "start": "2020-07",
+     "end": "2022-04",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Tech",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "C",
+    "C++",
+    "Firmware Development",
+    "IoT",
+    "MATLAB",
+    "Python",
+    "R",
+    "RTOS"
+   ]
+  }
+ },
+ {
+  "id": "43-pooja-inline",
+  "file": "43-pooja-inline.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "id_numbers",
+   "accounts_role"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Pooja Agarwal",
+   "email": "pooja.agarwal@example.com",
+   "phone": "+919350066778",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    },
+    {
+     "key": "personal",
+     "heading": "PERSONAL DETAILS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Accounts Executive",
+     "employer": "Amer Gems Pvt Ltd",
+     "start": "2022-08",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Billing Executive",
+     "employer": "Hawa Garments",
+     "start": "2021-02",
+     "end": "2022-07",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "M.Com",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Accounts Receivable",
+    "GST",
+    "Income Tax",
+    "Invoicing",
+    "Microsoft Office",
+    "QuickBooks",
+    "Tally"
+   ]
+  }
+ },
+ {
+  "id": "44-venkatesh-right",
+  "file": "44-venkatesh-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "id_numbers",
+   "single_name"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Venkatesh",
+   "email": "venkatesh.accounts@example.com",
+   "phone": "+919988776655",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "certifications",
+     "heading": "CERTIFICATIONS"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    },
+    {
+     "key": "personal",
+     "heading": "PERSONAL DETAILS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Senior Accountant",
+     "employer": "Golconda Foods Private Limited",
+     "start": "2019-02",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Accountant",
+     "employer": "Charminar Steel Traders",
+     "start": "2015-05",
+     "end": "2019-01",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Accounts Payable",
+    "Auditing",
+    "Bank Reconciliation",
+    "Chartered Accountant",
+    "Financial Reporting",
+    "GST",
+    "Income Tax",
+    "Microsoft Excel",
+    "Payroll",
+    "TDS",
+    "Tally ERP 9",
+    "Tally Prime"
+   ]
+  }
+ },
+ {
+  "id": "45-suresh-stacked",
+  "file": "45-suresh-stacked.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "id_numbers",
+   "very_short"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Suresh Kumar Yadav",
+   "email": "suresh.yadav@example.com",
+   "phone": "+917011022334",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    },
+    {
+     "key": "personal",
+     "heading": "PERSONAL DETAILS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Customer Support Executive",
+     "employer": "Aravalli Call Services",
+     "start": "2025-03",
+     "end": "present",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "12th",
+     "degreeLevel": 2
+    }
+   ],
+   "skills": [
+    "Communication",
+    "Customer Service",
+    "Data Entry",
+    "Freshdesk"
+   ]
+  }
+ },
+ {
+  "id": "46-rahul-hidden",
+  "file": "46-rahul-hidden.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "hidden_text"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "hidden_text"
+   ],
+   "name": "Rahul Verma",
+   "email": "rahul.verma@example.com",
+   "phone": "+919876543210",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Backend Developer",
+     "employer": "Sahyadri Payments Pvt Ltd",
+     "start": "2024-07",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Engineer",
+     "employer": "Nilgiri Softworks LLP",
+     "start": "2022-01",
+     "end": "2024-06",
+     "kind": "job"
+    }
+   ],
+   "projects": 1,
+   "educations": [
+    {
+     "degree": "B.Tech",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Docker",
+    "Express",
+    "Git",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "Node.js",
+    "PostgreSQL",
+    "Postman",
+    "REST API",
+    "React",
+    "SQL",
+    "Spring Boot",
+    "Unit Testing"
+   ]
+  }
+ },
+ {
+  "id": "47-kavita-hidden",
+  "file": "47-kavita-hidden.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "hidden_text"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "tiny_text"
+   ],
+   "name": "Kavita Joshi",
+   "email": "kavita.joshi@example.com",
+   "phone": "+917799088112",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "QA Engineer",
+     "employer": "Sabarmati Health Tech",
+     "start": "2023-06",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Tester",
+     "employer": "Gir Software Services",
+     "start": "2021-01",
+     "end": "2023-05",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MCA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Appium",
+    "Automation Testing",
+    "Bugzilla",
+    "Java",
+    "Jira",
+    "Manual Testing",
+    "Postman",
+    "Quality Assurance",
+    "Regression Testing",
+    "SQL",
+    "Selenium"
+   ]
+  }
+ },
+ {
+  "id": "48-tenzin-hidden",
+  "file": "48-tenzin-hidden.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "hidden_text"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "hidden_text"
+   ],
+   "name": "Tenzin Norbu",
+   "email": "tenzin.norbu@example.com",
+   "phone": "+919560077889",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Business Development Executive",
+     "employer": "Lodhi Learning Software",
+     "start": "2024-02",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Inside Sales Executive",
+     "employer": "Okhla Clinic Systems",
+     "start": "2022-10",
+     "end": "2024-01",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "BBA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Apollo.io",
+    "Business Development",
+    "CRM",
+    "Cold Calling",
+    "HubSpot",
+    "Inside Sales",
+    "LinkedIn Sales Navigator",
+    "Presentation Skills",
+    "Prospecting",
+    "SaaS Sales",
+    "Sales Presentations"
+   ]
+  }
+ },
+ {
+  "id": "49-farah-stacked",
+  "file": "49-farah-stacked.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "nonstandard_headings"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Farah Siddiqui",
+   "email": "farah.siddiqui@example.com",
+   "phone": "+919871112233",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK HISTORY"
+    },
+    {
+     "key": "education",
+     "heading": "ACADEMIC BACKGROUND"
+    },
+    {
+     "key": "other",
+     "heading": "WHAT I KNOW WELL"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Data Analyst",
+     "employer": "Yamuna Retail Labs",
+     "start": "2023-08",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "MIS Executive",
+     "employer": "Hindon Logistics",
+     "start": "2021-07",
+     "end": "2023-07",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "BCA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "A/B Testing",
+    "Data Visualization",
+    "Google Sheets",
+    "MIS Reporting",
+    "Microsoft Excel",
+    "Pandas",
+    "Power BI",
+    "Python",
+    "R",
+    "SQL",
+    "Statistics",
+    "Tableau"
+   ]
+  }
+ },
+ {
+  "id": "50-zoya-right",
+  "file": "50-zoya-right.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "nonstandard_headings"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Zoya Khan",
+   "email": "zoya.khan@example.com",
+   "phone": "+919930088990",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "ABOUT ME"
+    },
+    {
+     "key": "experience",
+     "heading": "EMPLOYMENT HISTORY"
+    },
+    {
+     "key": "education",
+     "heading": "ACADEMICS"
+    },
+    {
+     "key": "skills",
+     "heading": "CORE COMPETENCIES"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "UI/UX Designer",
+     "employer": "Bandra Pixel Studio",
+     "start": "2023-09",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Graphic Designer",
+     "employer": "Colaba Print House",
+     "start": "2022-01",
+     "end": "2023-08",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Des",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Adobe Illustrator",
+    "Adobe Photoshop",
+    "Adobe XD",
+    "Creativity",
+    "Design Systems",
+    "Figma",
+    "Graphic Design",
+    "Typography",
+    "UI/UX Design",
+    "User Research",
+    "Wireframing"
+   ]
+  }
+ },
+ {
+  "id": "51-ananya-right",
+  "file": "51-ananya-right.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "nonstandard_headings",
+   "internship_in_experience"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Ananya Das",
+   "email": "ananya.das@example.com",
+   "phone": "+919830011223",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": true
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "Profile"
+    },
+    {
+     "key": "experience",
+     "heading": "Career History"
+    },
+    {
+     "key": "education",
+     "heading": "Educational Qualification"
+    },
+    {
+     "key": "skills",
+     "heading": "Tools & Technologies"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Digital Marketing Executive",
+     "employer": "Hooghly Learning Media",
+     "start": "2023-02",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Marketing Intern",
+     "employer": "Howrah Craft House",
+     "start": "2022-09",
+     "end": "2023-01",
+     "kind": "internship"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "BA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Canva",
+    "Content Writing",
+    "Digital Marketing",
+    "Email Marketing",
+    "Google Ads",
+    "Google Analytics",
+    "Mailchimp",
+    "SEO",
+    "Social Media Marketing"
+   ]
+  }
+ },
+ {
+  "id": "52-lakshmi-right",
+  "file": "52-lakshmi-right.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "too_long",
+   "long_career"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Lakshmi Iyer",
+   "email": "lakshmi.iyer@example.com",
+   "phone": "+918041237788",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "certifications",
+     "heading": "CERTIFICATIONS"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Senior Project Manager",
+     "employer": "Tejas Banking Software Ltd",
+     "start": "2018-06",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Project Lead",
+     "employer": "Ulsoor Systems",
+     "start": "2013-02",
+     "end": "2018-05",
+     "kind": "job"
+    },
+    {
+     "title": "Software Engineer",
+     "employer": "Cubbon Technologies",
+     "start": "2010-07",
+     "end": "2013-01",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "M.Tech",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "ASP.NET",
+    "Agile",
+    "Banking",
+    "C#",
+    "Certified ScrumMaster",
+    "Jira",
+    "Leadership",
+    "Microsoft Project",
+    "Microsoft SQL Server",
+    "PMP",
+    "Project Management",
+    "Risk Management",
+    "Scrum",
+    "Stakeholder Management"
+   ]
+  }
+ },
+ {
+  "id": "53-ramesh-sidebar",
+  "file": "53-ramesh-sidebar.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "too_long",
+   "two_columns",
+   "initials_name"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "two_columns"
+   ],
+   "name": "K. Ramesh",
+   "email": "k.ramesh@example.com",
+   "phone": "+919444055667",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Area Sales Manager",
+     "employer": "Marina Consumer Products Ltd",
+     "start": "2020-04",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Territory Sales Manager",
+     "employer": "Vaigai Beverages",
+     "start": "2016-01",
+     "end": "2020-03",
+     "kind": "job"
+    },
+    {
+     "title": "Sales Officer",
+     "employer": "Kurinji Soaps Pvt Ltd",
+     "start": "2012-06",
+     "end": "2015-12",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MBA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Channel Sales",
+    "Negotiation",
+    "Pricing Strategy",
+    "SAP",
+    "Sales",
+    "Sales Forecasting",
+    "Team Management",
+    "Territory Management"
+   ]
+  }
+ },
+ {
+  "id": "54-lakshmi-stacked",
+  "file": "54-lakshmi-stacked.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "too_long"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Lakshmi Iyer",
+   "email": "lakshmi.iyer@example.com",
+   "phone": "+918041237788",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "certifications",
+     "heading": "CERTIFICATIONS"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Senior Project Manager",
+     "employer": "Tejas Banking Software Ltd",
+     "start": "2018-06",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Project Lead",
+     "employer": "Ulsoor Systems",
+     "start": "2013-02",
+     "end": "2018-05",
+     "kind": "job"
+    },
+    {
+     "title": "Software Engineer",
+     "employer": "Cubbon Technologies",
+     "start": "2010-07",
+     "end": "2013-01",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "M.Tech",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "ASP.NET",
+    "Agile",
+    "Banking",
+    "C#",
+    "Certified ScrumMaster",
+    "Jira",
+    "Leadership",
+    "Microsoft Project",
+    "Microsoft SQL Server",
+    "PMP",
+    "Project Management",
+    "Risk Management",
+    "Scrum",
+    "Stakeholder Management"
+   ]
+  }
+ },
+ {
+  "id": "55-rahul-docx",
+  "file": "55-rahul-docx.docx",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "docx_lists",
+   "contact_in_header"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Rahul Verma",
+   "email": "rahul.verma@example.com",
+   "phone": "+919876543210",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Backend Developer",
+     "employer": "Sahyadri Payments Pvt Ltd",
+     "start": "2024-07",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Engineer",
+     "employer": "Nilgiri Softworks LLP",
+     "start": "2022-01",
+     "end": "2024-06",
+     "kind": "job"
+    }
+   ],
+   "projects": 1,
+   "educations": [
+    {
+     "degree": "B.Tech",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Docker",
+    "Express",
+    "Git",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "Node.js",
+    "PostgreSQL",
+    "Postman",
+    "REST API",
+    "React",
+    "SQL",
+    "Spring Boot",
+    "Unit Testing"
+   ]
+  }
+ },
+ {
+  "id": "56-meena-docx",
+  "file": "56-meena-docx.docx",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "docx_lists",
+   "contact_in_header",
+   "sales_role"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Meena Krishnan",
+   "email": "meena.krishnan@example.com",
+   "phone": "+919845012345",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Senior Sales Executive",
+     "employer": "Kaveri Office Solutions",
+     "start": "2023-04",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Sales Executive",
+     "employer": "Tungabhadra Traders",
+     "start": "2020-06",
+     "end": "2023-03",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "B2B Sales",
+    "Cold Calling",
+    "Communication",
+    "Field Sales",
+    "Key Account Management",
+    "Lead Generation",
+    "Microsoft Excel",
+    "Microsoft PowerPoint",
+    "Negotiation",
+    "Sales",
+    "Sales Reporting",
+    "Zoho CRM"
+   ]
+  }
+ },
+ {
+  "id": "57-pooja-docx",
+  "file": "57-pooja-docx.docx",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "docx_lists",
+   "tables"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Pooja Agarwal",
+   "email": "pooja.agarwal@example.com",
+   "phone": "+919350066778",
+   "links": {
+    "linkedin": false,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Accounts Executive",
+     "employer": "Amer Gems Pvt Ltd",
+     "start": "2022-08",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Billing Executive",
+     "employer": "Hawa Garments",
+     "start": "2021-02",
+     "end": "2022-07",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "M.Com",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Com",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Accounts Receivable",
+    "GST",
+    "Income Tax",
+    "Invoicing",
+    "Microsoft Office",
+    "QuickBooks",
+    "Tally"
+   ]
+  }
+ },
+ {
+  "id": "58-sneha-docx",
+  "file": "58-sneha-docx.docx",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "docx_lists",
+   "fresher",
+   "contact_in_header"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Sneha Patil",
+   "email": "sneha.patil@example.com",
+   "phone": "+919021033445",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "internship",
+     "heading": "INTERNSHIPS"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Software Developer Intern",
+     "employer": "Orange City Infotech",
+     "start": "2026-01",
+     "end": "2026-04",
+     "kind": "internship"
+    }
+   ],
+   "projects": 2,
+   "educations": [
+    {
+     "degree": "B.E.",
+     "degreeLevel": 4
+    },
+    {
+     "degree": "12th",
+     "degreeLevel": 2
+    }
+   ],
+   "skills": [
+    "Android Development",
+    "C++",
+    "CSS",
+    "Git",
+    "HTML",
+    "Java",
+    "Kotlin",
+    "MySQL",
+    "SQL",
+    "Spring Boot"
+   ]
+  }
+ },
+ {
+  "id": "59-arjun-docx",
+  "file": "59-arjun-docx.docx",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "docx_lists",
+   "overlapping_jobs",
+   "links_behind_words"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [],
+   "name": "Arjun Nair",
+   "email": "arjun.nair@example.com",
+   "phone": "+914842345678",
+   "links": {
+    "linkedin": false,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Full Stack Developer",
+     "employer": "Backwater Digital Studio",
+     "start": "2023-03",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Web Developer",
+     "employer": "Periyar Web Works",
+     "start": "2021-09",
+     "end": "2023-05",
+     "kind": "job"
+    },
+    {
+     "title": "Junior Web Developer",
+     "employer": "Malabar Media",
+     "start": "2020-08",
+     "end": "2021-08",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "Diploma",
+     "degreeLevel": 3
+    }
+   ],
+   "skills": [
+    "AWS",
+    "CI/CD",
+    "GitHub Actions",
+    "GraphQL",
+    "HTML",
+    "Laravel",
+    "MongoDB",
+    "Next.js",
+    "Node.js",
+    "PHP",
+    "React",
+    "Tailwind CSS",
+    "TypeScript",
+    "WordPress",
+    "jQuery"
+   ]
+  }
+ },
+ {
+  "id": "60-kavita-ocr",
+  "file": "60-kavita-ocr.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "ocr_layer"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "ocr_layer"
+   ],
+   "name": "Kavita Joshi",
+   "email": "kavita.joshi@example.com",
+   "phone": "+917799088112",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "QA Engineer",
+     "employer": "Sabarmati Health Tech",
+     "start": "2023-06",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Tester",
+     "employer": "Gir Software Services",
+     "start": "2021-01",
+     "end": "2023-05",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MCA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "B.Sc",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Appium",
+    "Automation Testing",
+    "Bugzilla",
+    "Java",
+    "Jira",
+    "Manual Testing",
+    "Postman",
+    "Quality Assurance",
+    "Regression Testing",
+    "SQL",
+    "Selenium"
+   ]
+  }
+ },
+ {
+  "id": "61-rahul-ocr",
+  "file": "61-rahul-ocr.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "ocr_layer"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "ocr_layer"
+   ],
+   "name": "Rahul Verma",
+   "email": "rahul.verma@example.com",
+   "phone": "+919876543210",
+   "links": {
+    "linkedin": true,
+    "github": true,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "projects",
+     "heading": "PROJECTS"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "Backend Developer",
+     "employer": "Sahyadri Payments Pvt Ltd",
+     "start": "2024-07",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "Software Engineer",
+     "employer": "Nilgiri Softworks LLP",
+     "start": "2022-01",
+     "end": "2024-06",
+     "kind": "job"
+    }
+   ],
+   "projects": 1,
+   "educations": [
+    {
+     "degree": "B.Tech",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Docker",
+    "Express",
+    "Git",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "Node.js",
+    "PostgreSQL",
+    "Postman",
+    "REST API",
+    "React",
+    "SQL",
+    "Spring Boot",
+    "Unit Testing"
+   ]
+  }
+ },
+ {
+  "id": "62-divya-ocr",
+  "file": "62-divya-ocr.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "ocr_layer",
+   "years_only"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": true,
+   "flags": [
+    "ocr_layer"
+   ],
+   "name": "Divya Reddy",
+   "email": "divya.reddy@example.com",
+   "phone": "+919123456780",
+   "links": {
+    "linkedin": true,
+    "github": false,
+    "portfolio": false
+   },
+   "sections": [
+    {
+     "key": "summary",
+     "heading": "SUMMARY"
+    },
+    {
+     "key": "experience",
+     "heading": "WORK EXPERIENCE"
+    },
+    {
+     "key": "education",
+     "heading": "EDUCATION"
+    },
+    {
+     "key": "skills",
+     "heading": "SKILLS"
+    }
+   ],
+   "experiences": [
+    {
+     "title": "HR Executive",
+     "employer": "Krishna Agro Industries",
+     "start": "2022",
+     "end": "present",
+     "kind": "job"
+    },
+    {
+     "title": "HR Assistant",
+     "employer": "Amaravati Textiles",
+     "start": "2019",
+     "end": "2022",
+     "kind": "job"
+    }
+   ],
+   "projects": 0,
+   "educations": [
+    {
+     "degree": "MBA",
+     "degreeLevel": 5
+    },
+    {
+     "degree": "BBA",
+     "degreeLevel": 4
+    }
+   ],
+   "skills": [
+    "Conflict Resolution",
+    "Employee Engagement",
+    "Labour Law",
+    "Microsoft Excel",
+    "Onboarding",
+    "Payroll",
+    "Performance Management",
+    "Recruitment"
+   ]
+  }
+ },
+ {
+  "id": "63-rahul-scan",
+  "file": "63-rahul-scan.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "scanned"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": false
+  }
+ },
+ {
+  "id": "64-meena-scan",
+  "file": "64-meena-scan.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "scanned"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": false
+  }
+ },
+ {
+  "id": "65-zoya-scan",
+  "file": "65-zoya-scan.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "scanned"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "readable": false
+  }
+ },
+ {
+  "id": "66-rahul-locked",
+  "file": "66-rahul-locked.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "locked"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "error": "locked"
+  }
+ },
+ {
+  "id": "67-farah-locked",
+  "file": "67-farah-locked.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "locked"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "error": "locked"
+  }
+ },
+ {
+  "id": "68-pooja-locked",
+  "file": "68-pooja-locked.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "locked"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "error": "locked"
+  }
+ },
+ {
+  "id": "69-meena-damaged",
+  "file": "69-meena-damaged.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "damaged"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "error": "damaged"
+  }
+ },
+ {
+  "id": "70-imran-damaged",
+  "file": "70-imran-damaged.pdf",
+  "origin": "synthetic",
+  "split": "holdout",
+  "tags": [
+   "damaged"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "error": "damaged"
+  }
+ },
+ {
+  "id": "71-ananya-damaged",
+  "file": "71-ananya-damaged.pdf",
+  "origin": "synthetic",
+  "split": "tune",
+  "tags": [
+   "damaged"
+  ],
+  "asOfDate": "2026-12-22",
+  "expected": {
+   "error": "damaged"
+  }
+ }
+]

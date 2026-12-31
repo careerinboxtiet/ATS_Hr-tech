@@ -1,0 +1,1093 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "Nikhil Bhat\nFrontend Developer\nnikhil.bhat@example.com | +91 96110 44556 | Mangaluru, Karnataka | github.com/nikhilbhat-ui |\nhttps://nikhilbhat.dev\nSUMMARY\nFrontend developer who cares about fast pages. JavaScript is my main language. Not familiar with Python yet\nand eager to learn Kotlin.\nWORK EXPERIENCE\nFrontend Developer\tNov 2022 – Present\nNetravati Apps Private Limited, Mangaluru\n• Rebuilt the checkout in React and Redux and lifted sales by 14%\n• Improved the accessibility of 40 screens\n• Reviews code for 5 developers\nUI Developer\tApr 2021 – Oct 2022\nPanambur Designs, Mangaluru\n• Turned 60 Figma screens into HTML and SASS\n• Used Angular for an admin panel with 2,000 users\nEDUCATION\nB.E. in Information Technology\t2021\nCoastal Institute of Engineering\nSKILLS\nSkills: TypeScript, Vue.js, Webpack, Jest, CSS",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 147,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 155,
+    "end": 290,
+    "headingStart": 148,
+    "headingEnd": 155
+   },
+   {
+    "key": "experience",
+    "start": 306,
+    "end": 684,
+    "headingStart": 291,
+    "headingEnd": 306
+   },
+   {
+    "key": "education",
+    "start": 694,
+    "end": 763,
+    "headingStart": 685,
+    "headingEnd": 694
+   },
+   {
+    "key": "skills",
+    "start": 770,
+    "end": 817,
+    "headingStart": 764,
+    "headingEnd": 770
+   }
+  ],
+  "headings": {
+   "known": 4,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "nikhil.bhat@example.com",
+    "start": 31,
+    "end": 54,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+919611044556",
+    "start": 57,
+    "end": 72,
+    "confidence": "high"
+   },
+   {
+    "key": "github",
+    "value": "github.com/nikhilbhat-ui",
+    "start": 98,
+    "end": 122,
+    "confidence": "high"
+   },
+   {
+    "key": "portfolio",
+    "value": "https://nikhilbhat.dev",
+    "start": 125,
+    "end": 147,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Nikhil Bhat",
+    "start": 0,
+    "end": 11,
+    "confidence": "high"
+   },
+   {
+    "key": "headline",
+    "value": "Frontend Developer",
+    "start": 12,
+    "end": 30,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "Frontend Developer",
+   "family": "frontend_developer"
+  },
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "Frontend Developer",
+    "titleId": "Frontend Developer",
+    "titleFamily": "frontend_developer",
+    "employer": "Netravati Apps Private Limited",
+    "startMonth": 24274,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 307,
+    "titleSpan": [
+     307,
+     325
+    ],
+    "employerSpan": [
+     345,
+     375
+    ],
+    "dateSpan": [
+     326,
+     344
+    ],
+    "end": 527,
+    "ordinal": 0,
+    "months": 50
+   },
+   {
+    "kind": "job",
+    "title": "UI Developer",
+    "titleId": "UI Developer",
+    "titleFamily": "frontend_developer",
+    "employer": "Panambur Designs",
+    "startMonth": 24255,
+    "endMonth": 24273,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 528,
+    "titleSpan": [
+     528,
+     540
+    ],
+    "employerSpan": [
+     561,
+     577
+    ],
+    "dateSpan": [
+     541,
+     560
+    ],
+    "end": 684,
+    "ordinal": 1,
+    "months": 19
+   }
+  ],
+  "educations": [
+   {
+    "degree": "B.E.",
+    "degreeLevel": 4,
+    "fieldOfStudy": "Information Technology",
+    "institute": "Coastal Institute of Engineering",
+    "instituteSpan": [
+     731,
+     763
+    ],
+    "degreeSpan": [
+     695,
+     698
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2021,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 695,
+    "end": 763,
+    "ordinal": 0
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "JavaScript",
+    "foundIn": "summary",
+    "matchType": "exact",
+    "start": 203,
+    "end": 213
+   },
+   {
+    "skillId": "React",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 413,
+    "end": 418
+   },
+   {
+    "skillId": "Redux",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 423,
+    "end": 428
+   },
+   {
+    "skillId": "Figma",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 601,
+    "end": 606
+   },
+   {
+    "skillId": "HTML",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 620,
+    "end": 624
+   },
+   {
+    "skillId": "SASS",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 629,
+    "end": 633
+   },
+   {
+    "skillId": "Angular",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 641,
+    "end": 648
+   },
+   {
+    "skillId": "TypeScript",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 779,
+    "end": 789
+   },
+   {
+    "skillId": "Vue.js",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 791,
+    "end": 797
+   },
+   {
+    "skillId": "Webpack",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 799,
+    "end": 806
+   },
+   {
+    "skillId": "Jest",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 808,
+    "end": 812
+   },
+   {
+    "skillId": "CSS",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 814,
+    "end": 817
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 387,
+    "end": 452,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 453,
+    "end": 495,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 496,
+    "end": 527,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 589,
+    "end": 633,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 634,
+    "end": 684,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": 1,
+  "wordCount": 113,
+  "isFresher": false,
+  "months": {
+   "fullTime": 69,
+   "internship": 0,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 91,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 387,
+        "end": 452
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 453,
+        "end": 495
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 496,
+        "end": 527
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 589,
+        "end": 633
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 634,
+        "end": 684
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 3,
+     "of": 5
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 12.86,
+    "evidence": [
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 387,
+        "end": 452
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 453,
+        "end": 495
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 496,
+        "end": 527
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 589,
+        "end": 633
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 634,
+        "end": 684
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 3,
+     "of": 5
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 3.43,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 2,
+      "words": 113
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 0.8571,
+      "points": 3.4286,
+      "locations": [],
+      "got": 3,
+      "of": 5
+     }
+    ],
+    "ratio": {
+     "got": 3.4286,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 453,
+     "end": 495
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 589,
+     "end": 633
+    }
+   }
+  ]
+ },
+ "job": "nodejs-developer",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 38,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [
+   {
+    "skillId": "Express",
+    "name": "Express"
+   },
+   {
+    "skillId": "Git",
+    "name": "Git"
+   },
+   {
+    "skillId": "MySQL",
+    "name": "MySQL"
+   },
+   {
+    "skillId": "Node.js",
+    "name": "Node.js"
+   },
+   {
+    "skillId": "PostgreSQL",
+    "name": "PostgreSQL"
+   },
+   {
+    "skillId": "REST API",
+    "name": "REST API"
+   }
+  ],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 7.49,
+    "max": 40,
+    "ratio": {
+     "got": 3.56,
+     "of": 19
+    },
+    "evidence": [
+     {
+      "skillId": "Express",
+      "name": "Express",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Git",
+      "name": "Git",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "JavaScript",
+      "name": "JavaScript",
+      "importance": "required",
+      "credit": 0.8,
+      "reason": "implied",
+      "impliedBy": "Angular",
+      "locations": [
+       {
+        "start": 641,
+        "end": 648
+       }
+      ],
+      "points": 1.6
+     },
+     {
+      "skillId": "MySQL",
+      "name": "MySQL",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Node.js",
+      "name": "Node.js",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "PostgreSQL",
+      "name": "PostgreSQL",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "REST API",
+      "name": "REST API",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Unit Testing",
+      "name": "Unit Testing",
+      "importance": "required",
+      "credit": 0.48,
+      "reason": "implied",
+      "impliedBy": "Jest",
+      "locations": [
+       {
+        "start": 808,
+        "end": 812
+       }
+      ],
+      "points": 0.96
+     },
+     {
+      "skillId": "AWS",
+      "name": "AWS",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Docker",
+      "name": "Docker",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "React",
+      "name": "React",
+      "importance": "preferred",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 413,
+        "end": 418
+       }
+      ],
+      "points": 1
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 6,
+    "max": 15,
+    "ratio": {
+     "got": 0.4,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Frontend Developer",
+      "credit": 0.4,
+      "reason": "title_words",
+      "locations": [
+       {
+        "start": 307,
+        "end": 325
+       }
+      ],
+      "points": 0.4
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 15,
+    "max": 15,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Frontend Developer",
+      "reason": "experience_entry",
+      "months": 50,
+      "locations": [
+       {
+        "start": 307,
+        "end": 527
+       }
+      ]
+     },
+     {
+      "name": "UI Developer",
+      "reason": "experience_entry",
+      "months": 19,
+      "locations": [
+       {
+        "start": 528,
+        "end": 684
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": true,
+    "weight": 10,
+    "points": 10,
+    "max": 10,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "reason": "education_equivalent",
+      "credit": 1,
+      "months": 69,
+      "locations": []
+     }
+    ]
+   },
+   {
+    "key": "soft_skills",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 10,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "skillId": "Communication",
+      "name": "Communication",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 10,
+    "ratio": {
+     "got": 0,
+     "of": 10
+    },
+    "evidence": [
+     {
+      "name": "backend",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "payments platform",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "database",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "merchants",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "mobile",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "queries",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "refunds",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "review",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "settlements",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "slow",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "missing_preferred",
+    "skill": "Communication",
+    "gain": 10,
+    "text": "The job would like Communication. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Express",
+    "gain": 5,
+    "text": "The job asks for Express. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Git",
+    "gain": 5,
+    "text": "The job asks for Git. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "MySQL",
+    "gain": 5,
+    "text": "The job asks for MySQL. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Node.js",
+    "gain": 5,
+    "text": "The job asks for Node.js. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "PostgreSQL",
+    "gain": 5,
+    "text": "The job asks for PostgreSQL. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "REST API",
+    "gain": 5,
+    "text": "The job asks for REST API. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "AWS",
+    "gain": 3,
+    "text": "The job would like AWS. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Docker",
+    "gain": 3,
+    "text": "The job would like Docker. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "backend",
+    "gain": 1,
+    "text": "The job mentions 'backend'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "database",
+    "gain": 1,
+    "text": "The job mentions 'database'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "merchants",
+    "gain": 1,
+    "text": "The job mentions 'merchants'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "mobile",
+    "gain": 1,
+    "text": "The job mentions 'mobile'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "payments platform",
+    "gain": 1,
+    "text": "The job mentions 'payments platform'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "queries",
+    "gain": 1,
+    "text": "The job mentions 'queries'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "refunds",
+    "gain": 1,
+    "text": "The job mentions 'refunds'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "review",
+    "gain": 1,
+    "text": "The job mentions 'review'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "settlements",
+    "gain": 1,
+    "text": "The job mentions 'settlements'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "slow",
+    "gain": 1,
+    "text": "The job mentions 'slow'. If it fits your work, mention it."
+   }
+  ]
+ }
+}

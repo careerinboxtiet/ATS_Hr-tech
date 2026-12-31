@@ -1,0 +1,1022 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "Kavita Joshi\nQA Engineer\nkavita.joshi@example.com | +91 77990 88112 | Ahmedabad, Gujarat | linkedin.com/in/kavita-joshi-qa\nSUMMARY\nTest engineer for web and mobile apps in health care.\nWORK EXPERIENCE\nQA Engineer\tJun 2023 – Present\nSabarmati Health Tech, Ahmedabad\n• Wrote 400 Selenium tests that run on every change\n• Found 65 serious bugs before release in the first year\n• Checked APIs with Postman\nSoftware Tester\tJan 2021 – May 2023\nGir Software Services, Rajkot\n• Did regression testing for 7 releases\n• Logged issues in Jira and Bugzilla\nTesting Intern\tJul 2020 – Dec 2020\nGir Software Services, Rajkot\n• Wrote 40 test cases for a school app\nEDUCATION\nMCA\t2020\nSaurashtra Technical University\nB.Sc in Physics\t2018\nGir Science College\nSKILLS\nTesting: Manual Testing, Automation Testing, Appium\nLanguages: Java, SQL",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 122,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 130,
+    "end": 184,
+    "headingStart": 123,
+    "headingEnd": 130
+   },
+   {
+    "key": "experience",
+    "start": 200,
+    "end": 648,
+    "headingStart": 185,
+    "headingEnd": 200
+   },
+   {
+    "key": "education",
+    "start": 658,
+    "end": 740,
+    "headingStart": 649,
+    "headingEnd": 658
+   },
+   {
+    "key": "skills",
+    "start": 747,
+    "end": 820,
+    "headingStart": 741,
+    "headingEnd": 747
+   }
+  ],
+  "headings": {
+   "known": 4,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "kavita.joshi@example.com",
+    "start": 25,
+    "end": 49,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+917799088112",
+    "start": 52,
+    "end": 67,
+    "confidence": "high"
+   },
+   {
+    "key": "linkedin",
+    "value": "linkedin.com/in/kavita-joshi-qa",
+    "start": 91,
+    "end": 122,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Kavita Joshi",
+    "start": 0,
+    "end": 12,
+    "confidence": "high"
+   },
+   {
+    "key": "headline",
+    "value": "QA Engineer",
+    "start": 13,
+    "end": 24,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "QA Engineer",
+   "family": "qa_engineer"
+  },
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "QA Engineer",
+    "titleId": "QA Engineer",
+    "titleFamily": "qa_engineer",
+    "employer": "Sabarmati Health Tech",
+    "startMonth": 24281,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 201,
+    "titleSpan": [
+     201,
+     212
+    ],
+    "employerSpan": [
+     232,
+     253
+    ],
+    "dateSpan": [
+     213,
+     231
+    ],
+    "end": 401,
+    "ordinal": 0,
+    "months": 43
+   },
+   {
+    "kind": "job",
+    "title": "Software Tester",
+    "titleId": "QA Engineer",
+    "titleFamily": "qa_engineer",
+    "employer": "Gir Software Services",
+    "startMonth": 24252,
+    "endMonth": 24280,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 402,
+    "titleSpan": [
+     402,
+     417
+    ],
+    "employerSpan": [
+     438,
+     459
+    ],
+    "dateSpan": [
+     418,
+     437
+    ],
+    "end": 544,
+    "ordinal": 1,
+    "months": 29
+   },
+   {
+    "kind": "internship",
+    "title": "Testing Intern",
+    "titleId": null,
+    "titleFamily": null,
+    "employer": "Gir Software Services",
+    "startMonth": 24246,
+    "endMonth": 24251,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 545,
+    "titleSpan": [
+     545,
+     559
+    ],
+    "employerSpan": [
+     580,
+     601
+    ],
+    "dateSpan": [
+     560,
+     579
+    ],
+    "end": 648,
+    "ordinal": 2,
+    "months": 6
+   }
+  ],
+  "educations": [
+   {
+    "degree": "MCA",
+    "degreeLevel": 5,
+    "fieldOfStudy": null,
+    "institute": "Saurashtra Technical University",
+    "instituteSpan": [
+     668,
+     699
+    ],
+    "degreeSpan": [
+     659,
+     662
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2020,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 659,
+    "end": 699,
+    "ordinal": 0
+   },
+   {
+    "degree": "B.Sc",
+    "degreeLevel": 4,
+    "fieldOfStudy": "Physics",
+    "institute": "Gir Science College",
+    "instituteSpan": [
+     721,
+     740
+    ],
+    "degreeSpan": [
+     700,
+     704
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2018,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 700,
+    "end": 740,
+    "ordinal": 1
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "Quality Assurance",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 201,
+    "end": 203
+   },
+   {
+    "skillId": "Selenium",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 277,
+    "end": 285
+   },
+   {
+    "skillId": "Postman",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 394,
+    "end": 401
+   },
+   {
+    "skillId": "Regression Testing",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 474,
+    "end": 492
+   },
+   {
+    "skillId": "Jira",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 527,
+    "end": 531
+   },
+   {
+    "skillId": "Bugzilla",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 536,
+    "end": 544
+   },
+   {
+    "skillId": "Test Cases",
+    "foundIn": "internship",
+    "matchType": "exact",
+    "start": 621,
+    "end": 631
+   },
+   {
+    "skillId": "Manual Testing",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 757,
+    "end": 771
+   },
+   {
+    "skillId": "Automation Testing",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 773,
+    "end": 791
+   },
+   {
+    "skillId": "Appium",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 793,
+    "end": 799
+   },
+   {
+    "skillId": "Java",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 811,
+    "end": 815
+   },
+   {
+    "skillId": "SQL",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 817,
+    "end": 820
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 265,
+    "end": 316,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 317,
+    "end": 373,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 374,
+    "end": 401,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 468,
+    "end": 507,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 508,
+    "end": 544,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 610,
+    "end": 648,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": 1,
+  "wordCount": 119,
+  "isFresher": false,
+  "months": {
+   "fullTime": 72,
+   "internship": 6,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 65,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 0,
+    "evidence": [
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 265,
+        "end": 316
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 317,
+        "end": 373
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 374,
+        "end": 401
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 468,
+        "end": 507
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 508,
+        "end": 544
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 610,
+        "end": 648
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 0,
+     "of": 6
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 7.14,
+    "evidence": [
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 265,
+        "end": 316
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 317,
+        "end": 373
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 374,
+        "end": 401
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 468,
+        "end": 507
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 508,
+        "end": 544
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 610,
+        "end": 648
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 2,
+     "of": 6
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 2.86,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 2,
+      "words": 119
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 0.7143,
+      "points": 2.8571,
+      "locations": [],
+      "got": 3,
+      "of": 6
+     }
+    ],
+    "ratio": {
+     "got": 2.8571,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 8,
+    "location": {
+     "start": 265,
+     "end": 316
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 8,
+    "location": {
+     "start": 317,
+     "end": 373
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 8,
+    "location": {
+     "start": 374,
+     "end": 401
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 8,
+    "location": {
+     "start": 468,
+     "end": 507
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 8,
+    "location": {
+     "start": 508,
+     "end": 544
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": 8,
+    "location": {
+     "start": 610,
+     "end": 648
+    }
+   }
+  ]
+ },
+ "job": "fresher-java-trainee",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 37,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [
+   {
+    "skillId": "HTML",
+    "name": "HTML"
+   }
+  ],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 12,
+    "max": 40,
+    "ratio": {
+     "got": 2.4,
+     "of": 8
+    },
+    "evidence": [
+     {
+      "skillId": "HTML",
+      "name": "HTML",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Java",
+      "name": "Java",
+      "importance": "required",
+      "credit": 0.6,
+      "reason": "listed_only",
+      "locations": [
+       {
+        "start": 811,
+        "end": 815
+       }
+      ],
+      "points": 1.2
+     },
+     {
+      "skillId": "SQL",
+      "name": "SQL",
+      "importance": "required",
+      "credit": 0.6,
+      "reason": "listed_only",
+      "locations": [
+       {
+        "start": 817,
+        "end": 820
+       }
+      ],
+      "points": 1.2
+     },
+     {
+      "skillId": "Git",
+      "name": "Git",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Spring Boot",
+      "name": "Spring Boot",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 0,
+    "max": 15,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "QA Engineer",
+      "credit": 0,
+      "reason": "title_none",
+      "locations": [
+       {
+        "start": 201,
+        "end": 212
+       }
+      ],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 15,
+    "max": 15,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "QA Engineer",
+      "reason": "experience_entry",
+      "months": 43,
+      "locations": [
+       {
+        "start": 201,
+        "end": 401
+       }
+      ]
+     },
+     {
+      "name": "Software Tester",
+      "reason": "experience_entry",
+      "months": 29,
+      "locations": [
+       {
+        "start": 402,
+        "end": 544
+       }
+      ]
+     },
+     {
+      "name": "Testing Intern",
+      "reason": "experience_internship",
+      "months": 6,
+      "locations": [
+       {
+        "start": 545,
+        "end": 648
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": true,
+    "weight": 10,
+    "points": 10,
+    "max": 10,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "MCA",
+      "reason": "education_match",
+      "credit": 1,
+      "locations": [
+       {
+        "start": 659,
+        "end": 699
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "soft_skills",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 10,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "skillId": "Teamwork",
+      "name": "Teamwork",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 10,
+    "ratio": {
+     "got": 0,
+     "of": 2
+    },
+    "evidence": [
+     {
+      "name": "freshers",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "welcome",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "missing_required",
+    "skill": "HTML",
+    "gain": 10,
+    "text": "The job asks for HTML. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Teamwork",
+    "gain": 10,
+    "text": "The job asks for Teamwork. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "freshers",
+    "gain": 5,
+    "text": "The job mentions 'freshers'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "welcome",
+    "gain": 5,
+    "text": "The job mentions 'welcome'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Git",
+    "gain": 5,
+    "text": "The job would like Git. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Spring Boot",
+    "gain": 5,
+    "text": "The job would like Spring Boot. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "listed_only",
+    "skill": "Java",
+    "gain": 4,
+    "location": {
+     "start": 811,
+     "end": 815
+    },
+    "text": "Java is only in your skills list. If you used it in a job or project, say where."
+   },
+   {
+    "key": "listed_only",
+    "skill": "SQL",
+    "gain": 4,
+    "location": {
+     "start": 817,
+     "end": 820
+    },
+    "text": "SQL is only in your skills list. If you used it in a job or project, say where."
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+/** Parser limits (08 §9), all [Tune]. Changing one raises PARSER_VERSION. */
+export const LIMITS = Object.freeze({
+  minCharsPerPage: 50,
+  garbledShare: 0.2,
+  lineYFactor: 0.3,
+  spaceFactor: 0.2,
+  gapWidth: 15,
+  gapLineShare: 0.6,
+  sideTextShare: 0.15,
+  headedSideShare: 0.03,
+  levelShare: 0.9,
+  dateSideShare: 0.6,
+  tableRowShare: 0.8,
+  hiddenContrast: 1.25,
+  tinyFont: 4,
+  repeatBand: 0.08,
+  repeatPageShare: 0.6,
+  headingSize: 1.1,
+  headingWords: 6,
+  sameYearMonths: 6,
+  fresherMonths: 12,
+});

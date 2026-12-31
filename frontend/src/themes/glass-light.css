@@ -1,0 +1,43 @@
+[data-theme='glass-light'] {
+  color-scheme: light;
+
+  --page: #fafaf7;
+  --surface-solid: #ffffff;
+  --surface-hover: #ebeae5;
+  --glass-tile: rgba(255, 255, 255, 0.56);
+  --glass-panel: rgba(247, 246, 242, 0.5);
+  --glass-edge: rgba(255, 255, 255, 0.85);
+  --text: #161618;
+  --text-body: #333238;
+  --text-muted: #55544f;
+  --line: rgba(90, 80, 60, 0.11);
+  --line-field: #8a8984;
+  --primary: #1b1b1e;
+  --primary-hover: #333338;
+  --on-primary: #ffffff;
+  --badge: #e5e4df;
+  --focus: #2f62d0;
+  --highlight: #ffe9a8;
+  --highlight-edge: #b7791f;
+  --backdrop: rgba(22, 22, 24, 0.4);
+  --shadow-panel: 0 8px 24px rgba(60, 50, 30, 0.07);
+
+  --blue: #3f74e0;
+  --blue-text: #2a56b8;
+  --blue-tint: #e4edfd;
+  --green: #2b9a55;
+  --green-text: #1a6b39;
+  --green-tint: #dff5e6;
+  --amber: #b7791f;
+  --amber-text: #80500a;
+  --amber-tint: #fdf0d2;
+  --red: #d9544a;
+  --red-text: #a93226;
+  --red-tint: #fde6e0;
+
+  --wash-peach: rgba(255, 219, 194, 0.5);
+  --wash-blue: rgba(203, 222, 250, 0.4);
+  --wash-lavender: rgba(224, 218, 244, 0.4);
+  --wash-cream: rgba(252, 239, 205, 0.55);
+  --wash-green: rgba(211, 236, 217, 0.4);
+}

@@ -1,0 +1,11 @@
+Position: Java Developer Trainee
+Freshers welcome (0-1 years)
+
+Requirements
+- B.E./B.Tech/MCA in Computer Science or a related field
+- Java, SQL and HTML
+- Teamwork
+
+Preferred
+- Spring Boot
+- Git

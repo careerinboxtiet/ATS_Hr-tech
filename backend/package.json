@@ -1,0 +1,52 @@
+{
+  "name": "ats-backend",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.22 <25"
+  },
+  "imports": {
+    "#src/*": "./src/*"
+  },
+  "scripts": {
+    "env": "node scripts/make-env.js",
+    "db:up": "docker compose up -d --wait",
+    "dev": "node scripts/dev.js",
+    "api": "node --env-file-if-exists=.env src/server.js",
+    "worker": "node --env-file-if-exists=.env src/worker.js",
+    "migrate": "node --env-file-if-exists=.env node_modules/knex/bin/cli.js migrate:latest",
+    "migrate:down": "node --env-file-if-exists=.env node_modules/knex/bin/cli.js migrate:down",
+    "migrate:wipe": "node --env-file-if-exists=.env node_modules/knex/bin/cli.js migrate:rollback --all",
+    "seed": "node --env-file-if-exists=.env seeds/index.js",
+    "seed:demo": "node --env-file-if-exists=.env seeds/demo.js",
+    "create-owner": "node --env-file-if-exists=.env scripts/create-owner.js",
+    "keys:rotate": "node --env-file-if-exists=.env scripts/rotate-keys.js",
+    "check": "node scripts/check-architecture.js && node scripts/check-banned-deps.js && node scripts/check-no-real-resumes.js",
+    "accuracy": "node --env-file-if-exists=.env scripts/accuracy.js",
+    "ranking": "node --env-file-if-exists=.env scripts/ranking-study.js",
+    "golden": "vitest run tests/golden",
+    "golden:update": "node --env-file-if-exists=.env scripts/golden-update.js",
+    "test": "npm run check && vitest run --project unit --project db",
+    "test:bulk": "vitest run --project slow"
+  },
+  "dependencies": {
+    "argon2": "0.45.3",
+    "busboy": "1.6.0",
+    "express": "5.3.0",
+    "knex": "3.3.0",
+    "libphonenumber-js": "1.13.19",
+    "mammoth": "1.13.1",
+    "nodemailer": "11.4.1",
+    "pdfjs-dist": "6.5.438",
+    "pg": "8.23.1",
+    "pg-boss": "12.43.0",
+    "pino": "10.4.0",
+    "pino-http": "11.0.0",
+    "yauzl": "3.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "supertest": "7.3.2",
+    "vitest": "5.1.2"
+  }
+}

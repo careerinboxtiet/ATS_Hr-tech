@@ -1,0 +1,27 @@
+[
+  {
+    "day": "2026-12-30",
+    "set": "all",
+    "parser": "0.1.0",
+    "engine": "0.1.0",
+    "real": 0,
+    "synthetic": 71,
+    "reportHash": "9a5eeddf0a821053ebef7c5c1616cb818629c06564de3974261ab932bf0d8bc2",
+    "Email": 100,
+    "Phone": 100,
+    "Section detection": 100,
+    "Name": 100,
+    "Experience within 1 month": 100,
+    "Degree": 100,
+    "Skill precision": 100,
+    "Skill recall": 99.9,
+    "Unreadable: scans flagged": 100,
+    "Unreadable: text files kept": 100,
+    "Locked or damaged found": 100,
+    "Flags": 100,
+    "Links": 100,
+    "Title": 100,
+    "Employer": 100,
+    "Project count": 100
+  }
+]

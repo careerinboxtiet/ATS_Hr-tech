@@ -1,0 +1,952 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "Venkatesh\nAccountant\nvenkatesh.accounts@example.com | 9988776655 | Hyderabad, Telangana\nSUMMARY\nAccountant with eleven years of work in trading and manufacturing companies.\nWORK EXPERIENCE\nSenior Accountant\tFeb 2019 – Present\nGolconda Foods Private Limited, Hyderabad\n• Filed monthly GST returns and TDS returns for 3 group companies\n• Closed the books in 4 days instead of 10 by setting up Tally Prime vouchers\n• Handled accounts payable for 150 vendors\nAccountant\tMay 2015 – Jan 2019\nCharminar Steel Traders, Hyderabad\n• Did bank reconciliation for 6 accounts each week\n• Prepared balance sheet drafts for the yearly statutory audit\nEDUCATION\nB.Com in Commerce\t2015\nOsmania Commerce College\nCERTIFICATIONS\nCA Inter cleared, both groups\nSKILLS\nSkills: Tally ERP 9, Income Tax, Payroll, Advanced Excel\nPERSONAL DETAILS\nAadhaar No **** **** ****\nCustomer ID 2345 6789 0125",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 87,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 95,
+    "end": 172,
+    "headingStart": 88,
+    "headingEnd": 95
+   },
+   {
+    "key": "experience",
+    "start": 188,
+    "end": 634,
+    "headingStart": 173,
+    "headingEnd": 188
+   },
+   {
+    "key": "education",
+    "start": 644,
+    "end": 692,
+    "headingStart": 635,
+    "headingEnd": 644
+   },
+   {
+    "key": "certifications",
+    "start": 707,
+    "end": 737,
+    "headingStart": 693,
+    "headingEnd": 707
+   },
+   {
+    "key": "skills",
+    "start": 744,
+    "end": 801,
+    "headingStart": 738,
+    "headingEnd": 744
+   },
+   {
+    "key": "personal",
+    "start": 818,
+    "end": 871,
+    "headingStart": 802,
+    "headingEnd": 818
+   }
+  ],
+  "headings": {
+   "known": 6,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "venkatesh.accounts@example.com",
+    "start": 21,
+    "end": 51,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+919988776655",
+    "start": 54,
+    "end": 64,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Venkatesh",
+    "start": 0,
+    "end": 9,
+    "confidence": "medium"
+   },
+   {
+    "key": "headline",
+    "value": "Accountant",
+    "start": 10,
+    "end": 20,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "Accountant",
+   "family": "accountant"
+  },
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "Senior Accountant",
+    "titleId": "Accountant",
+    "titleFamily": "accountant",
+    "employer": "Golconda Foods Private Limited",
+    "startMonth": 24229,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 189,
+    "titleSpan": [
+     189,
+     206
+    ],
+    "employerSpan": [
+     226,
+     256
+    ],
+    "dateSpan": [
+     207,
+     225
+    ],
+    "end": 454,
+    "ordinal": 0,
+    "months": 95
+   },
+   {
+    "kind": "job",
+    "title": "Accountant",
+    "titleId": "Accountant",
+    "titleFamily": "accountant",
+    "employer": "Charminar Steel Traders",
+    "startMonth": 24184,
+    "endMonth": 24228,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 455,
+    "titleSpan": [
+     455,
+     465
+    ],
+    "employerSpan": [
+     486,
+     509
+    ],
+    "dateSpan": [
+     466,
+     485
+    ],
+    "end": 634,
+    "ordinal": 1,
+    "months": 45
+   }
+  ],
+  "educations": [
+   {
+    "degree": "B.Com",
+    "degreeLevel": 4,
+    "fieldOfStudy": "Commerce",
+    "institute": "Osmania Commerce College",
+    "instituteSpan": [
+     668,
+     692
+    ],
+    "degreeSpan": [
+     645,
+     650
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2015,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 645,
+    "end": 692,
+    "ordinal": 0
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "GST",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 284,
+    "end": 295
+   },
+   {
+    "skillId": "TDS",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 300,
+    "end": 311
+   },
+   {
+    "skillId": "Tally Prime",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 391,
+    "end": 402
+   },
+   {
+    "skillId": "Accounts Payable",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 422,
+    "end": 438
+   },
+   {
+    "skillId": "Bank Reconciliation",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 527,
+    "end": 546
+   },
+   {
+    "skillId": "Financial Reporting",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 583,
+    "end": 596
+   },
+   {
+    "skillId": "Auditing",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 619,
+    "end": 634
+   },
+   {
+    "skillId": "Chartered Accountant",
+    "foundIn": "certificate",
+    "matchType": "exact",
+    "start": 708,
+    "end": 716
+   },
+   {
+    "skillId": "Tally ERP 9",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 753,
+    "end": 764
+   },
+   {
+    "skillId": "Income Tax",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 766,
+    "end": 776
+   },
+   {
+    "skillId": "Payroll",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 778,
+    "end": 785
+   },
+   {
+    "skillId": "Microsoft Excel",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 787,
+    "end": 801
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 268,
+    "end": 333,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 334,
+    "end": 411,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 412,
+    "end": 454,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 521,
+    "end": 571,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 572,
+    "end": 634,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": 1,
+  "wordCount": 121,
+  "isFresher": false,
+  "months": {
+   "fullTime": 140,
+   "internship": 0,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 90,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 268,
+        "end": 333
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 334,
+        "end": 411
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 412,
+        "end": 454
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 521,
+        "end": 571
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 572,
+        "end": 634
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 3,
+     "of": 5
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 12.86,
+    "evidence": [
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 268,
+        "end": 333
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 334,
+        "end": 411
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 412,
+        "end": 454
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 521,
+        "end": 571
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 572,
+        "end": 634
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 3,
+     "of": 5
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 4,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 3,
+      "words": 121
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 1,
+      "points": 4,
+      "locations": [],
+      "got": 4,
+      "of": 5
+     }
+    ],
+    "ratio": {
+     "got": 4,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 8,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 8,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_link",
+    "text": "Add your LinkedIn, GitHub or portfolio link.",
+    "gain": 2
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 268,
+     "end": 333
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 572,
+     "end": 634
+    }
+   }
+  ]
+ },
+ "job": "accountant",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 85,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 38.52,
+    "max": 44.44,
+    "ratio": {
+     "got": 10.4,
+     "of": 12
+    },
+    "evidence": [
+     {
+      "skillId": "Bank Reconciliation",
+      "name": "Bank Reconciliation",
+      "importance": "required",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 527,
+        "end": 546
+       }
+      ],
+      "points": 2
+     },
+     {
+      "skillId": "GST",
+      "name": "GST",
+      "importance": "required",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 284,
+        "end": 295
+       }
+      ],
+      "points": 2
+     },
+     {
+      "skillId": "Microsoft Excel",
+      "name": "Microsoft Excel",
+      "importance": "required",
+      "credit": 0.6,
+      "reason": "listed_only",
+      "locations": [
+       {
+        "start": 787,
+        "end": 801
+       }
+      ],
+      "points": 1.2
+     },
+     {
+      "skillId": "TDS",
+      "name": "TDS",
+      "importance": "required",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 300,
+        "end": 311
+       }
+      ],
+      "points": 2
+     },
+     {
+      "skillId": "Tally",
+      "name": "Tally",
+      "importance": "required",
+      "credit": 0.8,
+      "reason": "implied",
+      "impliedBy": "Tally Prime",
+      "locations": [
+       {
+        "start": 391,
+        "end": 402
+       }
+      ],
+      "points": 1.6
+     },
+     {
+      "skillId": "Chartered Accountant",
+      "name": "Chartered Accountant",
+      "importance": "preferred",
+      "credit": 1,
+      "reason": "proven_certificate",
+      "locations": [
+       {
+        "start": 708,
+        "end": 716
+       }
+      ],
+      "points": 1
+     },
+     {
+      "skillId": "Payroll",
+      "name": "Payroll",
+      "importance": "preferred",
+      "credit": 0.6,
+      "reason": "listed_only",
+      "locations": [
+       {
+        "start": 778,
+        "end": 785
+       }
+      ],
+      "points": 0.6
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Senior Accountant",
+      "credit": 1,
+      "reason": "title_exact",
+      "locations": [
+       {
+        "start": 189,
+        "end": 206
+       }
+      ],
+      "points": 1
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Senior Accountant",
+      "reason": "experience_entry",
+      "months": 95,
+      "locations": [
+       {
+        "start": 189,
+        "end": 454
+       }
+      ]
+     },
+     {
+      "name": "Accountant",
+      "reason": "experience_entry",
+      "months": 45,
+      "locations": [
+       {
+        "start": 455,
+        "end": 634
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": true,
+    "weight": 10,
+    "points": 11.11,
+    "max": 11.11,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "B.Com",
+      "reason": "education_match",
+      "credit": 1,
+      "locations": [
+       {
+        "start": 645,
+        "end": 692
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "soft_skills",
+    "used": false,
+    "weight": 10,
+    "points": 0,
+    "max": 0,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [],
+    "notUsedReason": "none_asked"
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 2.22,
+    "max": 11.11,
+    "ratio": {
+     "got": 1,
+     "of": 5
+    },
+    "evidence": [
+     {
+      "name": "end closing",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "during",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "finish",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "five",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "vendors",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 447,
+        "end": 454
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "listed_only",
+    "skill": "Microsoft Excel",
+    "gain": 3,
+    "location": {
+     "start": 787,
+     "end": 801
+    },
+    "text": "Microsoft Excel is only in your skills list. If you used it in a job or project, say where."
+   },
+   {
+    "key": "listed_only",
+    "skill": "Payroll",
+    "gain": 2,
+    "location": {
+     "start": 778,
+     "end": 785
+    },
+    "text": "Payroll is only in your skills list. If you used it in a job or project, say where."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "during",
+    "gain": 2,
+    "text": "The job mentions 'during'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "end closing",
+    "gain": 2,
+    "text": "The job mentions 'end closing'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "finish",
+    "gain": 2,
+    "text": "The job mentions 'finish'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "five",
+    "gain": 2,
+    "text": "The job mentions 'five'. If it fits your work, mention it."
+   }
+  ]
+ }
+}

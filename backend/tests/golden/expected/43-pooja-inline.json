@@ -1,0 +1,946 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "pdf",
+  "cleanText": "Pooja Agarwal\nAccounts Executive\npooja.agarwal@example.com | +91 93500 66778 | Jaipur, Rajasthan\nSUMMARY\nAccounts executive for jewellery and garment firms.\nWORK EXPERIENCE\nAccounts Executive, Amer Gems Pvt Ltd, Jaipur (Aug 2022 – Present)\n• Posts 250 sales and purchase entries a week in Tally\n• Files GST returns for 2 firms each month\n• Collected ₹38 lakh of old dues in 6 months\nBilling Executive, Hawa Garments, Jaipur (Feb 2021 – Jul 2022)\n• Made 60 invoices a day\n• Matched stock with bills every month\nEDUCATION\nM.Com in Commerce\t2021\nRajputana University\nB.Com in Commerce\t2019\nRajputana University\nSKILLS\nSkills: Accounts Receivable, Income Tax, QuickBooks, MS Office\nPERSONAL DETAILS\nAadhaar: **** **** ****\nPAN: **********\nAddress: Flat 12, Lake View Road",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 96,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 104,
+    "end": 156,
+    "headingStart": 97,
+    "headingEnd": 104
+   },
+   {
+    "key": "experience",
+    "start": 172,
+    "end": 509,
+    "headingStart": 157,
+    "headingEnd": 172
+   },
+   {
+    "key": "education",
+    "start": 519,
+    "end": 607,
+    "headingStart": 510,
+    "headingEnd": 519
+   },
+   {
+    "key": "skills",
+    "start": 614,
+    "end": 677,
+    "headingStart": 608,
+    "headingEnd": 614
+   },
+   {
+    "key": "personal",
+    "start": 694,
+    "end": 734,
+    "headingStart": 678,
+    "headingEnd": 694
+   },
+   {
+    "key": "header",
+    "start": 742,
+    "end": 767,
+    "headingStart": 735,
+    "headingEnd": 742
+   }
+  ],
+  "headings": {
+   "known": 5,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "pooja.agarwal@example.com",
+    "start": 33,
+    "end": 58,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+919350066778",
+    "start": 61,
+    "end": 76,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Pooja Agarwal",
+    "start": 0,
+    "end": 13,
+    "confidence": "high"
+   },
+   {
+    "key": "headline",
+    "value": "Accounts Executive",
+    "start": 14,
+    "end": 32,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "Accountant",
+   "family": "accountant"
+  },
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "Accounts Executive",
+    "titleId": "Accountant",
+    "titleFamily": "accountant",
+    "employer": "Amer Gems Pvt Ltd",
+    "startMonth": 24271,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 173,
+    "titleSpan": [
+     173,
+     191
+    ],
+    "employerSpan": [
+     193,
+     210
+    ],
+    "dateSpan": [
+     220,
+     238
+    ],
+    "end": 382,
+    "ordinal": 0,
+    "months": 53
+   },
+   {
+    "kind": "job",
+    "title": "Billing Executive",
+    "titleId": "Accounts Payable Executive",
+    "titleFamily": "accountant",
+    "employer": "Hawa Garments",
+    "startMonth": 24253,
+    "endMonth": 24270,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 383,
+    "titleSpan": [
+     383,
+     400
+    ],
+    "employerSpan": [
+     402,
+     415
+    ],
+    "dateSpan": [
+     425,
+     444
+    ],
+    "end": 509,
+    "ordinal": 1,
+    "months": 18
+   }
+  ],
+  "educations": [
+   {
+    "degree": "M.Com",
+    "degreeLevel": 5,
+    "fieldOfStudy": "Commerce",
+    "institute": "Rajputana University",
+    "instituteSpan": [
+     543,
+     563
+    ],
+    "degreeSpan": [
+     520,
+     525
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2021,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 520,
+    "end": 563,
+    "ordinal": 0
+   },
+   {
+    "degree": "B.Com",
+    "degreeLevel": 4,
+    "fieldOfStudy": "Commerce",
+    "institute": "Rajputana University",
+    "instituteSpan": [
+     587,
+     607
+    ],
+    "degreeSpan": [
+     564,
+     569
+    ],
+    "marksValue": null,
+    "marksType": null,
+    "endYear": 2019,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 564,
+    "end": 607,
+    "ordinal": 1
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "Tally",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 289,
+    "end": 294
+   },
+   {
+    "skillId": "GST",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 303,
+    "end": 314
+   },
+   {
+    "skillId": "Invoicing",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 383,
+    "end": 400
+   },
+   {
+    "skillId": "Accounts Receivable",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 623,
+    "end": 642
+   },
+   {
+    "skillId": "Income Tax",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 644,
+    "end": 654
+   },
+   {
+    "skillId": "QuickBooks",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 656,
+    "end": 666
+   },
+   {
+    "skillId": "Microsoft Office",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 668,
+    "end": 677
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 240,
+    "end": 294,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 295,
+    "end": 337,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 338,
+    "end": 382,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 446,
+    "end": 470,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 471,
+    "end": 509,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": 1,
+  "wordCount": 109,
+  "isFresher": false,
+  "months": {
+   "fullTime": 71,
+   "internship": 0,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 81,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 240,
+        "end": 294
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 295,
+        "end": 337
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 338,
+        "end": 382
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 446,
+        "end": 470
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 471,
+        "end": 509
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 2,
+     "of": 5
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 4.29,
+    "evidence": [
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 240,
+        "end": 294
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 295,
+        "end": 337
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 338,
+        "end": 382
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 446,
+        "end": 470
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 471,
+        "end": 509
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 1,
+     "of": 5
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 3.43,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 2,
+      "words": 109
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 0.8571,
+      "points": 3.4286,
+      "locations": [],
+      "got": 3,
+      "of": 5
+     }
+    ],
+    "ratio": {
+     "got": 3.4286,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 8,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 8,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_link",
+    "text": "Add your LinkedIn, GitHub or portfolio link.",
+    "gain": 2
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 295,
+     "end": 337
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 446,
+     "end": 470
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 471,
+     "end": 509
+    }
+   }
+  ]
+ },
+ "job": "accountant",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 59,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [
+   {
+    "skillId": "Bank Reconciliation",
+    "name": "Bank Reconciliation"
+   },
+   {
+    "skillId": "Microsoft Excel",
+    "name": "Microsoft Excel"
+   },
+   {
+    "skillId": "TDS",
+    "name": "TDS"
+   }
+  ],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 14.81,
+    "max": 44.44,
+    "ratio": {
+     "got": 4,
+     "of": 12
+    },
+    "evidence": [
+     {
+      "skillId": "Bank Reconciliation",
+      "name": "Bank Reconciliation",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "GST",
+      "name": "GST",
+      "importance": "required",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 303,
+        "end": 314
+       }
+      ],
+      "points": 2
+     },
+     {
+      "skillId": "Microsoft Excel",
+      "name": "Microsoft Excel",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "TDS",
+      "name": "TDS",
+      "importance": "required",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Tally",
+      "name": "Tally",
+      "importance": "required",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 289,
+        "end": 294
+       }
+      ],
+      "points": 2
+     },
+     {
+      "skillId": "Chartered Accountant",
+      "name": "Chartered Accountant",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     },
+     {
+      "skillId": "Payroll",
+      "name": "Payroll",
+      "importance": "preferred",
+      "credit": 0,
+      "reason": "missing",
+      "locations": [],
+      "points": 0
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Accounts Executive",
+      "credit": 1,
+      "reason": "title_exact",
+      "locations": [
+       {
+        "start": 173,
+        "end": 191
+       }
+      ],
+      "points": 1
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Accounts Executive",
+      "reason": "experience_entry",
+      "months": 53,
+      "locations": [
+       {
+        "start": 173,
+        "end": 382
+       }
+      ]
+     },
+     {
+      "name": "Billing Executive",
+      "reason": "experience_entry",
+      "months": 18,
+      "locations": [
+       {
+        "start": 383,
+        "end": 509
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": true,
+    "weight": 10,
+    "points": 11.11,
+    "max": 11.11,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "M.Com",
+      "reason": "education_match",
+      "credit": 1,
+      "locations": [
+       {
+        "start": 520,
+        "end": 563
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "soft_skills",
+    "used": false,
+    "weight": 10,
+    "points": 0,
+    "max": 0,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [],
+    "notUsedReason": "none_asked"
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 0,
+    "max": 11.11,
+    "ratio": {
+     "got": 0,
+     "of": 5
+    },
+    "evidence": [
+     {
+      "name": "end closing",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "during",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "finish",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "five",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "vendors",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "missing_required",
+    "skill": "Bank Reconciliation",
+    "gain": 8,
+    "text": "The job asks for Bank Reconciliation. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "Microsoft Excel",
+    "gain": 8,
+    "text": "The job asks for Microsoft Excel. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_required",
+    "skill": "TDS",
+    "gain": 8,
+    "text": "The job asks for TDS. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Chartered Accountant",
+    "gain": 4,
+    "text": "The job would like Chartered Accountant. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_preferred",
+    "skill": "Payroll",
+    "gain": 4,
+    "text": "The job would like Payroll. If you know it, add it with an example of how you used it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "during",
+    "gain": 2,
+    "text": "The job mentions 'during'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "end closing",
+    "gain": 2,
+    "text": "The job mentions 'end closing'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "finish",
+    "gain": 2,
+    "text": "The job mentions 'finish'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "five",
+    "gain": 2,
+    "text": "The job mentions 'five'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "vendors",
+    "gain": 2,
+    "text": "The job mentions 'vendors'. If it fits your work, mention it."
+   }
+  ]
+ }
+}

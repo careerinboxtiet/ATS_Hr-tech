@@ -1,0 +1,1075 @@
+{
+ "parse": {
+  "status": "parsed",
+  "kind": "docx",
+  "cleanText": "meena.krishnan@example.com | 098450 12345 | Bengaluru, Karnataka\nMeena Krishnan\nSales Executive\nlinkedin.com/in/meena-krishnan-sales\nSUMMARY\nSales professional who has met targets in office furniture and business software for five years.\nWORK EXPERIENCE\nSenior Sales Executive\tApr 2023 – Present\nKaveri Office Solutions, Bengaluru\n• Closed 42 deals worth ₹1.8 crore in one year through cold calling and referrals\n• Grew repeat orders by 35% through key account management\n• Trained 4 new team members on the sales process\n• Kept every lead updated in Zoho CRM\nSales Executive\tJun 2020 – Mar 2023\nTungabhadra Traders, Mysuru\n• Handled field sales for 60 dealers in the Mysuru area\n• Achieved 110% of the yearly target of ₹45 lakh\n• Prepared weekly sales reports in MS Excel\nEDUCATION\nB.Com in Commerce\t2020\nChamundi College | 71%\nSKILLS\nKey Skills: Negotiation, Lead Generation, B2B Sales, Communication, MS PowerPoint",
+  "sections": [
+   {
+    "key": "header",
+    "start": 0,
+    "end": 132,
+    "headingStart": null,
+    "headingEnd": null
+   },
+   {
+    "key": "summary",
+    "start": 140,
+    "end": 237,
+    "headingStart": 133,
+    "headingEnd": 140
+   },
+   {
+    "key": "experience",
+    "start": 253,
+    "end": 772,
+    "headingStart": 238,
+    "headingEnd": 253
+   },
+   {
+    "key": "education",
+    "start": 782,
+    "end": 828,
+    "headingStart": 773,
+    "headingEnd": 782
+   },
+   {
+    "key": "skills",
+    "start": 835,
+    "end": 917,
+    "headingStart": 829,
+    "headingEnd": 835
+   }
+  ],
+  "headings": {
+   "known": 4,
+   "other": 0
+  },
+  "excluded": [],
+  "fields": [
+   {
+    "key": "email",
+    "value": "meena.krishnan@example.com",
+    "start": 0,
+    "end": 26,
+    "confidence": "high"
+   },
+   {
+    "key": "phone",
+    "value": "+919845012345",
+    "start": 29,
+    "end": 41,
+    "confidence": "high"
+   },
+   {
+    "key": "linkedin",
+    "value": "linkedin.com/in/meena-krishnan-sales",
+    "start": 96,
+    "end": 132,
+    "confidence": "high"
+   },
+   {
+    "key": "name",
+    "value": "Meena Krishnan",
+    "start": 65,
+    "end": 79,
+    "confidence": "low"
+   },
+   {
+    "key": "headline",
+    "value": "Sales Executive",
+    "start": 80,
+    "end": 95,
+    "confidence": "medium"
+   }
+  ],
+  "headlineTitle": {
+   "id": "Sales Executive",
+   "family": "sales_executive"
+  },
+  "experiences": [
+   {
+    "kind": "job",
+    "title": "Senior Sales Executive",
+    "titleId": "Sales Executive",
+    "titleFamily": "sales_executive",
+    "employer": "Kaveri Office Solutions",
+    "startMonth": 24279,
+    "endMonth": 24323,
+    "isCurrent": true,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 254,
+    "titleSpan": [
+     254,
+     276
+    ],
+    "employerSpan": [
+     296,
+     319
+    ],
+    "dateSpan": [
+     277,
+     295
+    ],
+    "end": 559,
+    "ordinal": 0,
+    "months": 45
+   },
+   {
+    "kind": "job",
+    "title": "Sales Executive",
+    "titleId": "Sales Executive",
+    "titleFamily": "sales_executive",
+    "employer": "Tungabhadra Traders",
+    "startMonth": 24245,
+    "endMonth": 24278,
+    "isCurrent": false,
+    "datePrecision": "month",
+    "dateFormat": "mon yyyy",
+    "confidence": "high",
+    "start": 560,
+    "titleSpan": [
+     560,
+     575
+    ],
+    "employerSpan": [
+     596,
+     615
+    ],
+    "dateSpan": [
+     576,
+     595
+    ],
+    "end": 772,
+    "ordinal": 1,
+    "months": 34
+   }
+  ],
+  "educations": [
+   {
+    "degree": "B.Com",
+    "degreeLevel": 4,
+    "fieldOfStudy": "Commerce",
+    "institute": "Chamundi College",
+    "instituteSpan": [
+     806,
+     822
+    ],
+    "degreeSpan": [
+     783,
+     788
+    ],
+    "marksValue": 71,
+    "marksType": "percent",
+    "endYear": 2020,
+    "inProgress": false,
+    "confidence": "high",
+    "start": 783,
+    "end": 828,
+    "ordinal": 0
+   }
+  ],
+  "skills": [
+   {
+    "skillId": "Sales",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 261,
+    "end": 276
+   },
+   {
+    "skillId": "Cold Calling",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 386,
+    "end": 398
+   },
+   {
+    "skillId": "Key Account Management",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 449,
+    "end": 471
+   },
+   {
+    "skillId": "Sales",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 508,
+    "end": 521
+   },
+   {
+    "skillId": "Zoho CRM",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 551,
+    "end": 559
+   },
+   {
+    "skillId": "Sales",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 560,
+    "end": 575
+   },
+   {
+    "skillId": "Field Sales",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 634,
+    "end": 645
+   },
+   {
+    "skillId": "Sales Reporting",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 747,
+    "end": 760
+   },
+   {
+    "skillId": "Microsoft Excel",
+    "foundIn": "job",
+    "matchType": "exact",
+    "start": 764,
+    "end": 772
+   },
+   {
+    "skillId": "Negotiation",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 848,
+    "end": 859
+   },
+   {
+    "skillId": "Lead Generation",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 861,
+    "end": 876
+   },
+   {
+    "skillId": "B2B Sales",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 878,
+    "end": 887
+   },
+   {
+    "skillId": "Communication",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 889,
+    "end": 902
+   },
+   {
+    "skillId": "Microsoft PowerPoint",
+    "foundIn": "list",
+    "matchType": "exact",
+    "start": 904,
+    "end": 917
+   }
+  ],
+  "bullets": [
+   {
+    "section": "experience",
+    "start": 331,
+    "end": 412,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 413,
+    "end": 471,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 472,
+    "end": 521,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 522,
+    "end": 559,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 624,
+    "end": 679,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 680,
+    "end": 728,
+    "isBullet": true
+   },
+   {
+    "section": "experience",
+    "start": 729,
+    "end": 772,
+    "isBullet": true
+   }
+  ],
+  "unknownTerms": [],
+  "flags": [],
+  "pageCount": null,
+  "wordCount": 131,
+  "isFresher": false,
+  "months": {
+   "fullTime": 79,
+   "internship": 0,
+   "projects": 0
+  },
+  "parseRate": 100
+ },
+ "quality": {
+  "type": "quality",
+  "total": 94,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "parse_format",
+    "points": 25,
+    "evidence": [
+     {
+      "reason": "format_parse_rate",
+      "credit": 1,
+      "points": 15,
+      "locations": [],
+      "parseRate": 100
+     },
+     {
+      "reason": "format_order",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_headings",
+      "credit": 1,
+      "points": 3,
+      "locations": []
+     },
+     {
+      "reason": "format_dates",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     },
+     {
+      "reason": "format_hidden",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 25,
+     "of": 25
+    },
+    "used": true,
+    "weight": 25,
+    "max": 25
+   },
+   {
+    "key": "sections",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 7,
+      "locations": [],
+      "name": "experience"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "education"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 5,
+      "locations": [],
+      "name": "skills"
+     },
+     {
+      "reason": "section_present",
+      "credit": 1,
+      "points": 3,
+      "locations": [],
+      "name": "summary"
+     }
+    ],
+    "ratio": {
+     "got": 20,
+     "of": 20
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "measurable_results",
+    "points": 20,
+    "evidence": [
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 331,
+        "end": 412
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 413,
+        "end": 471
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 472,
+        "end": 521
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 522,
+        "end": 559
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 624,
+        "end": 679
+       }
+      ]
+     },
+     {
+      "reason": "bullet_result",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 680,
+        "end": 728
+       }
+      ]
+     },
+     {
+      "reason": "bullet_no_result",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 729,
+        "end": 772
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 5,
+     "of": 7
+    },
+    "used": true,
+    "weight": 20,
+    "max": 20
+   },
+   {
+    "key": "action_verbs",
+    "points": 15,
+    "evidence": [
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 331,
+        "end": 412
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 413,
+        "end": 471
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 472,
+        "end": 521
+       }
+      ]
+     },
+     {
+      "reason": "bullet_other_start",
+      "credit": 0,
+      "points": 0,
+      "locations": [
+       {
+        "start": 522,
+        "end": 559
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 624,
+        "end": 679
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 680,
+        "end": 728
+       }
+      ]
+     },
+     {
+      "reason": "bullet_strong_verb",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 729,
+        "end": 772
+       }
+      ]
+     }
+    ],
+    "ratio": {
+     "got": 6,
+     "of": 7
+    },
+    "used": true,
+    "weight": 15,
+    "max": 15
+   },
+   {
+    "key": "length",
+    "points": 4,
+    "evidence": [
+     {
+      "reason": "pages",
+      "credit": 0,
+      "points": 0,
+      "locations": [],
+      "pages": 1,
+      "limit": 2,
+      "words": 131
+     },
+     {
+      "reason": "bullet_length",
+      "credit": 1,
+      "points": 4,
+      "locations": [],
+      "got": 5,
+      "of": 7
+     }
+    ],
+    "ratio": {
+     "got": 4,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   },
+   {
+    "key": "contact",
+    "points": 10,
+    "evidence": [
+     {
+      "reason": "contact_email",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_phone",
+      "credit": 1,
+      "points": 4,
+      "locations": []
+     },
+     {
+      "reason": "contact_link",
+      "credit": 1,
+      "points": 2,
+      "locations": []
+     }
+    ],
+    "ratio": {
+     "got": 10,
+     "of": 10
+    },
+    "used": true,
+    "weight": 10,
+    "max": 10
+   }
+  ],
+  "tips": [
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 522,
+     "end": 559
+    }
+   },
+   {
+    "key": "no_result",
+    "text": "This line has no result. Add one, such as a %, ₹ amount or team size.",
+    "gain": null,
+    "location": {
+     "start": 729,
+     "end": 772
+    }
+   }
+  ]
+ },
+ "job": "sales-executive",
+ "jdMatch": {
+  "type": "jd_match",
+  "total": 84,
+  "asOfDate": "2026-12-22",
+  "versions": {
+   "parser": "0.1.0",
+   "engine": "0.1.0",
+   "skillDb": "1.0"
+  },
+  "missingRequired": [],
+  "parts": [
+   {
+    "key": "hard_skills",
+    "used": true,
+    "weight": 40,
+    "points": 37.33,
+    "max": 44.44,
+    "ratio": {
+     "got": 8.4,
+     "of": 10
+    },
+    "evidence": [
+     {
+      "skillId": "B2B Sales",
+      "name": "B2B Sales",
+      "importance": "required",
+      "credit": 0.6,
+      "reason": "listed_only",
+      "locations": [
+       {
+        "start": 878,
+        "end": 887
+       }
+      ],
+      "points": 1.2
+     },
+     {
+      "skillId": "Field Sales",
+      "name": "Field Sales",
+      "importance": "required",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 634,
+        "end": 645
+       }
+      ],
+      "points": 2
+     },
+     {
+      "skillId": "Lead Generation",
+      "name": "Lead Generation",
+      "importance": "required",
+      "credit": 0.6,
+      "reason": "listed_only",
+      "locations": [
+       {
+        "start": 861,
+        "end": 876
+       }
+      ],
+      "points": 1.2
+     },
+     {
+      "skillId": "Sales",
+      "name": "Sales",
+      "importance": "required",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 261,
+        "end": 276
+       },
+       {
+        "start": 508,
+        "end": 521
+       },
+       {
+        "start": 560,
+        "end": 575
+       }
+      ],
+      "points": 2
+     },
+     {
+      "skillId": "Microsoft Excel",
+      "name": "Microsoft Excel",
+      "importance": "preferred",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 764,
+        "end": 772
+       }
+      ],
+      "points": 1
+     },
+     {
+      "skillId": "Zoho CRM",
+      "name": "Zoho CRM",
+      "importance": "preferred",
+      "credit": 1,
+      "reason": "proven_job",
+      "locations": [
+       {
+        "start": 551,
+        "end": 559
+       }
+      ],
+      "points": 1
+     }
+    ]
+   },
+   {
+    "key": "job_title",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Senior Sales Executive",
+      "credit": 1,
+      "reason": "title_exact",
+      "locations": [
+       {
+        "start": 254,
+        "end": 276
+       }
+      ],
+      "points": 1
+     }
+    ]
+   },
+   {
+    "key": "experience",
+    "used": true,
+    "weight": 15,
+    "points": 16.67,
+    "max": 16.67,
+    "ratio": {
+     "got": 1,
+     "of": 1
+    },
+    "evidence": [
+     {
+      "name": "Senior Sales Executive",
+      "reason": "experience_entry",
+      "months": 45,
+      "locations": [
+       {
+        "start": 254,
+        "end": 559
+       }
+      ]
+     },
+     {
+      "name": "Sales Executive",
+      "reason": "experience_entry",
+      "months": 34,
+      "locations": [
+       {
+        "start": 560,
+        "end": 772
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "education",
+    "used": false,
+    "weight": 10,
+    "points": 0,
+    "max": 0,
+    "ratio": {
+     "got": 0,
+     "of": 1
+    },
+    "evidence": [],
+    "notUsedReason": "not_required"
+   },
+   {
+    "key": "soft_skills",
+    "used": true,
+    "weight": 10,
+    "points": 6.67,
+    "max": 11.11,
+    "ratio": {
+     "got": 1.2,
+     "of": 2
+    },
+    "evidence": [
+     {
+      "skillId": "Communication",
+      "name": "Communication",
+      "importance": "required",
+      "credit": 0.6,
+      "reason": "listed_only",
+      "locations": [
+       {
+        "start": 889,
+        "end": 902
+       }
+      ],
+      "points": 0.6
+     },
+     {
+      "skillId": "Negotiation",
+      "name": "Negotiation",
+      "importance": "required",
+      "credit": 0.6,
+      "reason": "listed_only",
+      "locations": [
+       {
+        "start": 848,
+        "end": 859
+       }
+      ],
+      "points": 0.6
+     }
+    ]
+   },
+   {
+    "key": "keywords",
+    "used": true,
+    "weight": 10,
+    "points": 6.94,
+    "max": 11.11,
+    "ratio": {
+     "got": 5,
+     "of": 8
+    },
+    "evidence": [
+     {
+      "name": "furniture",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 190,
+        "end": 199
+       }
+      ]
+     },
+     {
+      "name": "close",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "dealers",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 653,
+        "end": 660
+       }
+      ]
+     },
+     {
+      "name": "office",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 183,
+        "end": 189
+       }
+      ]
+     },
+     {
+      "name": "offices",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     },
+     {
+      "name": "orders",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 427,
+        "end": 433
+       }
+      ]
+     },
+     {
+      "name": "present",
+      "reason": "keyword_found",
+      "credit": 1,
+      "points": 1,
+      "locations": [
+       {
+        "start": 288,
+        "end": 295
+       }
+      ]
+     },
+     {
+      "name": "range",
+      "reason": "keyword_missing",
+      "credit": 0,
+      "points": 0,
+      "locations": []
+     }
+    ]
+   }
+  ],
+  "tips": [
+   {
+    "key": "listed_only",
+    "skill": "Lead Generation",
+    "gain": 4,
+    "location": {
+     "start": 861,
+     "end": 876
+    },
+    "text": "Lead Generation is only in your skills list. If you used it in a job or project, say where."
+   },
+   {
+    "key": "listed_only",
+    "skill": "B2B Sales",
+    "gain": 4,
+    "location": {
+     "start": 878,
+     "end": 887
+    },
+    "text": "B2B Sales is only in your skills list. If you used it in a job or project, say where."
+   },
+   {
+    "key": "listed_only",
+    "skill": "Negotiation",
+    "gain": 3,
+    "location": {
+     "start": 848,
+     "end": 859
+    },
+    "text": "Negotiation is only in your skills list. If you used it in a job or project, say where."
+   },
+   {
+    "key": "listed_only",
+    "skill": "Communication",
+    "gain": 3,
+    "location": {
+     "start": 889,
+     "end": 902
+    },
+    "text": "Communication is only in your skills list. If you used it in a job or project, say where."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "close",
+    "gain": 2,
+    "text": "The job mentions 'close'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "offices",
+    "gain": 2,
+    "text": "The job mentions 'offices'. If it fits your work, mention it."
+   },
+   {
+    "key": "missing_keyword",
+    "keyword": "range",
+    "gain": 2,
+    "text": "The job mentions 'range'. If it fits your work, mention it."
+   }
+  ]
+ }
+}

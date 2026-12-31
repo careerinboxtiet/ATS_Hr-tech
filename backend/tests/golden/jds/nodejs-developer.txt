@@ -1,0 +1,21 @@
+Job Title: Node.js Developer
+Location: Pune
+
+We are looking for a developer to build and maintain backend services for our payments platform. The payments platform handles refunds and settlements for merchants.
+
+Responsibilities:
+- Design REST APIs used by web and mobile apps
+- Write unit tests and review code
+- Improve slow database queries
+
+Requirements:
+- 3-5 years of experience in backend development
+- Strong knowledge of Node.js, Express and JavaScript
+- Hands-on experience with PostgreSQL or MySQL
+- Git
+- B.Tech or B.E. in Computer Science, or equivalent experience
+
+Good to have:
+- Docker, AWS
+- React
+- Good communication
