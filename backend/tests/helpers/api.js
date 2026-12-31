@@ -14,7 +14,8 @@ export const owner = knexFactory({ client: 'pg', connection: process.env.DATABAS
 
 export const PASSWORD = 'correct horse battery';
 export const app = createApp();
-export const unique = (name) => `${name}-${randomBytes(5).toString('hex')}`;
+// Letters only: a row of digits would look like a phone number to the tests that search for leaked ones.
+export const unique = (name) => `${name}-${randomBytes(5).toString('hex').replace(/\d/g, (d) => 'ghijklmnop'[d])}`;
 
 await startQueue();
 
